@@ -32,7 +32,7 @@ header p{margin:6px 0 0;color:#b8c1cc;font-size:15px}
 </style>
 <header><div class="wrap">
   <h1>Sport-TV heute</h1>
-  <p>Probelauf · Mo 14.12., 21:40 bis Mi 16.12., 06:00 Uhr · nur Live-Übertragungen in Deutschland</p>
+  <p>Testlauf · Mo 14.12., 22:10 bis Mi 16.12., 06:00 Uhr · nur Live-Übertragungen in Deutschland</p>
   <div class="next">
     <div class="t">01:00</div><div class="m">76ers @ Magic <span class="tag">Nacht auf Di</span></div>
     <div class="c">Nächstes Live-Spiel · NBA · Sky Sport Mix / WOW</div>
@@ -44,6 +44,11 @@ main{padding:18px 0 8px}
 .lg{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:14px;overflow:hidden}
 .lg h2{font-size:20px;font-weight:800;padding:12px 16px;color:#fff;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
 .lg h2 small{font:600 13px Inter,sans-serif;opacity:.85}
+.lg h2 span{display:flex;align-items:center;gap:10px}
+.ic{width:26px;height:26px;flex:none}
+.tm{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-weight:600}
+.bd{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;font:800 10px/1 "Inter Tight",sans-serif;letter-spacing:.02em;flex:none;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35)}
+.vs{color:var(--mute);font-weight:400;font-size:14px}
 .row{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:10px;padding:11px 16px;border-top:1px solid var(--line);align-items:center}
 .row:first-of-type{border-top:0}
 .row b{font-family:"Inter Tight",sans-serif;font-size:17px}
@@ -66,7 +71,7 @@ footer li{margin:3px 0}
 <footer class="wrap">
   <h2>Quellen</h2>
   <ul>
-    <li>Spielpläne: Live-Sportdatendienst (Sportradar), abgerufen 14.12.2026, 21:40</li>
+    <li>Spielpläne: Live-Sportdatendienst (Sportradar), abgerufen 14.12.2026, 22:10</li>
     <li><a href="https://www.sky.de/sport/nba/sendeplan">Sky – NBA Sendeplan</a> · <a href="https://www.wowtv.de/live-sport/nba">WOW – NBA</a></li>
     <li><a href="https://anstosszeiten.de/2-bundesliga/spieltag-16/">anstosszeiten.de – 2. Bundesliga, 16. Spieltag</a></li>
     <li><a href="https://sport.sky.de/a/12543485">Sky – Premier League 2026/27</a></li>
@@ -78,24 +83,43 @@ footer li{margin:3px 0}
 <script>
 {
 const L=[
- {n:"Premier League",c:"#3d0b5c",note:"alle Spiele live bei Sky",g:[
-  {t:"21:00",m:"Hull City – Tottenham",d:"Mo 14.12. · läuft (2:0 zur 38. Min.)",s:"Sky / WOW"}],
+ {n:"Premier League",i:"fb",c:"#3d0b5c",note:"alle Spiele live bei Sky",g:[
+  {t:"21:00",m:"Hull City – Tottenham",d:"Mo 14.12. · läuft gerade",s:"Sky / WOW"}],
   nx:"Sa 19.12., 13:30 · Brentford – Newcastle"},
- {n:"NBA",c:"#c8102e",note:"Sky-Spiele zuerst",g:[
+ {n:"NBA",i:"bb",c:"#c8102e",note:"Sky-Spiele zuerst",g:[
   {t:"01:00",m:"76ers @ Magic",d:"Nacht auf Di 15.12.",s:"Sky Sport Mix / WOW"},
   {t:"02:00",m:"Spurs @ Cavaliers",d:"Nacht auf Mi 16.12.",s:"Sky / WOW"},
   {t:"05:00",m:"Nuggets @ Trail Blazers",d:"Nacht auf Mi 16.12.",s:"Sky Sport Mix / WOW"}],
   lp:"Nets @ Pistons, Raptors @ Hornets (01:00), Wizards @ Celtics (01:30), Bucks @ Mavericks, Warriors @ Grizzlies, Heat @ Bulls (02:00), Knicks @ Rockets (02:30), Timberwolves @ Jazz, Hawks @ Suns (03:00), Pelicans @ Lakers (04:00) – alle Nacht auf Di"},
- {n:"1. Bundesliga",c:"#d20515",g:[],nx:"Fr 18.12., 20:30 · Bayern – Bremen"},
- {n:"Champions League",c:"#0b1f6b",g:[],nx:"Di 19.01.2027 – Ligaphase, 7. Spieltag (DAZN, Topspiel Di bei Prime Video)"},
- {n:"Europa League",c:"#e8590c",g:[],nx:"Ligaphase geht im Januar 2027 weiter (RTL+, ausgewählte Spiele RTL/Nitro und Sky)"},
- {n:"Conference League",c:"#1b8a3c",g:[],nx:"Do 17.12., 21:00 – 6. Spieltag, u. a. Kauno Žalgiris – Freiburg (RTL+, ausgewählte Spiele RTL/Nitro und Sky)"},
- {n:"2. Bundesliga",c:"#1d3c78",g:[],nx:"16. Spieltag, Fr–So 18.–20.12."},
- {n:"Formel 1",c:"#15151e",g:[],nx:"Winterpause – Saison 2026 mit Abu Dhabi (4.–6.12.) beendet; 2027 weiter bei Sky / RTL"}
+ {n:"1. Bundesliga",i:"fb",c:"#d20515",g:[],nx:"Fr 18.12., 20:30 · Bayern – Bremen"},
+ {n:"Champions League",i:"eu",c:"#0b1f6b",g:[],nx:"Di 19.01.2027 – Ligaphase, 7. Spieltag (DAZN, Topspiel Di bei Prime Video)"},
+ {n:"Europa League",i:"eu",c:"#e8590c",g:[],nx:"Ligaphase geht im Januar 2027 weiter (RTL+, ausgewählte Spiele RTL/Nitro und Sky)"},
+ {n:"Conference League",i:"eu",c:"#1b8a3c",g:[],nx:"Do 17.12., 21:00 – 6. Spieltag, u. a. Kauno Žalgiris – Freiburg (RTL+, ausgewählte Spiele RTL/Nitro und Sky)"},
+ {n:"2. Bundesliga",i:"fb",c:"#1d3c78",g:[],nx:"16. Spieltag, Fr–So 18.–20.12."},
+ {n:"Formel 1",i:"f1",c:"#15151e",g:[],nx:"Winterpause – Saison 2026 mit Abu Dhabi (4.–6.12.) beendet; 2027 weiter bei Sky / RTL"}
 ];
+// Teamfarben: Name -> [Kürzel, Hintergrund, Schrift]. Unbekannte Teams bekommen Grau mit Kürzel.
+const C={
+ "Hull City":["HUL","#f5a12d","#111"],"Tottenham":["TOT","#132257","#fff"],
+ "76ers":["PHI","#006bb6","#fff"],"Magic":["ORL","#0077c0","#fff"],
+ "Spurs":["SAS","#111","#c4ced4"],"Cavaliers":["CLE","#860038","#fdbb30"],
+ "Nuggets":["DEN","#0e2240","#fec524"],"Trail Blazers":["POR","#e03a3e","#fff"],
+ "Bayern":["FCB","#dc052d","#fff"],"Bremen":["SVW","#1d9053","#fff"],
+ "Brentford":["BRE","#e30613","#fff"],"Newcastle":["NEW","#241f20","#fff"],
+ "Kauno Žalgiris":["KZA","#00843d","#fff"],"Freiburg":["SCF","#111","#fff"]
+};
+// Wettbewerbs-Symbole (neutrale Piktogramme): fb Fußball, eu Europapokal, bb Basketball, f1 Zielflagge
+const I={
+ fb:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M12 7l4 3-1.5 4.5h-5L8 10z" fill="currentColor"/><path d="M12 7V2.5M16 10l4.5-1.5M14.5 14.5l2.5 4M9.5 14.5L7 18.5M8 10L3.5 8.5"/></svg>',
+ eu:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 3h10v4a5 5 0 01-10 0z"/><path d="M7 5H4a3 3 0 003 4M17 5h3a3 3 0 01-3 4M12 12v4M8 21h8l-1-5H9z"/></svg>',
+ bb:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2v20M5 5c3 3 3 11 0 14M19 5c-3 3-3 11 0 14"/></svg>',
+ f1:'<svg class="ic" viewBox="0 0 24 24"><path d="M5 3v18" stroke="currentColor" stroke-width="1.8"/><path d="M6 4h14v10H6z" fill="#fff"/><path d="M6 4h3.5v2.5H6zM13 4h3.5v2.5H13zM9.5 6.5H13V9H9.5zM16.5 6.5H20V9h-3.5zM6 9h3.5v2.5H6zM13 9h3.5v2.5H13zM9.5 11.5H13V14H9.5zM16.5 11.5H20V14h-3.5z" fill="#111"/></svg>'
+};
 const e=s=>String(s).replace(/[&<>"']/g,x=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[x]));
-document.getElementById('list').innerHTML=L.map(l=>`<section class="lg"><h2 style="background:${l.c}">${e(l.n)}<small>${l.g.length?l.g.length+' live':'keine Spiele'}</small></h2>`+
- (l.g.length?l.g.map(g=>`<div class="row"><b>${e(g.t)}</b><div>${e(g.m)}<span class="d">${e(g.d)}</span></div><span class="s">${e(g.s)}</span></div>`).join(''):`<div class="none">Keine Live-Übertragung im Zeitraum.<br><strong>Nächster Termin:</strong> ${e(l.nx)}</div>`)+
+const bd=t=>{const c=C[t]||[t.replace(/[^A-Za-zÄÖÜäöü ]/g,'').split(' ').map(w=>w[0]).join('').slice(0,3).toUpperCase()||'?','#6b7480','#fff'];return `<span class="bd" style="background:${c[1]};color:${c[2]}">${e(c[0])}</span>`};
+const tm=m=>{const p=m.split(/ (–|@) /);if(p.length<3)return `<span class="tm">${e(m)}</span>`;return `<span class="tm">${bd(p[0])}${e(p[0])} <span class="vs">${p[1]==='@'?'@':'–'}</span> ${bd(p[2])}${e(p[2])}</span>`};
+document.getElementById('list').innerHTML=L.map(l=>`<section class="lg"><h2 style="background:${l.c}"><span>${I[l.i]||''}${e(l.n)}</span><small>${l.g.length?l.g.length+' live':'keine Spiele'}</small></h2>`+
+ (l.g.length?l.g.map(g=>`<div class="row"><b>${e(g.t)}</b><div>${tm(g.m)}<span class="d">${e(g.d)}</span></div><span class="s">${e(g.s)}</span></div>`).join(''):`<div class="none">Keine Live-Übertragung im Zeitraum.<br><strong>Nächster Termin:</strong> ${e(l.nx)}</div>`)+
  (l.lp?`<div class="lp"><strong>Nur NBA League Pass:</strong> ${e(l.lp)}</div>`:'')+
  (l.g.length&&l.nx?`<div class="lp"><strong>Danach:</strong> ${e(l.nx)}</div>`:'')+`</section>`).join('');
 }
