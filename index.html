@@ -91,14 +91,14 @@ const H={
  tag:"Di 15.12.2026",
  win:"Di 15.12., 06:00 – Mi 16.12., 06:00 Uhr",
  rwin:"Mo 14.12., 06:00 – Di 15.12., 06:00 Uhr",
- stand:"15.12.2026, 12:50 Uhr · nur Sender, die das ganze Spiel sicher live zeigen",
+ stand:"15.12.2026, 13:20 Uhr · nur Sender, die das ganze Spiel sicher live zeigen",
  next:{t:"02:00",m:"Spurs @ Cavaliers",tag:"Nacht auf Mi",c:"NBA · Sky / WOW"}
 };
 // Vorschau: feste Reihenfolge. g: Live-Übertragungen {t,m,d,s}; nx: nächster Termin inkl. Uhrzeit und Sender
 const L=[
  {n:"Champions League",i:"eu",c:"#0b1f6b",g:[],nx:"Di 19.01.2027, 18:45 · Bodø/Glimt – Atlético, Galatasaray – Feyenoord (7. Spieltag)",ns:"DAZN"},
- {n:"Europa League",i:"eu",c:"#e8590c",g:[],nx:"Do 21.01.2027 – Ligaphase, 7. Spieltag (alle Spiele)",ns:"RTL+"},
- {n:"Conference League",i:"eu",c:"#1b8a3c",g:[],nx:"Do 17.12., 21:00 · Kauno Žalgiris – Freiburg (6. Spieltag)",ns:"RTL / RTL+"},
+ {n:"Europa League",i:"eu",c:"#e8590c",g:[],nx:"Do 21.01.2027, 18:45 · Olympiakos – Hoffenheim; 21:00 · Leverkusen – Salzburg (7. Spieltag)",ns:"Sender noch offen"},
+ {n:"Conference League",i:"eu",c:"#1b8a3c",g:[],nx:"Do 17.12., 21:00 · Kauno Žalgiris – Freiburg (6. Spieltag)",ns:"RTL / RTL+ / Sky / WOW"},
  {n:"1. Bundesliga",i:"fb",c:"#d20515",g:[],nx:"Fr 18.12., 20:30 · Bayern – Bremen (14. Spieltag)",ns:"Sat.1 / Joyn / Sky / WOW"},
  {n:"2. Bundesliga",i:"fb",c:"#1d3c78",g:[],nx:"Fr 18.12., 18:30 · Nürnberg – Osnabrück, Cottbus – Kiel",ns:"Sky / WOW"},
  {n:"3. Liga",i:"fb",c:"#0f6e6e",g:[],nx:"Sa 19.12., 14:00 – 18. Spieltag",ns:"MagentaSport"},
@@ -138,12 +138,17 @@ const Q=[
  ["DFB – 3. Liga im TV","https://www.dfb.de/news/detail/sender-und-anstosszeiten-so-laeuft-die-3-liga-im-tv-244974"],
  ["bundesliga.com – Champions League, 7. Spieltag","https://www.bundesliga.com/de/champions-league/spieltag/2026-2027/7"],
  ["SC Freiburg – Conference-League-Termine","https://www.scfreiburg.com/en/latest/first-team/news/2026-27/getting-going-against-jablonec-finishing-up-in-lithuania/"],
+ ["Sky – Conference League, 6. Spieltag live (Kaunas – Freiburg auf Sky Sport 1, RTL, RTL+)","https://sport.sky.de/fussball/artikel/conference-league-uebertragung-der-spiele-live/13574708/36990"],
+ ["skypaytv – EL/ECL 2026/27: RTL+ und Sky je bis zu 10 Spiele","https://www.skypaytv.de/europa-league-conference-league-uebertragung-2026-27.html"],
+ ["wettbasis – EL-Übertragung: nicht jedes Spiel bei RTL+","https://www.wettbasis.com/sportwetten-news/europa-league-uebertragung-1-spieltag-2026"],
+ ["Sky – Europa-League-Spielplan Januar 2027","https://sport.sky.de/uefa-europa-league-spielplan-ergebnisse/2027-01-01"],
  ["insideBW – Kaunas – Freiburg live bei RTL","https://www.insidebw.de/sc-freiburg-in-kaunas-wo-das-spiel-laeuft-und-was-fuers-achtelfinale-reicht"],
  ["netzwelt – Sportrechte 2026/27","https://www.netzwelt.de/livestream/sportrechte.html"],
  ["leadersnet – F1-Kalender 2027","https://www.leadersnet.at/news/106153,so-teilen-sich-servustv-und-orf-die-formel-1-rennen-2027-auf.html"]
 ];
 // Teamfarben: Name -> [Kürzel, Hintergrund, Schrift]. Unbekannte Teams bekommen Grau mit Kürzel.
 const C={
+ "Olympiakos":["OLY","#e2001a","#fff"],"Hoffenheim":["TSG","#1961b5","#fff"],"Leverkusen":["B04","#e32221","#000"],"Salzburg":["RBS","#d0103a","#fff"],
  "Hull City":["HUL","#f5a12d","#111"],"Tottenham":["TOT","#132257","#fff"],
  "76ers":["PHI","#006bb6","#fff"],"Magic":["ORL","#0077c0","#fff"],
  "Spurs":["SAS","#111","#c4ced4"],"Cavaliers":["CLE","#860038","#fdbb30"],
