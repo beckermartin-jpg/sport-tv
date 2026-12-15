@@ -58,10 +58,6 @@ main{padding:22px 0 6px}
 .tv i{font:700 12px Inter,sans-serif;font-style:normal;padding:4px 9px;border-radius:7px;white-space:nowrap}
 .none{padding:12px 16px;color:var(--mute);display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
 .none strong{color:var(--ink)}
-.grp{padding:8px 16px 4px;border-top:1px solid var(--line);font:700 11px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
-.grp:first-of-type{border-top:0}
-.grp+.row{border-top:0}
-.row.off{opacity:.72}
 .lp{padding:10px 16px 13px;border-top:1px dashed var(--line);font-size:14px;color:var(--mute)}
 .lp strong{color:var(--ink)}
 /* Ergebnisse */
@@ -98,26 +94,26 @@ const H={
  stand:"15.12.2026, 15:31 Uhr · nur Sender, die das ganze Spiel sicher live zeigen",
  next:{t:"02:00",m:"Spurs @ Cavaliers",tag:"Nacht auf Mi",c:"NBA · Sky / WOW"}
 };
-// Vorschau: feste Reihenfolge. g: ALLE Spiele im Fenster {t,m,d,s}; s = Sender, "Sender noch offen" oder "keine Live-Übertragung"/"Nur NBA League Pass" (wird automatisch gruppiert); nx: nächster Termin inkl. Uhrzeit und Sender
+// Vorschau: je Wettbewerb ein Block; at = erster Sendetermin (ISO, deutsche Zeit) – Blöcke werden danach sortiert. g: Live-Übertragungen {t,m,d,s} nach Zeit; nx/ns: nächster Termin mit Sender
 const L=[
- {n:"Champions League",i:"eu",c:"#0b1f6b",g:[],nx:"Di 19.01.2027, 18:45 · Bodø/Glimt – Atlético, Galatasaray – Feyenoord (7. Spieltag)",ns:"DAZN"},
- {n:"Europa League",i:"eu",c:"#e8590c",g:[],nx:"Do 21.01.2027, 18:45 · Olympiakos – Hoffenheim; 21:00 · Leverkusen – Salzburg (7. Spieltag)",ns:"Sender noch offen"},
- {n:"Conference League",i:"eu",c:"#1b8a3c",g:[],nx:"Do 17.12., 21:00 · Kauno Žalgiris – Freiburg (6. Spieltag)",ns:"RTL / RTL+ / Sky / WOW"},
- {n:"1. Bundesliga",i:"fb",c:"#d20515",g:[],nx:"Fr 18.12., 20:30 · Bayern – Bremen (14. Spieltag)",ns:"Sat.1 / Joyn / Sky / WOW"},
- {n:"2. Bundesliga",i:"fb",c:"#1d3c78",g:[],nx:"Fr 18.12., 18:30 · Nürnberg – Osnabrück, Cottbus – Kiel",ns:"Sky / WOW"},
- {n:"3. Liga",i:"fb",c:"#0f6e6e",g:[],nx:"Sa 19.12., 14:00 – 18. Spieltag",ns:"MagentaSport"},
- {n:"Premier League",i:"fb",c:"#3d0b5c",g:[],nx:"Sa 19.12., 13:30 · Brentford – Newcastle",ns:"Sky / WOW"},
- {n:"Formel 1",i:"f1",c:"#15151e",g:[],nx:"Winterpause – Saisonstart 12.–14.03.2027, GP Bahrain (Rennen So 14.03.)",ns:"Sky / WOW"},
- {n:"NBA",i:"bb",c:"#c8102e",g:[
+ {n:"Champions League",at:"2027-01-19T18:45",i:"eu",c:"#0b1f6b",g:[],nx:"Di 19.01.2027, 18:45 · Bodø/Glimt – Atlético, Galatasaray – Feyenoord (7. Spieltag)",ns:"DAZN"},
+ {n:"Europa League",at:"2027-01-21T18:45",i:"eu",c:"#e8590c",g:[],nx:"Do 21.01.2027, 18:45 · Olympiakos – Hoffenheim; 21:00 · Leverkusen – Salzburg (7. Spieltag)",ns:"Sender noch offen"},
+ {n:"Conference League",at:"2026-12-17T21:00",i:"eu",c:"#1b8a3c",g:[],nx:"Do 17.12., 21:00 · Kauno Žalgiris – Freiburg (6. Spieltag)",ns:"RTL / RTL+ / Sky / WOW"},
+ {n:"1. Bundesliga",at:"2026-12-18T20:30",i:"fb",c:"#d20515",g:[],nx:"Fr 18.12., 20:30 · Bayern – Bremen (14. Spieltag)",ns:"Sat.1 / Joyn / Sky / WOW"},
+ {n:"2. Bundesliga",at:"2026-12-18T18:30",i:"fb",c:"#1d3c78",g:[],nx:"Fr 18.12., 18:30 · Nürnberg – Osnabrück, Cottbus – Kiel",ns:"Sky / WOW"},
+ {n:"3. Liga",at:"2026-12-19T14:00",i:"fb",c:"#0f6e6e",g:[],nx:"Sa 19.12., 14:00 – 18. Spieltag",ns:"MagentaSport"},
+ {n:"Premier League",at:"2026-12-19T13:30",i:"fb",c:"#3d0b5c",g:[],nx:"Sa 19.12., 13:30 · Brentford – Newcastle",ns:"Sky / WOW"},
+ {n:"Formel 1",at:"2027-03-12T00:00",i:"f1",c:"#15151e",g:[],nx:"Winterpause – Saisonstart 12.–14.03.2027, GP Bahrain (Rennen So 14.03.)",ns:"Sky / WOW"},
+ {n:"NBA",at:"2026-12-16T02:00",i:"bb",c:"#c8102e",g:[
   {t:"02:00",m:"Spurs @ Cavaliers",d:"Nacht auf Mi 16.12.",s:"Sky / WOW"},
   {t:"05:00",m:"Nuggets @ Trail Blazers",d:"Nacht auf Mi 16.12.",s:"Sky / WOW"}],
   lp:"keine weiteren Spiele – in der Nacht auf Mi nur diese 2 Partien"}
 ];
-// Ergebnisse Vortag: gleiche Reihenfolge, nur Wettbewerbe mit Spielen. r = Ergebnis in Reihenfolge von m
+// Ergebnisse Vortag: at = Anstoß des ersten Spiels, Blöcke danach sortiert, nur Wettbewerbe mit Spielen. r = Ergebnis in Reihenfolge von m
 const R=[
- {n:"Premier League",i:"fb",c:"#3d0b5c",g:[
+ {n:"Premier League",at:"2026-12-14T21:00",i:"fb",c:"#3d0b5c",g:[
   {m:"Hull City – Tottenham",r:"2:0",d:"Mo 14.12. · Kinsky (Eigentor), McBurnie (Elfmeter)"}]},
- {n:"NBA",i:"bb",c:"#c8102e",note:"Nacht auf Di 15.12.",g:[
+ {n:"NBA",at:"2026-12-15T01:00",i:"bb",c:"#c8102e",note:"Nacht auf Di 15.12.",g:[
   {m:"76ers @ Magic",r:"101:133"},
   {m:"Nets @ Pistons",r:"108:106"},
   {m:"Raptors @ Hornets",r:"99:110"},
@@ -189,29 +185,25 @@ const bd=t=>{const c=C[t]||[t.replace(/[^A-Za-zÄÖÜäöü ]/g,'').split(' ').m
 const sp=m=>m.split(/ (–|@) /);
 const tm=m=>{const p=sp(m);if(p.length<3)return `<span class="tm">${e(m)}</span>`;return `<span class="tm">${bd(p[0])}${e(p[0])} <span class="vs">${p[1]}</span> ${bd(p[2])}${e(p[2])}</span>`};
 const hd=l=>`<h3 style="background:linear-gradient(100deg,${l.c} 0%,${l.c} 55%,color-mix(in srgb,${l.c} 55%,#000) 100%)"><span>${I[l.i]||''}${e(l.n)}</span>`;
-// Gruppierung je Wettbewerb: 0 = live im TV/Stream, 1 = Sender noch offen, 2 = nicht live in Deutschland
-const GN=["Live im TV / Stream","Sender noch offen","Nicht live in Deutschland"];
-const gk=g=>/noch offen/i.test(g.s||'')?1:(!g.s||/keine|nicht live|league pass/i.test(g.s))?2:0;
-const nl=l=>l.g.filter(g=>gk(g)===0).length;
-const live=L.reduce((a,l)=>a+nl(l),0);
-const gray=s=>`<span class="tv"><i style="background:#56606c;color:#fff">${e(s||'keine Live-Übertragung')}</i></span>`;
-const rows=l=>[0,1,2].map(k=>{const r=l.g.filter(g=>gk(g)===k);return r.length?`<div class="grp">${GN[k]} · ${r.length}</div>`+r.map(g=>`<div class="row${k?' off':''}"><b>${e(g.t)}</b><div>${tm(g.m)}<span class="d">${e(g.d)}</span></div>${k?gray(g.s):tv(g.s)}</div>`).join(''):''}).join('');
+const by=(a,b)=>(a.at||'9999')<(b.at||'9999')?-1:(a.at||'9999')>(b.at||'9999')?1:0;
+const LS=[...L].sort(by),RS=[...R].sort(by);
+const live=L.reduce((a,l)=>a+l.g.length,0);
 
 document.getElementById('hd').innerHTML=`<h1>Sport-TV <em>heute</em></h1><p class="sub">${e(H.tag)} · Live in Deutschland, ${e(H.win)}</p>`+
- `<div class="chips">${L.map(l=>`<span class="chip${nl(l)?' on':''}">${e(l.n)}${nl(l)?' · '+nl(l):''}</span>`).join('')}</div>`+
+ `<div class="chips">${LS.map(l=>`<span class="chip${l.g.length?' on':''}">${e(l.n)}${l.g.length?' · '+l.g.length:''}</span>`).join('')}</div>`+
  (H.next?`<div class="next"><div class="t">${e(H.next.t)}</div><div class="m">${tm(H.next.m)}<span class="live">${e(H.next.tag||'live')}</span></div><div class="c">Nächstes Live-Spiel · ${e(H.next.c)}</div></div>`:'');
 document.getElementById('win').textContent=`${live} Übertragung${live===1?'':'en'} · ${H.win}`;
 document.getElementById('rwin').textContent=H.rwin;
 
-document.getElementById('list').innerHTML=L.map(l=>`<section class="lg">${hd(l)}<small class="${nl(l)?'on':''}">${l.g.length?nl(l)+' live'+(l.g.length>nl(l)?' · '+(l.g.length-nl(l))+' ohne':''):'keine Spiele'}</small></h3>`+
- (l.g.length?rows(l):`<div class="none"><span><strong>Nächster Termin:</strong> ${e(l.nx)}</span>${tv(l.ns)}</div>`)+
+document.getElementById('list').innerHTML=LS.map(l=>`<section class="lg">${hd(l)}<small class="${l.g.length?'on':''}">${l.g.length?l.g.length+' live':'keine Spiele'}</small></h3>`+
+ (l.g.length?l.g.map(g=>`<div class="row"><b>${e(g.t)}</b><div>${tm(g.m)}<span class="d">${e(g.d)}</span></div>${tv(g.s)}</div>`).join(''):`<div class="none"><span><strong>Nächster Termin:</strong> ${e(l.nx)}</span>${tv(l.ns)}</div>`)+
  (l.lp?`<div class="lp"><strong>Nur NBA League Pass:</strong> ${e(l.lp)}</div>`:'')+
  (l.g.length&&l.nx?`<div class="lp"><strong>Danach:</strong> ${e(l.nx)}${l.ns?' · '+e(l.ns):''}</div>`:'')+`</section>`).join('');
 
 const rr=g=>{const p=sp(g.m),s=String(g.r).split(':').map(Number),a=s[0]>s[1]?'w':s[0]<s[1]?'l':'',b=s[1]>s[0]?'w':s[1]<s[0]?'l':'';
  if(p.length<3)return `<div class="row"><span class="tm">${e(g.m)}</span><span class="sc">${e(g.r)}</span><span></span><span class="d">${e(g.d||'')}</span></div>`;
  return `<div class="row"><span class="tm h ${a}">${e(p[0])}${bd(p[0])}</span><span class="sc">${e(g.r)}</span><span class="tm ${b}">${bd(p[2])}${e(p[2])}</span>${g.d?`<span class="d">${e(g.d)}</span>`:''}</div>`};
-document.getElementById('res').innerHTML=R.length?R.map(l=>`<section class="lg res">${hd(l)}<small>${l.note?e(l.note)+' · ':''}${l.g.length} Ergebnis${l.g.length===1?'':'se'}</small></h3>${l.g.map(rr).join('')}</section>`).join(''):'<section class="lg"><div class="none">Keine Spiele im Vortageszeitraum.</div></section>';
+document.getElementById('res').innerHTML=R.length?RS.map(l=>`<section class="lg res">${hd(l)}<small>${l.note?e(l.note)+' · ':''}${l.g.length} Ergebnis${l.g.length===1?'':'se'}</small></h3>${l.g.map(rr).join('')}</section>`).join(''):'<section class="lg"><div class="none">Keine Spiele im Vortageszeitraum.</div></section>';
 
 document.getElementById('src').innerHTML=`<li>Stand: ${e(H.stand)}</li>`+Q.map(q=>`<li><a href="${e(q[1])}">${e(q[0])}</a></li>`).join('');
 }
