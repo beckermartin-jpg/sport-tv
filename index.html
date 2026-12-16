@@ -88,70 +88,59 @@ footer li{margin:3px 0}
 {
 // ===== DATEN START (täglich ersetzen) =====
 const H={
- tag:"Di 15.12.2026",
- win:"Di 15.12., 16:45 – Mi 16.12., 16:45 Uhr",
- rwin:"Mo 14.12., 16:45 – Di 15.12., 16:45 Uhr",
- stand:"15.12.2026, 16:46 Uhr · nur Sender, die das ganze Spiel sicher live zeigen",
- next:{t:"02:00",m:"Spurs @ Cavaliers",tag:"Nacht auf Mi",c:"NBA · Sky / WOW"}
+ tag:"Mi 16.12.2026",
+ win:"Mi 16.12., 06:00 – Do 17.12., 06:00 Uhr",
+ rwin:"Di 15.12., 06:00 – Mi 16.12., 06:00 Uhr",
+ stand:"16.12.2026, 05:45 Uhr · nur Sender, die das ganze Spiel sicher live zeigen",
+ next:{t:"21:00",m:"Kauno Žalgiris – Freiburg",tag:"Do 17.12.",c:"Conference League · RTL / RTL+ / Sky / WOW"}
 };
 // Vorschau: je Wettbewerb ein Block; at = erster Sendetermin (ISO, deutsche Zeit) – Blöcke werden danach sortiert. g: Live-Übertragungen {t,m,d,s} nach Zeit; nx/ns: nächster Termin mit Sender
 const L=[
  {n:"Champions League",at:"2027-01-19T18:45",i:"eu",c:"#0b1f6b",g:[],nx:"Di 19.01.2027, 18:45 · Bodø/Glimt – Atlético, Galatasaray – Feyenoord (7. Spieltag)",ns:"DAZN"},
- {n:"Europa League",at:"2027-01-21T18:45",i:"eu",c:"#e8590c",g:[],nx:"Do 21.01.2027, 18:45 · Olympiakos – Hoffenheim; 21:00 · Leverkusen – Salzburg (7. Spieltag)",ns:"Sender noch offen"},
- {n:"Conference League",at:"2026-12-17T21:00",i:"eu",c:"#1b8a3c",g:[],nx:"Do 17.12., 21:00 · Kauno Žalgiris – Freiburg (6. Spieltag)",ns:"RTL / RTL+ / Sky / WOW"},
+ {n:"Europa League",at:"2027-01-21T18:45",i:"eu",c:"#e8590c",g:[],nx:"Do 21.01.2027, 18:45 · Olympiakos – Hoffenheim, Ferencváros – Juventus, Beşiktaş – Union SG + 6 weitere (7. Spieltag)",ns:"Sender noch offen"},
+ {n:"Conference League",at:"2026-12-17T21:00",i:"eu",c:"#1b8a3c",g:[],nx:"Do 17.12., 21:00 · Kauno Žalgiris – Freiburg, Ajax – Getafe, Atalanta – Mjällby + 15 weitere (6. Spieltag, alle zeitgleich; Sender gelten für Kaunas–Freiburg, Ajax–Getafe und Atalanta–Mjällby nur Sky/WOW)",ns:"RTL / RTL+ / Sky / WOW"},
  {n:"1. Bundesliga",at:"2026-12-18T20:30",i:"fb",c:"#d20515",g:[],nx:"Fr 18.12., 20:30 · Bayern – Bremen (14. Spieltag)",ns:"Sat.1 / Joyn / Sky / WOW"},
- {n:"2. Bundesliga",at:"2026-12-18T18:30",i:"fb",c:"#1d3c78",g:[],nx:"Fr 18.12., 18:30 · Nürnberg – Osnabrück, Cottbus – Kiel",ns:"Sky / WOW"},
+ {n:"2. Bundesliga",at:"2026-12-18T18:30",i:"fb",c:"#1d3c78",g:[],nx:"Fr 18.12., 18:30 · Nürnberg – Osnabrück, Cottbus – Kiel (16. Spieltag)",ns:"Sky / WOW"},
  {n:"3. Liga",at:"2026-12-18T19:00",i:"fb",c:"#0f6e6e",g:[],nx:"Fr 18.12., 19:00 · Viktoria Köln – Waldhof Mannheim (18. Spieltag)",ns:"MagentaSport"},
- {n:"Premier League",at:"2026-12-19T13:30",i:"fb",c:"#3d0b5c",g:[],nx:"Sa 19.12., 13:30 · Brentford – Newcastle",ns:"Sky / WOW"},
+ {n:"Premier League",at:"2026-12-19T13:30",i:"fb",c:"#3d0b5c",g:[],nx:"Sa 19.12., 13:30 · Brentford – Newcastle (17. Spieltag)",ns:"Sky / WOW"},
  {n:"Formel 1",at:"2027-03-12T12:30",i:"f1",c:"#15151e",g:[],nx:"Fr 12.03.2027, 12:30 · GP Bahrain, 1. Training (Sprint-Wochenende; Rennen So 14.03., 16:00)",ns:"Sky / WOW"},
- {n:"NBA",at:"2026-12-16T02:00",i:"bb",c:"#c8102e",g:[
-  {t:"02:00",m:"Spurs @ Cavaliers",d:"Nacht auf Mi 16.12.",s:"Sky / WOW"},
-  {t:"05:00",m:"Nuggets @ Trail Blazers",d:"Nacht auf Mi 16.12.",s:"Sky / WOW"}],
-  lp:"keine weiteren Spiele – in der Nacht auf Mi nur diese 2 Partien"}
+ {n:"NBA",at:"2026-12-20T00:00",i:"bb",c:"#c8102e",g:[],
+  nx:"So 20.12., 00:00 (Nacht Sa/So) · Trail Blazers @ Hornets",ns:"Sky / WOW",
+  lp:"Nacht auf Do 17.12. kein Sky-/Prime-Spiel, alle 13 Partien: 01:00 Cavaliers @ Magic, Warriors @ Pacers, Clippers @ Hornets, Wizards @ Celtics, Suns @ Pistons · 01:30 Spurs @ Raptors, Mavericks @ Nets · 02:00 Kings @ Thunder, Knicks @ Pelicans, Heat @ Grizzlies, Jazz @ Bulls · 02:30 Bucks @ Rockets · 03:30 Lakers @ Timberwolves"}
 ];
 // Ergebnisse Vortag: at = Anstoß des ersten Spiels, Blöcke danach sortiert, nur Wettbewerbe mit Spielen. r = Ergebnis in Reihenfolge von m
 const R=[
- {n:"Premier League",at:"2026-12-14T21:00",i:"fb",c:"#3d0b5c",g:[
-  {m:"Hull City – Tottenham",r:"2:0",d:"Mo 14.12. · Kinsky (Eigentor), McBurnie (Elfmeter)"}]},
- {n:"NBA",at:"2026-12-15T01:00",i:"bb",c:"#c8102e",note:"Nacht auf Di 15.12.",g:[
-  {m:"76ers @ Magic",r:"101:133"},
-  {m:"Nets @ Pistons",r:"108:106"},
-  {m:"Raptors @ Hornets",r:"99:110"},
-  {m:"Wizards @ Celtics",r:"103:134"},
-  {m:"Bucks @ Mavericks",r:"104:119"},
-  {m:"Warriors @ Grizzlies",r:"129:135"},
-  {m:"Heat @ Bulls",r:"125:120"},
-  {m:"Knicks @ Rockets",r:"113:107"},
-  {m:"Timberwolves @ Jazz",r:"119:115"},
-  {m:"Hawks @ Suns",r:"106:124"},
-  {m:"Pelicans @ Lakers",r:"103:111"}]}
+ {n:"NBA",at:"2026-12-16T02:00",i:"bb",c:"#c8102e",note:"Nacht auf Mi 16.12.",g:[
+  {m:"Spurs @ Cavaliers",r:"117:113",d:"Wembanyama 39 Pkt."},
+  {m:"Nuggets @ Trail Blazers",r:"–",d:"Tip-off 05:00 – bei Redaktionsschluss noch nicht beendet"}]}
 ];
 const Q=[
  ["Sky – NBA-Sendeplan","https://www.sky.de/sport/nba/sendeplan"],
- ["Sports Media Watch – NBA-Spielplan","https://www.sportsmediawatch.com/tv-schedules/nba-tv-schedule/"],
- ["Monday Scoreboard (NBA-Ergebnisse 14.12.)","https://d1642.cms.socastsrm.com/2026/12/15/monday-scoreboard-289/"],
- ["Hull City – Tottenham 2:0 (Spielbericht)","https://www.wearehullcity.co.uk/news/2026/december/14/hull-city-2-0-tottenham-hotspur/"],
- ["Sky – Premier-League-Spielplan Dezember","https://sport.sky.de/premier-league-spielplan-ergebnisse/2026-12-01"],
- ["FC Bayern – 14. Spieltag","https://fcbayern.com/de/spiele/profis/bundesliga/2026-2027/fc-bayern-muenchen-sv-werder-bremen-19-12-2026/spieltag"],
- ["ran – Bayern–Bremen in Sat.1","https://ran.joyn.de/sports/fussball/bundesliga/fc-bayern-vs-werder-bremen-live-kostenlos-uebertragung-im-free-tv-in-sat1-und-im-kostenlosen-joyn-livestream-225989"],
- ["anstosszeiten.de – 3. Liga, 17. Spieltag","https://anstosszeiten.de/3-liga/spieltag-17/"],
+ ["Sky – NBA Regular Season live auf Sky Sport (Stand 15.12.)","https://sport.sky.de/nba/artikel/nba-live-uebertragung-auf-sky-sport/13380329/43458"],
+ ["Sports Media Watch – NBA-Spielplan","https://www.sportsmediawatch.com/nba-tv-schedule/"],
+ ["ESPN – Spurs 117:113 Cavaliers (15.12.)","https://www.espn.com/nba/game/_/gameId/401910115"],
+ ["Yahoo – Wembanyama führt Spurs zum 117:113","https://sports.yahoo.com/nba/articles/victor-wembanyama-takes-control-4th-040858519.html"],
+ ["NBA.com – Nuggets @ Trail Blazers (15.12.)","https://www.nba.com/game/den-vs-por-0022600367"],
+ ["Sky – Conference League, 6. Spieltag live (Sender je Spiel)","https://sport.sky.de/fussball/artikel/conference-league-uebertragung-der-spiele-live/13574708/36990"],
+ ["t-online – Kauno Žalgiris – Freiburg","https://www.t-online.de/sport/live-ticker/fussball/conference-league/sdc_fm-62661/kauno-zalgiris-freiburg-conference-league-im-liveticker.html"],
+ ["bundesliga.com – 14. Spieltag","https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14"],
+ ["bundesliga.com – Wer überträgt Bayern gegen Bremen?","https://www.bundesliga.com/de/bundesliga/news/wer-ubertragt-bayern-gegen-bremen-im-tv-40350"],
+ ["ran – Bayern–Bremen in Sat.1 und Joyn","https://ran.joyn.de/sports/fussball/bundesliga/fc-bayern-vs-werder-bremen-live-kostenlos-uebertragung-im-free-tv-in-sat1-und-im-kostenlosen-joyn-livestream-225989"],
+ ["hessenschau – 2. Bundesliga, 16. Spieltag","https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-2bl100~_matchday-16.html"],
  ["anstosszeiten.de – 3. Liga, 18. Spieltag","https://anstosszeiten.de/3-liga/spieltag-18/"],
- ["formula1.com – GP Bahrain 2027","https://www.formula1.com/en/racing/2027/bahrain"],
- ["anstosszeiten.de – 2. Bundesliga, 16. Spieltag","https://anstosszeiten.de/2-bundesliga/spieltag-16/"],
- ["DFB – 3. Liga im TV","https://www.dfb.de/news/detail/sender-und-anstosszeiten-so-laeuft-die-3-liga-im-tv-244974"],
+ ["Sky – Premier-League-Spielplan Dezember","https://sport.sky.de/premier-league-spielplan-ergebnisse/2026-12-01"],
  ["bundesliga.com – Champions League, 7. Spieltag","https://www.bundesliga.com/de/champions-league/spieltag/2026-2027/7"],
- ["SC Freiburg – Conference-League-Termine","https://www.scfreiburg.com/en/latest/first-team/news/2026-27/getting-going-against-jablonec-finishing-up-in-lithuania/"],
- ["Sky – Conference League, 6. Spieltag live (Kaunas – Freiburg auf Sky Sport 1, RTL, RTL+)","https://sport.sky.de/fussball/artikel/conference-league-uebertragung-der-spiele-live/13574708/36990"],
- ["skypaytv – EL/ECL 2026/27: RTL+ und Sky je bis zu 10 Spiele","https://www.skypaytv.de/europa-league-conference-league-uebertragung-2026-27.html"],
- ["wettbasis – EL-Übertragung: nicht jedes Spiel bei RTL+","https://www.wettbasis.com/sportwetten-news/europa-league-uebertragung-1-spieltag-2026"],
- ["Sky – Europa-League-Spielplan Januar 2027","https://sport.sky.de/uefa-europa-league-spielplan-ergebnisse/2027-01-01"],
- ["insideBW – Kaunas – Freiburg live bei RTL","https://www.insidebw.de/sc-freiburg-in-kaunas-wo-das-spiel-laeuft-und-was-fuers-achtelfinale-reicht"],
- ["netzwelt – Sportrechte 2026/27","https://www.netzwelt.de/livestream/sportrechte.html"],
- ["t-online – Liveticker 15.12.2026","https://www.t-online.de/sport/live-ticker/2026-12-15/"],
- ["leadersnet – F1-Kalender 2027","https://www.leadersnet.at/news/106153,so-teilen-sich-servustv-und-orf-die-formel-1-rennen-2027-auf.html"]
+ ["footballwebpages – Europa League 21.01.2027","https://www.footballwebpages.co.uk/uefa-europa-league/20270121"],
+ ["formula1.com – GP Bahrain 2027","https://www.formula1.com/en/racing/2027/bahrain"],
+ ["netzwelt – Sportrechte 2026/27","https://www.netzwelt.de/livestream/sportrechte.html"]
 ];
 // Teamfarben: Name -> [Kürzel, Hintergrund, Schrift]. Unbekannte Teams bekommen Grau mit Kürzel.
 const C={
+ "Ajax":["AJA","#d2122e","#fff"],"Getafe":["GET","#005999","#fff"],"Atalanta":["ATA","#1e71b8","#000"],"Mjällby":["MJA","#f5d000","#111"],
+ "Bodø/Glimt":["BOD","#ffd700","#111"],"Atlético":["ATM","#cb3524","#fff"],"Galatasaray":["GAL","#a90432","#fdb912"],"Feyenoord":["FEY","#e4002b","#fff"],
+ "Ferencváros":["FTC","#1b8a3c","#fff"],"Juventus":["JUV","#111","#fff"],"Beşiktaş":["BJK","#111","#fff"],"Union SG":["USG","#f6d300","#1d3c78"],
+ "Nürnberg":["FCN","#ad1732","#fff"],"Osnabrück":["OSN","#5b2a86","#fff"],"Cottbus":["FCE","#e2001a","#fff"],"Kiel":["KSV","#004b9a","#fff"],
+ "Kings":["SAC","#5a2d81","#fff"],"Thunder":["OKC","#007ac1","#fff"],"Pacers":["IND","#002d62","#fdbb30"],"Clippers":["LAC","#c8102e","#fff"],
  "Olympiakos":["OLY","#e2001a","#fff"],"Hoffenheim":["TSG","#1961b5","#fff"],"Leverkusen":["B04","#e32221","#000"],"Salzburg":["RBS","#d0103a","#fff"],
  "Viktoria Köln":["VIK","#c8102e","#fff"],"Waldhof Mannheim":["SVW","#0057a0","#fff"],
  "Hull City":["HUL","#f5a12d","#111"],"Tottenham":["TOT","#132257","#fff"],
