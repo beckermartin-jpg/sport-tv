@@ -88,78 +88,71 @@ footer li{margin:3px 0}
 {
 // ===== DATEN START (täglich ersetzen) =====
 const H={
- tag:"Do 17.12.2026",
- win:"Do 17.12., 06:00 – Fr 18.12., 06:00 Uhr",
- rwin:"Mi 16.12., 06:00 – Do 17.12., 06:00 Uhr",
- stand:"17.12.2026, 05:50 Uhr · nur Sender, die das ganze Spiel sicher live zeigen",
- next:{t:"21:00",m:"Kauno Žalgiris – Freiburg",tag:"Do 17.12.",c:"Conference League · RTL / RTL+ / Sky / WOW"}
+ tag:"Fr 18.12.2026",
+ win:"Fr 18.12., 06:00 – Sa 19.12., 06:00 Uhr",
+ rwin:"Do 17.12., 06:00 – Fr 18.12., 06:00 Uhr",
+ stand:"18.12.2026, 05:45 Uhr · nur Sender, die das ganze Spiel sicher live zeigen",
+ next:{t:"18:30",m:"Nürnberg – Osnabrück",tag:"Fr 18.12.",c:"2. Bundesliga · Sky / WOW"}
 };
 // Vorschau: je Wettbewerb ein Block; at = erster Sendetermin (ISO, deutsche Zeit) – Blöcke werden danach sortiert. g: Live-Übertragungen {t,m,d,s} nach Zeit; nx/ns: nächster Termin mit Sender
 const L=[
  {n:"Champions League",at:"2027-01-19T18:45",i:"eu",c:"#0b1f6b",g:[],nx:"Di 19.01.2027, 18:45 · Bodø/Glimt – Atlético, Galatasaray – Feyenoord (7. Spieltag)",ns:"DAZN"},
  {n:"Europa League",at:"2027-01-21T18:45",i:"eu",c:"#e8590c",g:[],nx:"Do 21.01.2027, 18:45 · Olympiakos – Hoffenheim, Ferencváros – Juventus, Beşiktaş – Union SG + 6 weitere (7. Spieltag)",ns:"Sender noch offen"},
- {n:"Conference League",at:"2026-12-17T21:00",i:"eu",c:"#1b8a3c",g:[
-  {t:"21:00",m:"Kauno Žalgiris – Freiburg",d:"Do 17.12., 6. Spieltag",s:"RTL / RTL+ / Sky / WOW"},
-  {t:"21:00",m:"Ajax – Getafe",d:"Do 17.12., 6. Spieltag",s:"Sky / WOW"},
-  {t:"21:00",m:"Atalanta – Mjällby",d:"Do 17.12., 6. Spieltag",s:"Sky / WOW"},
-  {t:"21:00",m:"Monaco – Lincoln Red Imps",d:"Do 17.12., 6. Spieltag",s:"Sky / WOW"},
-  {t:"21:00",m:"Crvena Zvezda – Trabzonspor",d:"Do 17.12., 6. Spieltag",s:"Sky / WOW"}],
-  nx:"Playoffs 2027 – Termine und Paarungen nach Auslosung (Ligaphase endet mit dem 6. Spieltag)",ns:"Sender noch offen"},
- {n:"1. Bundesliga",at:"2026-12-18T20:30",i:"fb",c:"#d20515",g:[],nx:"Fr 18.12., 20:30 · Bayern – Bremen (14. Spieltag)",ns:"Sat.1 / Joyn / Sky / WOW"},
- {n:"2. Bundesliga",at:"2026-12-18T18:30",i:"fb",c:"#1d3c78",g:[],nx:"Fr 18.12., 18:30 · Nürnberg – Osnabrück, Cottbus – Kiel (16. Spieltag)",ns:"Sky / WOW"},
- {n:"3. Liga",at:"2026-12-18T19:00",i:"fb",c:"#0f6e6e",g:[],nx:"Fr 18.12., 19:00 · Viktoria Köln – Waldhof Mannheim (18. Spieltag)",ns:"MagentaSport"},
+ {n:"Conference League",at:"2027-02-18T18:45",i:"eu",c:"#1b8a3c",g:[],
+  nx:"Do 18.02.2027 · Playoff-Hinspiele (Auslosung 15.01.; Anstoßzeiten offen) – Freiburg laut Berichten direkt im Achtelfinale (11.03.)",ns:"Sender noch offen"},
+ {n:"1. Bundesliga",at:"2026-12-18T20:30",i:"fb",c:"#d20515",g:[
+  {t:"20:30",m:"Bayern – Bremen",d:"Fr 18.12., 14. Spieltag",s:"Sat.1 / Joyn / Sky / WOW"}],
+  nx:"Sa 19.12., 15:30 · Mainz – Köln, Leverkusen – Frankfurt, Augsburg – Paderborn + 1 weitere (14. Spieltag)",ns:"Sky / WOW"},
+ {n:"2. Bundesliga",at:"2026-12-18T18:30",i:"fb",c:"#1d3c78",g:[
+  {t:"18:30",m:"Nürnberg – Osnabrück",d:"Fr 18.12., 16. Spieltag",s:"Sky / WOW"},
+  {t:"18:30",m:"Cottbus – Kiel",d:"Fr 18.12., 16. Spieltag",s:"Sky / WOW"}],
+  nx:"Sa 19.12., 13:00 · Wolfsburg – Bielefeld, St. Pauli – Hertha, Karlsruhe – Dresden (16. Spieltag)",ns:"Sky / WOW"},
+ {n:"3. Liga",at:"2026-12-18T19:00",i:"fb",c:"#0f6e6e",g:[
+  {t:"19:00",m:"Viktoria Köln – Waldhof Mannheim",d:"Fr 18.12., 18. Spieltag",s:"MagentaSport"}],
+  nx:"Sa 19.12., 14:00 · Regensburg – Fortuna Köln, Duisburg – Aachen, Würzburg – Großaspach + 2 weitere (18. Spieltag)",ns:"MagentaSport"},
  {n:"Premier League",at:"2026-12-19T13:30",i:"fb",c:"#3d0b5c",g:[],nx:"Sa 19.12., 13:30 · Brentford – Newcastle (17. Spieltag)",ns:"Sky / WOW"},
  {n:"Formel 1",at:"2027-03-12T12:30",i:"f1",c:"#15151e",g:[],nx:"Fr 12.03.2027, 12:30 · GP Bahrain, 1. Training (Sprint-Wochenende; Rennen So 14.03., 16:00)",ns:"Sky / WOW"},
  {n:"NBA",at:"2026-12-20T00:00",i:"bb",c:"#c8102e",g:[],
   nx:"So 20.12., 00:00 (Nacht Sa/So) · Trail Blazers @ Hornets",ns:"Sky / WOW",
-  lp:"Nacht auf Fr 18.12. kein gesichertes Sky-/Prime-Spiel, alle 3 Partien: 01:00 Trail Blazers @ Pacers, Mavericks @ 76ers · 03:00 Hawks @ Nuggets"}
+  lp:"Nacht auf Sa 19.12. kein Sky-/Prime-Spiel, alle 11 Partien: 01:00 Thunder @ Hornets, Knicks @ Wizards · 01:30 Cavaliers @ Pistons, Jazz @ Celtics, Warriors @ Raptors, Magic @ Nets · 02:00 Bulls @ Spurs, Suns @ Bucks, Rockets @ Grizzlies, Lakers @ Timberwolves, Kings @ Pelicans"}
 ];
 // Ergebnisse Vortag: at = Anstoß des ersten Spiels, Blöcke danach sortiert, nur Wettbewerbe mit Spielen. r = Ergebnis in Reihenfolge von m
 const R=[
- {n:"NBA",at:"2026-12-16T04:00",i:"bb",c:"#c8102e",note:"Nachtrag Nacht auf Mi 16.12. + Nacht auf Do 17.12.",g:[
-  {m:"Nuggets @ Trail Blazers",r:"120:111",d:"Mi 16.12. (Nachtrag) · Jokić 30 Pkt., danach Platzverweis"},
-  {m:"Cavaliers @ Magic",r:"130:112",d:"Harden 26 Pkt."},
-  {m:"Warriors @ Pacers",r:"106:129",d:"Oubre Jr. 33 Pkt."},
-  {m:"Clippers @ Hornets",r:"86:109",d:"Brandon Miller stark"},
-  {m:"Wizards @ Celtics",r:"114:119"},
-  {m:"Suns @ Pistons",r:"120:108",d:"Booker 40 Pkt."},
-  {m:"Spurs @ Raptors",r:"106:93",d:"Wembanyama 26 Pkt., 16 Reb."},
-  {m:"Mavericks @ Nets",r:"124:118",d:"Flagg 35 Pkt."},
-  {m:"Kings @ Thunder",r:"102:113",d:"Gilgeous-Alexander 27 Pkt."},
-  {m:"Knicks @ Pelicans",r:"114:113",d:"Brunson 25 Pkt., 12 Ast."},
-  {m:"Heat @ Grizzlies",r:"106:113"},
-  {m:"Jazz @ Bulls",r:"96:131",d:"Buzelis 19 Pkt."},
-  {m:"Bucks @ Rockets",r:"111:122",d:"Durant 21 Pkt."},
-  {m:"Lakers @ Timberwolves",r:"–",d:"Endstand bei Redaktionsschluss nicht bestätigt (Dončić 31 Pkt. im 1. Viertel)"}]}
+ {n:"NBA",at:"2026-12-17T03:30",i:"bb",c:"#c8102e",note:"Nachtrag Nacht auf Do 17.12. + Nacht auf Fr 18.12.",g:[
+  {m:"Lakers @ Timberwolves",r:"121:118",d:"Do 17.12. (Nachtrag) · Dončić bricht Kobe-Rekord"},
+  {m:"Mavericks @ 76ers",r:"108:111"},
+  {m:"Trail Blazers @ Pacers",r:"108:100",d:"Avdija, Morant stark"},
+  {m:"Hawks @ Nuggets",r:"122:115",d:"Alexander-Walker führt Comeback an"}]},
+ {n:"Conference League",at:"2026-12-17T21:00",i:"eu",c:"#1b8a3c",note:"Do 17.12., 6. Spieltag (letzter Spieltag der Ligaphase)",g:[
+  {m:"Kauno Žalgiris – Freiburg",r:"0:3",d:"Ginter 43., Grifo 45.+5, Rosenfelder 90.+3"},
+  {m:"Ajax – Getafe",r:"1:2"},
+  {m:"Atalanta – Mjällby",r:"4:0"},
+  {m:"Monaco – Lincoln Red Imps",r:"6:0"},
+  {m:"Panathinaikos – Brighton",r:"1:1"}]}
 ];
 const Q=[
- ["Sky – Conference League, 6. Spieltag live (Sender je Spiel)","https://sport.sky.de/fussball/artikel/conference-league-uebertragung-der-spiele-live/13574708/36990"],
- ["Sky – Sendeplan Europa/Conference League","https://www.sky.de/sport/fussball/uefa-europa-league-uefa-conference-league/sendeplan"],
- ["fussballnationalmannschaft.net – Kaunas–Freiburg bei RTL und RTL+","https://www.fussballnationalmannschaft.net/rtl-live-fussball-heute-uebertragung-hsv-schalke-free-tv-123340865.html"],
- ["UEFA – Conference League, 6. Spieltag (Anstoßzeiten)","https://www.uefa.com/uefaconferenceleague/news/02ac-2247f730220b-7fee35dea59e-1000--conference-league-matchday-6-briefing-league-phase-set-for-/"],
- ["Sky – NBA-Sendeplan","https://www.sky.de/sport/nba/sendeplan"],
- ["Sky – NBA Regular Season live auf Sky Sport (Stand 15.12.)","https://sport.sky.de/nba/artikel/nba-live-uebertragung-auf-sky-sport/13380329/34293"],
- ["Sports Media Watch – NBA-Spielplan","https://www.sportsmediawatch.com/nba-tv-schedule/"],
- ["ESPN – Nuggets 120:111 Trail Blazers","https://www.espn.com/nba/recap?gameId=401910116"],
- ["TSN – Jokić 30 Pkt. vor Platzverweis","https://www.tsn.ca/nba/article/jokic-scores-30-points-before-getting-ejected-from-nuggets-win-over-trail-blazers/"],
- ["Legion Report – Cavaliers 130:112 Magic","https://legionreport.com/cavaliers-vs-magic-recap-december-16-2026/"],
- ["Legion Report – Pacers 129:106 Warriors","https://legionreport.com/warriors-vs-pacers-recap-december-16-2026/"],
- ["VAVEL – Clippers 86:109 Hornets","https://www.vavel.com/en-us/nba/2026/12/16/1284030-clippers-vs-hornets-live-score-updates-stats-and-nba-regular-season-play-by-play.html"],
- ["Legion Report – Celtics 119:114 Wizards","https://legionreport.com/wizards-vs-celtics-recap-december-16-2026/"],
- ["Legion Report – Suns 120:108 Pistons","https://legionreport.com/suns-vs-pistons-recap-december-16-2026/"],
- ["Legion Report – Spurs 106:93 Raptors","https://legionreport.com/spurs-vs-raptors-recap-december-16-2026/"],
- ["Legion Report – Mavericks 124:118 Nets","https://legionreport.com/mavericks-vs-nets-recap-december-16-2026/"],
- ["ESPN – Thunder 113:102 Kings","https://www.espn.com/nba/boxscore/_/gameId/401910127"],
- ["Legion Report – Knicks 114:113 Pelicans","https://legionreport.com/knicks-vs-pelicans-recap-december-16-2026/"],
- ["Legion Report – Grizzlies 113:106 Heat","https://legionreport.com/heat-vs-grizzlies-recap-december-16-2026/"],
- ["Legion Report – Bulls 131:96 Jazz","https://legionreport.com/jazz-vs-bulls-recap-december-16-2026/"],
- ["Legion Report – Rockets 122:111 Bucks","https://legionreport.com/bucks-vs-rockets-recap-december-16-2026/"],
- ["ESPN – Dončić 31 Pkt. im 1. Viertel vs. Timberwolves","https://www.espn.com/nba/story/_/id/50805800/lakers-luka-doncic-scores-31-points-first-quarter-vs-timberwolves"],
- ["bundesliga.com – Wer überträgt Bayern gegen Bremen?","https://www.bundesliga.com/de/bundesliga/news/wer-ubertragt-bayern-gegen-bremen-im-tv-40350"],
+ ["bundesliga.com – Wer überträgt Bayern gegen Bremen? (Sat.1/Joyn, Sky/WOW)","https://www.bundesliga.com/de/bundesliga/news/wer-ubertragt-bayern-gegen-bremen-im-tv-40350"],
  ["ran – Bayern–Bremen in Sat.1 und Joyn","https://ran.joyn.de/sports/fussball/bundesliga/fc-bayern-vs-werder-bremen-live-kostenlos-uebertragung-im-free-tv-in-sat1-und-im-kostenlosen-joyn-livestream-225989"],
+ ["hessenschau – Bundesliga, 14. Spieltag","https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100~_matchday-14.html"],
+ ["buli-tipphilfe – 3. Liga, 18. Spieltag","https://www.buli-tipphilfe.de/3-liga-spielplan/spieltag-18"],
  ["hessenschau – 2. Bundesliga, 16. Spieltag","https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-2bl100~_matchday-16.html"],
+ ["buli-tipphilfe – Nürnberg–Osnabrück live bei Sky","https://www.buli-tipphilfe.de/sportwetten-tipps/nuernberg-osnabrueck-wett-tipp-prognose-2-bundesliga-2026-27"],
+ ["netzwelt – Viktoria Köln live (MagentaSport)","https://www.netzwelt.de/livestream/fussball/viktoria-koeln.html"],
  ["sportschau – Viktoria Köln – Waldhof Mannheim (18. Spieltag)","https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-3-liga/ma12242974/viktoria-koeln_waldhof-mannheim/blitztabelle"],
- ["Sky – Premier-League-Spielplan Dezember","https://sport.sky.de/premier-league-spielplan-ergebnisse/2026-12-01"],
+ ["Football Web Pages – Premier League 19.12.2026","https://www.footballwebpages.co.uk/premier-league/20261219"],
+ ["Sky – NBA Regular Season live auf Sky Sport (Stand 17.12.)","https://sport.sky.de/a/13380329"],
+ ["fussballnationalmannschaft.net – Kaunas 0:3 Freiburg","https://www.fussballnationalmannschaft.net/ergebnis-kauno-zalgiris-sc-freiburg-conference-league-123357767.html"],
+ ["headtopics – Freiburg mit 3:0 ins Achtelfinale","https://de.headtopics.com/news/sc-freiburg-qualifiziert-sich-mit-3-0-in-kaunas-fur-das-90838376"],
+ ["UEFA – Conference League, Ergebnisse Ligaphase","https://www.uefa.com/uefaconferenceleague/news/02a8-217779a8ad3a-b4c75bb82a48-1000--conference-league-league-phase-results-by-team/"],
+ ["112.ua – Conference League, 6. Spieltag","https://112.ua/en/liga-konferencij-17-grudna-2026-rezultati-6-go-turu-ta-klucovi-matci-turu-205538"],
+ ["Football Italia – Atalanta 4:0 Mjällby","https://football-italia.net/conference-league-liveblog-atalanta-vs-mjallby/"],
+ ["UEFA – Conference League, K.-o.-Termine/Auslosungen","https://www.uefa.com/uefaconferenceleague/news/02ac-223f77928d6a-2de79171896c-1000--conference-league-round-of-16-and-knockout-phase-play-of/"],
+ ["Yahoo – Mavericks 108:111 76ers","https://sports.yahoo.com/nba/dallas-mavericks-philadelphia-76ers-2026121720/"],
+ ["ESPN – 76ers 111:108 Mavericks","https://www.espn.com/nba/playbyplay/_/gameId/401910131"],
+ ["ESPN – Trail Blazers 108:100 Pacers","https://www.espn.com/nba/game/_/gameId/401910130/trail-blazers-pacers"],
+ ["Legion Report – Trail Blazers 108:100 Pacers","https://legionreport.com/trail-blazers-vs-pacers-recap-december-17-2026/"],
+ ["VAVEL – Hawks 122:115 Nuggets","https://www.vavel.com/en-us/nba/2026/12/17/1284194-hawks-vs-nuggets-live-score-updates-stats-and-nba-play-by-play.html"],
+ ["NerdSports – Hawks 122:115 Nuggets","https://nerdsports.com/2026/12/17/hawks-nuggets-alexander-walker-game-recap/"],
  ["bundesliga.com – Champions League, 7. Spieltag","https://www.bundesliga.com/de/champions-league/spieltag/2026-2027/7"],
  ["footballwebpages – Europa League 21.01.2027","https://www.footballwebpages.co.uk/uefa-europa-league/20270121"],
  ["formula1.com – GP Bahrain 2027","https://www.formula1.com/en/racing/2027/bahrain"],
@@ -191,7 +184,11 @@ const C={
  "Knicks":["NYK","#006bb6","#f58426"],"Rockets":["HOU","#ce1141","#fff"],
  "Timberwolves":["MIN","#0c2340","#78be20"],"Jazz":["UTA","#002b5c","#f9a01b"],
  "Hawks":["ATL","#e03a3e","#fff"],"Suns":["PHX","#1d1160","#e56020"],
- "Pelicans":["NOP","#0c2340","#c8102e"],"Lakers":["LAL","#552583","#fdb927"]
+ "Pelicans":["NOP","#0c2340","#c8102e"],"Lakers":["LAL","#552583","#fdb927"],
+ "Panathinaikos":["PAO","#007a3d","#fff"],"Brighton":["BHA","#0057b8","#fff"],
+ "Mainz":["M05","#c3141e","#fff"],"Köln":["KOE","#ed1c24","#fff"],"Frankfurt":["SGE","#111","#e1000f"],"Augsburg":["FCA","#ba3733","#fff"],"Paderborn":["SCP","#005ca9","#fff"],
+ "Regensburg":["SSV","#c8102e","#fff"],"Fortuna Köln":["SCF","#c8102e","#fff"],"Duisburg":["MSV","#004b9a","#fff"],"Aachen":["AAC","#f7d600","#111"],"Würzburg":["FWK","#c8102e","#fff"],"Großaspach":["SGS","#111","#fff"],
+ "Wolfsburg":["WOB","#65b32e","#fff"],"Bielefeld":["DSC","#004e95","#fff"],"St. Pauli":["STP","#6b4c3b","#fff"],"Hertha":["BSC","#005ca9","#fff"],"Karlsruhe":["KSC","#00599e","#fff"],"Dresden":["SGD","#fdd000","#111"]
 };
 // ===== DATEN ENDE =====
 
