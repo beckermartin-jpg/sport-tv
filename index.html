@@ -88,11 +88,11 @@ footer li{margin:3px 0}
 {
 // ===== DATEN START (täglich ersetzen) =====
 const H={
- tag:"Sa 19.12.2026",
- win:"Sa 19.12., 06:00 – So 20.12., 06:00 Uhr",
- rwin:"Fr 18.12., 06:00 – Sa 19.12., 06:00 Uhr",
- stand:"19.12.2026, 05:55 Uhr · nur Sender, die das ganze Spiel sicher live zeigen",
- next:{t:"13:00",m:"Wolfsburg – Bielefeld",tag:"Sa 19.12.",c:"2. Bundesliga · Sky / WOW"}
+ tag:"So 20.12.2026",
+ win:"So 20.12., 06:00 – Mo 21.12., 06:00 Uhr",
+ rwin:"Sa 19.12., 06:00 – So 20.12., 06:00 Uhr",
+ stand:"20.12.2026, 05:50 Uhr · nur Sender, die das ganze Spiel sicher live zeigen",
+ next:{t:"13:30",m:"Heidenheim – Braunschweig",tag:"So 20.12.",c:"2. Bundesliga · Sky / WOW"}
 };
 // Vorschau: je Wettbewerb ein Block; at = erster Sendetermin (ISO, deutsche Zeit) – Blöcke werden danach sortiert. g: Live-Übertragungen {t,m,d,s} nach Zeit; nx/ns: nächster Termin mit Sender
 const L=[
@@ -100,89 +100,103 @@ const L=[
  {n:"Europa League",at:"2027-01-21T18:45",i:"eu",c:"#e8590c",g:[],nx:"Do 21.01.2027, 18:45 · Olympiakos – Hoffenheim, Ferencváros – Juventus, Beşiktaş – Union SG + 6 weitere (7. Spieltag)",ns:"Sender noch offen"},
  {n:"Conference League",at:"2027-02-18T18:45",i:"eu",c:"#1b8a3c",g:[],
   nx:"Do 18.02.2027 · Playoff-Hinspiele (Auslosung 15.01.; Anstoßzeiten offen) – Freiburg direkt im Achtelfinale (11.03.)",ns:"Sender noch offen"},
- {n:"1. Bundesliga",at:"2026-12-19T15:30",i:"fb",c:"#d20515",g:[
-  {t:"15:30",m:"Mainz – Köln",d:"Sa 19.12., 14. Spieltag",s:"Sky / WOW"},
-  {t:"15:30",m:"Leverkusen – Frankfurt",d:"Sa 19.12., 14. Spieltag",s:"Sky / WOW"},
-  {t:"15:30",m:"Augsburg – Paderborn",d:"Sa 19.12., 14. Spieltag",s:"Sky / WOW"},
-  {t:"15:30",m:"Elversberg – HSV",d:"Sa 19.12., 14. Spieltag",s:"Sky / WOW"},
-  {t:"18:30",m:"Leipzig – Dortmund",d:"Sa 19.12., 14. Spieltag (Topspiel)",s:"Sky / WOW"}],
-  nx:"So 20.12., 15:30 · Freiburg – Stuttgart (14. Spieltag)",ns:"DAZN"},
- {n:"2. Bundesliga",at:"2026-12-19T13:00",i:"fb",c:"#1d3c78",g:[
-  {t:"13:00",m:"Wolfsburg – Bielefeld",d:"Sa 19.12., 16. Spieltag",s:"Sky / WOW"},
-  {t:"13:00",m:"St. Pauli – Hertha",d:"Sa 19.12., 16. Spieltag",s:"Sky / WOW"},
-  {t:"13:00",m:"Karlsruhe – Dresden",d:"Sa 19.12., 16. Spieltag",s:"Sky / WOW"},
-  {t:"20:30",m:"Bochum – Magdeburg",d:"Sa 19.12., 16. Spieltag",s:"Nitro / RTL+ / Sky / WOW"}],
-  nx:"So 20.12., 13:30 · Heidenheim – Braunschweig, Hannover – Kaiserslautern, Darmstadt – Fürth (16. Spieltag)",ns:"Sky / WOW"},
- {n:"3. Liga",at:"2026-12-19T14:00",i:"fb",c:"#0f6e6e",g:[
-  {t:"14:00",m:"Duisburg – Aachen",d:"Sa 19.12., 18. Spieltag",s:"MagentaSport / WDR"},
-  {t:"14:00",m:"Rostock – Münster",d:"Sa 19.12., 18. Spieltag",s:"MagentaSport / NDR"},
-  {t:"14:00",m:"Hoffenheim II – Wiesbaden",d:"Sa 19.12., 18. Spieltag",s:"MagentaSport"},
-  {t:"14:00",m:"Regensburg – Fortuna Köln",d:"Sa 19.12., 18. Spieltag",s:"MagentaSport"},
-  {t:"14:00",m:"Würzburg – Großaspach",d:"Sa 19.12., 18. Spieltag",s:"MagentaSport"},
-  {t:"16:30",m:"Meppen – Ingolstadt",d:"Sa 19.12., 18. Spieltag",s:"MagentaSport"}],
-  nx:"So 20.12., 13:30 · Stuttgart II – Saarbrücken (18. Spieltag)",ns:"MagentaSport"},
- {n:"Premier League",at:"2026-12-19T13:30",i:"fb",c:"#3d0b5c",g:[
-  {t:"13:30",m:"Brentford – Newcastle",d:"Sa 19.12., 17. Spieltag",s:"Sky / WOW"},
-  {t:"16:00",m:"Bournemouth – Coventry",d:"Sa 19.12., 17. Spieltag",s:"Sky / WOW"},
-  {t:"16:00",m:"Leeds – Fulham",d:"Sa 19.12., 17. Spieltag",s:"Sky / WOW"},
-  {t:"16:00",m:"Man City – Hull City",d:"Sa 19.12., 17. Spieltag",s:"Sky / WOW"},
-  {t:"18:30",m:"Liverpool – Tottenham",d:"Sa 19.12., 17. Spieltag",s:"Sky / WOW"}],
-  nx:"So 20.12., 15:00 · Forest – Everton, Brighton – Ipswich, Sunderland – Crystal Palace (17. Spieltag)",ns:"Sky / WOW"},
- {n:"Formel 1",at:"2027-03-12T12:30",i:"f1",c:"#15151e",g:[],nx:"Fr 12.03.2027, 12:30 · GP Bahrain, 1. Training (Sprint-Wochenende; Rennen So 14.03., 16:00)",ns:"Sky / WOW"},
- {n:"NBA",at:"2026-12-20T00:00",i:"bb",c:"#c8102e",g:[
-  {t:"00:00",m:"Trail Blazers @ Hornets",d:"Nacht Sa/So 20.12.",s:"Sky / WOW"}],
-  nx:"So 20.12., 21:00 · Wizards @ Nets",ns:"Sky / WOW",
-  lp:"Nur NBA League Pass (Nacht auf So 20.12.): 01:00 Magic @ Hawks · 02:00 Bulls @ Mavericks · 03:00 Lakers @ Nuggets"}
+ {n:"1. Bundesliga",at:"2026-12-20T15:30",i:"fb",c:"#d20515",g:[
+  {t:"15:30",m:"Freiburg – Stuttgart",d:"So 20.12., 14. Spieltag",s:"DAZN"},
+  {t:"17:30",m:"Union – Hoffenheim",d:"So 20.12., 14. Spieltag",s:"DAZN"},
+  {t:"19:30",m:"Schalke – Gladbach",d:"So 20.12., 14. Spieltag",s:"DAZN"}],
+  nx:"Fr 08.01.2027, 20:30 · Dortmund – Mainz (15. Spieltag)",ns:"Sky / WOW"},
+ {n:"2. Bundesliga",at:"2026-12-20T13:30",i:"fb",c:"#1d3c78",g:[
+  {t:"13:30",m:"Heidenheim – Braunschweig",d:"So 20.12., 16. Spieltag",s:"Sky / WOW"},
+  {t:"13:30",m:"Hannover – Kaiserslautern",d:"So 20.12., 16. Spieltag",s:"Sky / WOW"},
+  {t:"13:30",m:"Darmstadt – Fürth",d:"So 20.12., 16. Spieltag",s:"Sky / WOW"}],
+  nx:"Fr 15.01.2027, 18:30 · Bielefeld – Hannover, Fürth – Karlsruhe (17. Spieltag)",ns:"Sky / WOW"},
+ {n:"3. Liga",at:"2026-12-20T13:30",i:"fb",c:"#0f6e6e",g:[
+  {t:"13:30",m:"Stuttgart II – Saarbrücken",d:"So 20.12., 18. Spieltag",s:"MagentaSport"},
+  {t:"16:30",m:"Verl – Havelse",d:"So 20.12., 18. Spieltag",s:"MagentaSport"},
+  {t:"19:30",m:"Düsseldorf – RW Essen",d:"So 20.12., 18. Spieltag",s:"MagentaSport"}],
+  nx:"Fr 15.01.2027, 19:00 · Aachen – Hoffenheim II (19. Spieltag)",ns:"MagentaSport"},
+ {n:"Premier League",at:"2026-12-20T15:00",i:"fb",c:"#3d0b5c",g:[
+  {t:"15:00",m:"Forest – Everton",d:"So 20.12., 16. Spieltag",s:"Sky / WOW"},
+  {t:"15:00",m:"Brighton – Ipswich",d:"So 20.12., 16. Spieltag",s:"Sky / WOW"},
+  {t:"15:00",m:"Sunderland – Crystal Palace",d:"So 20.12., 16. Spieltag",s:"Sky / WOW"},
+  {t:"17:30",m:"Arsenal – Man United",d:"So 20.12., 16. Spieltag",s:"Sky / WOW"}],
+  nx:"Mo 21.12., 21:00 · Chelsea – Aston Villa (16. Spieltag)",ns:"Sky / WOW"},
+ {n:"Formel 1",at:"2027-03-12T12:30",i:"f1",c:"#15151e",g:[],nx:"Fr 12.03.2027, 12:30 · GP Bahrain, 1. Training (Rennen So 14.03., 16:00)",ns:"Sky / WOW"},
+ {n:"NBA",at:"2026-12-20T21:00",i:"bb",c:"#c8102e",g:[
+  {t:"21:00",m:"Wizards @ Nets",d:"So 20.12.",s:"Sky / WOW"}],
+  nx:"Nacht auf Di 22.12., 01:00 · Knicks @ Cavaliers",ns:"Sender noch offen",
+  lp:"Nur NBA League Pass: 21:30 Rockets @ Raptors · 22:00 Suns @ Grizzlies · 00:00 Kings @ Heat, Jazz @ Cavaliers · 01:00 Thunder @ Hawks, Spurs @ Pelicans · 02:00 Pistons @ Celtics, Warriors @ Bucks · 04:00 Pacers @ Clippers"}
 ];
 // Ergebnisse Vortag: at = Anstoß des ersten Spiels, Blöcke danach sortiert, nur Wettbewerbe mit Spielen. r = Ergebnis in Reihenfolge von m
 const R=[
- {n:"2. Bundesliga",at:"2026-12-18T18:30",i:"fb",c:"#1d3c78",note:"Fr 18.12., 16. Spieltag",g:[
-  {m:"Nürnberg – Osnabrück",r:"2:2",d:"Markhiev 31. (FE), Fernández 86. – Opitz 62., 69."},
-  {m:"Cottbus – Kiel",r:"1:0",d:"Butler 86. (FE)"}]},
- {n:"3. Liga",at:"2026-12-18T19:00",i:"fb",c:"#0f6e6e",note:"Fr 18.12., 18. Spieltag",g:[
-  {m:"Viktoria Köln – Waldhof Mannheim",r:"1:0",d:"Otto 60. (FE) · Viktoria Herbstmeister"}]},
- {n:"1. Bundesliga",at:"2026-12-18T20:30",i:"fb",c:"#d20515",note:"Fr 18.12., 14. Spieltag",g:[
-  {m:"Bayern – Bremen",r:"2:0",d:"Díaz 13., Upamecano 66."}]},
- {n:"NBA",at:"2026-12-19T01:00",i:"bb",c:"#c8102e",note:"Nacht auf Sa 19.12. (Auswahl, 12 Spiele)",g:[
-  {m:"Thunder @ Hornets",r:"109:121",d:"Allen 28 Pkt."},
-  {m:"Knicks @ Wizards",r:"105:108",d:"Brunson 28 Pkt."},
-  {m:"Warriors @ Raptors",r:"112:115",d:"Quickley 30 Pkt."},
-  {m:"Lakers @ Timberwolves",r:"131:116",d:"Dončić 42 Pkt."},
-  {m:"Clippers @ Heat",r:"106:117",d:"Prime Video"}]}
+ {n:"2. Bundesliga",at:"2026-12-19T13:00",i:"fb",c:"#1d3c78",note:"Sa 19.12., 16. Spieltag",g:[
+  {m:"Wolfsburg – Bielefeld",r:"1:1"},
+  {m:"St. Pauli – Hertha",r:"1:4"},
+  {m:"Karlsruhe – Dresden",r:"3:4"},
+  {m:"Bochum – Magdeburg",r:"2:3",d:"Hofmann 58., Rasmussen 68. – Zukowski 46., Chavez 65., 86."}]},
+ {n:"Premier League",at:"2026-12-19T13:30",i:"fb",c:"#3d0b5c",note:"Sa 19.12., 16. Spieltag",g:[
+  {m:"Brentford – Newcastle",r:"1:4",d:"Barnes 2 Tore"},
+  {m:"Bournemouth – Coventry",r:"1:1"},
+  {m:"Leeds – Fulham",r:"3:0",d:"Calvert-Lewin 2 Tore"},
+  {m:"Man City – Hull City",r:"2:1",d:"Haaland 2 Tore"},
+  {m:"Liverpool – Tottenham",r:"2:1",d:"Gakpo 2 Tore"}]},
+ {n:"3. Liga",at:"2026-12-19T14:00",i:"fb",c:"#0f6e6e",note:"Sa 19.12., 18. Spieltag",g:[
+  {m:"Regensburg – Fortuna Köln",r:"1:3"},
+  {m:"Duisburg – Aachen",r:"3:3"},
+  {m:"Würzburg – Großaspach",r:"1:3"},
+  {m:"Rostock – Münster",r:"0:1"},
+  {m:"Hoffenheim II – Wiesbaden",r:"1:0"},
+  {m:"Meppen – Ingolstadt",r:"0:2"}]},
+ {n:"1. Bundesliga",at:"2026-12-19T15:30",i:"fb",c:"#d20515",note:"Sa 19.12., 14. Spieltag",g:[
+  {m:"Mainz – Köln",r:"2:2",d:"Mainz verspielt 2:0-Führung"},
+  {m:"Leverkusen – Frankfurt",r:"4:1",d:"Moreira 2 Tore · Leverkusen Tabellenführer"},
+  {m:"Augsburg – Paderborn",r:"3:2"},
+  {m:"Elversberg – HSV",r:"1:1"},
+  {m:"Leipzig – Dortmund",r:"2:0",d:"Nkunku 10., 81. · Rot Anton (36.), Gelb-Rot Ryerson (79.)"}]},
+ {n:"NBA",at:"2026-12-20T00:00",i:"bb",c:"#c8102e",note:"Nacht auf So 20.12. (Lakers @ Nuggets: Endstand noch nicht bestätigt)",g:[
+  {m:"Trail Blazers @ Hornets",r:"119:108",d:"n. V. · Morant 31 Pkt."},
+  {m:"Magic @ Hawks",r:"91:99",d:"Alexander-Walker 24 Pkt."},
+  {m:"Bulls @ Mavericks",r:"107:128",d:"Flagg 48 Pkt."}]}
 ];
 const Q=[
  ["hessenschau – Bundesliga, 14. Spieltag","https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100~_matchday-14.html"],
- ["bundesliga.com – 14. Spieltag","https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14"],
- ["fussballnationalmannschaft.net – Bayern 2:0 Bremen","https://www.fussballnationalmannschaft.net/fussball-heute-ergebnisse-fc-bayern-werder-bremen-2-0-123358416.html"],
- ["sportschau – Bayern findet gegen Bremen zurück in die Spur","https://www.sportschau.de/fussball/bundesliga/die-bayern-finden-gegen-bremen-zurueck-in-die-spur,spielbericht-bayern-muenchen-werder-bremen-112.html"],
- ["kicker – 2. Bundesliga, 16. Spieltag","https://www.kicker.de/2-bundesliga/spieltag"],
- ["wetttippsheute – 2. Bundesliga 16. Spieltag live im TV","https://www.wetttippsheute.net/2-bundesliga-16-spieltag-live-im-tv-stream-alle-spiele-vom-18-bis-20-12-2026/"],
- ["sportwetten24 – Bochum–Magdeburg live (NITRO, RTL+, Sky, WOW)","https://wc.sportwetten24.com/magazin/vfl-bochum-1-fc-magdeburg-19-12-live-im-tv-welcher-sender-uebertraegt/"],
- ["liga-zwei.de – Kommentatoren 16. Spieltag (RTL/NITRO-Topspiel)","https://www.liga-zwei.de/wer-kommentiert-was-kommentatoren-ueberblick/"],
- ["ad-hoc-news – Nürnberg 2:2 Osnabrück, Cottbus 1:0 Kiel","https://www.ad-hoc-news.de/sport/ueberblick/nuernberg-spielt-2-2-gegen-osnabrueck-cottbus-schlaegt-kiel-1-0/70687453"],
- ["laola1 – Nürnberg sichert sich spät Remis","https://www.laola1.at/de/red/fussball/international/deutschland/2--liga/spielbericht/nuernberg-sichert-sich-spaet-remis-gegen-nachzuegler-osnabrueck/"],
- ["niederlausitz-aktuell – Cottbus 1:0 Kiel","https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/cottbus/337013/10-heimsieg-gegen-kiel-butler-elfmeter-erloest-energie-cottbus.html"],
- ["wetttippsheute – 3. Liga 18. Spieltag live im TV","https://www.wetttippsheute.net/3-liga-18-spieltag-live-im-tv-stream-spiele-18-20-12-2026/"],
- ["fussballgucken – 3. Liga live (WDR, NDR)","https://fussballgucken.info/wettbewerb/3-liga"],
- ["liga3-online – Free-TV-Spiele bis Jahresende","https://www.liga3-online.de/uebersicht-das-sind-die-free-tv-spiele-bis-ende-des-jahres-2026/"],
- ["kicker – Viktoria Köln 1:0 Mannheim","https://www.kicker.ch/vikt-koeln-gegen-mannheim-2026-liga-5233386/spielbericht"],
- ["sport1 – Viktoria Köln marschiert weiter vorneweg","https://www.sport1.de/news/fussball/3-liga/2026/12/3-liga-viktoria-koeln-marschiert-weiter-vorneweg"],
- ["Football Web Pages – Premier League 19.12.2026","https://www.footballwebpages.co.uk/premier-league/20261219"],
+ ["hessenschau – 2. Bundesliga, 16. Spieltag","https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-2bl100~_matchday-16.html"],
+ ["wetttippsheute – Bundesliga 14. Spieltag live (So alle bei DAZN)","https://www.wetttippsheute.net/bundesliga-14-spieltag-live-im-tv-stream-alle-spiele-vom-18-bis-20-12-2026/"],
+ ["fussballnationalmannschaft – Union–Hoffenheim live bei DAZN","https://www.fussballnationalmannschaft.net/fussball-heute-bundesliga-union-hoffenheim-uebertragung-123357824.html"],
+ ["goal.com – Schalke–Gladbach exklusiv bei DAZN","https://goal.com/de/meldungen/wer-zeigt-uebertraegt-schalke-04-vs-gladbach-heute-live-im-tv-und-livestream/bltd5aa9b456bd1c061"],
+ ["bundesliga.com – Leipzig 2:0 Dortmund (Spielbericht)","https://www.bundesliga.com/de/bundesliga/news/rb-leipzig-borussia-dortmund-spieltag-14-spielbericht-highlights-40497"],
+ ["news.de – Leipzig vs. Dortmund Zusammenfassung","https://www.news.de/sport/860285359/topspiel-rb-leipzig-vs-borussia-dortmund-am-19-12-2026-in-der-bundesliga-26-27-tv-spielbericht-tore-aufstellung-und-tabelle-in-der-zusammenfassung/1/"],
+ ["Sky – Leverkusen 4:1 Frankfurt","https://sport.sky.de/fussball/leverkusen-vs-frankfurt/spielbericht/563428"],
+ ["sportschau – Köln holt in Mainz noch einen Punkt","https://www.sportschau.de/fussball/bundesliga/22-nach-02-koeln-holt-in-mainz-noch-einen-punkt,spielbericht-mainz-05-koeln-100.html"],
+ ["sportschau – Augsburg schlägt Paderborn","https://sportschau.de/fussball/bundesliga/augsburg-kaempft-sich-zum-heimsieg-gegen-paderborn,spielbericht-fc-augsburg-sc-paderborn-102.html"],
+ ["HSV – 1:1 in Elversberg","https://www.hsv.de/news/hsv-trotzt-elversberg-einen-punkt-ab"],
+ ["bundesliga.com – Bochum–Magdeburg 2:3 (+ 2. BL Ergebnisse)","https://www.bundesliga.com/de/2bundesliga/news/vfl-bochum-1848-1-fc-magdeburg-spieltag-16-spielbericht-highlights-40499"],
+ ["laola1 – Magdeburg siegt knapp in Bochum","https://www.laola1.at/de/red/fussball/international/deutschland/2--liga/spielbericht/wilde-zweite-haelfte--magdeburg-siegt-knapp-in-bochum/"],
+ ["buli-tipphilfe – 3. Liga, 18. Spieltag (Ergebnisse/Termine)","https://www.buli-tipphilfe.de/3-liga-spielplan/spieltag-18"],
+ ["t-online – Stuttgart II – Saarbrücken (So 13:30)","https://www.t-online.de/sport/live-ticker/fussball/3-liga/sdc_fm-60381/stuttgart-ii-saarbruecken-3-liga-im-liveticker.html"],
+ ["netzwelt – RW Essen live bei MagentaSport","https://www.netzwelt.de/livestream/fussball/rot-weiss-essen.html"],
+ ["sportschau – Premier League 2026/27 Spiele","https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/se121880/2026-2027/spiele-und-ergebnisse"],
  ["Sport Flash – Premier League 20.12.2026","https://www.sport-flash.com/sports/football/ca/calendar/2026-12-20/premier-league-2026-2027"],
+ ["sportwetten24 – Arsenal–ManUnited live auf Sky","https://wc.sportwetten24.com/magazin/arsenal-manunited-20-12-live-im-tv-welcher-sender-uebertraegt/"],
+ ["ESPN – Brentford 1-4 Newcastle","https://www.espn.com/soccer/match/_/gameId/401879203/newcastle-united-brentford"],
+ ["ESPN – Bournemouth 1-1 Coventry","https://www.espn.com/soccer/report/_/gameId/401878740"],
+ ["ESPN – Leeds 3-0 Fulham","https://www.espn.com/soccer/report/_/gameId/401879201"],
+ ["Sky Sports – Man City 2-1 Hull","https://www.skysports.com/football/news/13623821/man-city-2-1-hull-erling-haaland-scores-twice-but-gianluigi-donnarumma-s-error-leads-to-nervy-ending-at-etihad"],
+ ["ESPN – Liverpool 2-1 Spurs","https://www.espn.com/soccer/report/_/gameId/401879200"],
  ["Sky – NBA Regular Season live auf Sky Sport","https://sport.sky.de/nba/artikel/nba-live-uebertragung-auf-sky-sport/13380329/34293"],
- ["Sky – NBA Sendeplan","https://www.sky.de/sport/nba/sendeplan"],
  ["basketball-world – Sky oder Prime: NBA heute live","https://www.basketball-world.news/artikel/sky-oder-prime-wer-zeigt-die-nba-heute-live-im-tv-und-stream-1263335"],
- ["Hoops Nightly – Trail Blazers @ Hornets 19.12.","https://hoopsnightly.com/games/2026-12-19-por-at-cha"],
- ["Sport Flash – NBA 19.12.2026","https://www.sport-flash.com/sports/basketball/us/calendar/2026-12-19/nba-2026-2027"],
- ["SI – Thunder 109:121 Hornets","https://www.si.com/nba/scoreboard/thunder-vs-hornets-12-18-2026-1859"],
- ["ESPN – Wizards 108:105 Knicks","https://www.espn.com/nba/recap?gameId=401910135"],
- ["ESPN – Raptors 115:112 Warriors","https://www.espn.com/nba/recap/_/gameId/401910139"],
- ["ESPN – Lakers 131:116 Timberwolves","https://www.espn.com/nba/game/_/gameId/401910142"],
- ["Legion Report – Heat 117:106 Clippers","https://legionreport.com/clippers-vs-heat-recap-december-18-2026/"],
+ ["Sport Flash – NBA 20.12.2026","https://www.sport-flash.com/sports/basketball/uk/calendar/2026-12-20"],
+ ["nba.com – Spiele 19.12.2026","https://www.nba.com/games?date=2026-12-19"],
+ ["ABC News – Trail Blazers 119-108 Hornets (OT)","https://abcnews.com/Sports/wireStory/toumani-camaras-points-ot-trail-blazers-end-hornets-139067929"],
+ ["Legion Report – Hawks 99, Magic 91","https://legionreport.com/magic-vs-hawks-recap-december-19-2026/"],
+ ["US News – Mavericks 128-107 Bulls (Flagg 48)","https://www.usnews.com/news/sports/articles/2026-12-19/flagg-scores-season-high-48-in-final-game-as-a-teen-leading-the-mavericks-over-the-bulls-128-107"],
+ ["anstosszeiten – Bundesliga 15. Spieltag","https://anstosszeiten.de/bundesliga/spieltag-15/"],
+ ["anstosszeiten – 2. Bundesliga Spielplan","https://anstosszeiten.de/2-bundesliga/spielplan/"],
+ ["anstosszeiten – 3. Liga 19. Spieltag","https://anstosszeiten.de/3-liga/spieltag-19/"],
  ["bundesliga.com – Champions League, 7. Spieltag","https://www.bundesliga.com/de/champions-league/spieltag/2026-2027/7"],
- ["footballwebpages – Europa League 21.01.2027","https://www.footballwebpages.co.uk/uefa-europa-league/20270121"],
  ["UEFA – Conference League, K.-o.-Termine","https://www.uefa.com/uefaconferenceleague/news/02ac-223f77928d6a-2de79171896c-1000--conference-league-round-of-16-and-knockout-phase-play-of/"],
- ["formula1.com – GP Bahrain 2027","https://www.formula1.com/en/racing/2027/bahrain"],
+ ["formula1.com – Kalender 2027","https://www.formula1.com/en/racing/2027"],
+ ["formula1.com – Startzeiten 2027","https://formula1.com/en/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G"],
  ["netzwelt – Sportrechte 2026/27","https://www.netzwelt.de/livestream/sportrechte.html"]
 ];
 // Teamfarben: Name -> [Kürzel, Hintergrund, Schrift]. Unbekannte Teams bekommen Grau mit Kürzel.
@@ -224,7 +238,9 @@ const C={
  "Meppen":["SVM","#004b9a","#fff"],"Ingolstadt":["FCI","#111","#e2001a"],"Stuttgart II":["VFB","#e32219","#fff"],"Saarbrücken":["FCS","#004b9a","#fff"],
  "Bournemouth":["BOU","#da291c","#111"],"Coventry":["COV","#59cbe8","#111"],"Leeds":["LEE","#fff","#1d428a"],"Fulham":["FUL","#fff","#111"],
  "Man City":["MCI","#6cabdd","#fff"],"Liverpool":["LIV","#c8102e","#fff"],"Forest":["NFO","#dd0000","#fff"],"Everton":["EVE","#003399","#fff"],
- "Ipswich":["IPS","#0044aa","#fff"],"Sunderland":["SUN","#eb172b","#fff"],"Crystal Palace":["CRY","#1b458f","#fff"]
+ "Ipswich":["IPS","#0044aa","#fff"],"Sunderland":["SUN","#eb172b","#fff"],"Crystal Palace":["CRY","#1b458f","#fff"],
+ "Union":["FCU","#d4011d","#fff"],"Schalke":["S04","#004d9d","#fff"],"Gladbach":["BMG","#111","#fff"],"Arsenal":["ARS","#ef0107","#fff"],"Man United":["MUN","#da291c","#fff"],
+ "Chelsea":["CHE","#034694","#fff"],"Aston Villa":["AVL","#670e36","#95bfe5"],"Verl":["SCV","#111","#fff"],"Havelse":["TSV","#0057a0","#fff"],"Düsseldorf":["F95","#e2001a","#fff"],"RW Essen":["RWE","#c8102e","#fff"]
 };
 // ===== DATEN ENDE =====
 
