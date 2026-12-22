@@ -88,11 +88,11 @@ footer li{margin:3px 0}
 {
 // ===== DATEN START (täglich ersetzen) =====
 const H={
- tag:"Mo 21.12.2026",
- win:"Mo 21.12., 06:00 – Di 22.12., 06:00 Uhr",
- rwin:"Fr 18.12., 06:00 – Mo 21.12., 06:00 Uhr (Wochenende)",
- stand:"21.12.2026, 06:20 Uhr · nur Sender, die das ganze Spiel sicher live zeigen",
- next:{t:"21:00",m:"Chelsea – Aston Villa",tag:"Mo 21.12.",c:"Premier League · Sky / WOW"}
+ tag:"Di 22.12.2026",
+ win:"Di 22.12., 06:00 – Mi 23.12., 06:00 Uhr",
+ rwin:"Mo 21.12., 06:00 – Di 22.12., 06:00 Uhr",
+ stand:"22.12.2026, 06:50 Uhr · nur Sender, die das ganze Spiel sicher live zeigen",
+ next:{t:"02:00",m:"Pistons @ Thunder",tag:"Nacht auf Mi 23.12.",c:"NBA · Sky / WOW"}
 };
 // Vorschau: je Wettbewerb ein Block; at = erster Sendetermin (ISO, deutsche Zeit) – Blöcke werden danach sortiert. g: Live-Übertragungen {t,m,d,s} nach Zeit; nx/ns: nächster Termin mit Sender
 const L=[
@@ -106,106 +106,41 @@ const L=[
   nx:"Fr 15.01.2027, 18:30 · Bielefeld – Hannover, Fürth – Karlsruhe (17. Spieltag)",ns:"Sky / WOW"},
  {n:"3. Liga",at:"2027-01-15T19:00",i:"fb",c:"#0f6e6e",g:[],
   nx:"Fr 15.01.2027, 19:00 · Aachen – Hoffenheim II (19. Spieltag)",ns:"MagentaSport"},
- {n:"Premier League",at:"2026-12-21T21:00",i:"fb",c:"#3d0b5c",g:[
-  {t:"21:00",m:"Chelsea – Aston Villa",d:"Mo 21.12., 16. Spieltag",s:"Sky / WOW"}],
+ {n:"Premier League",at:"2026-12-26T13:30",i:"fb",c:"#3d0b5c",g:[],
   nx:"Sa 26.12., 13:30 · Aston Villa – Leeds (17. Spieltag)",ns:"Sky / WOW"},
  {n:"Formel 1",at:"2027-03-12T12:30",i:"f1",c:"#15151e",g:[],nx:"Fr 12.03.2027, 12:30 · GP Bahrain, 1. Training (Rennen So 14.03., 16:00)",ns:"Sky / WOW"},
- {n:"NBA",at:"2026-12-22T01:00",i:"bb",c:"#c8102e",g:[
-  {t:"01:00",m:"Knicks @ Cavaliers",d:"Nacht auf Di 22.12.",s:"Sky / WOW"}],
-  nx:"Nacht auf Mi 23.12., 02:00 · Pistons @ Thunder",ns:"Sky / WOW",
-  lp:"01:00 Kings @ Magic, 76ers @ Hornets · 01:30 Bulls @ Heat, Trail Blazers @ Nets · 02:00 Grizzlies @ Pelicans, Bucks @ Spurs, Suns @ Timberwolves · 04:00 Pacers @ Lakers · 04:30 Nuggets @ Clippers"}
+ {n:"NBA",at:"2026-12-23T02:00",i:"bb",c:"#c8102e",g:[
+  {t:"02:00",m:"Pistons @ Thunder",d:"Nacht auf Mi 23.12.",s:"Sky / WOW"},
+  {t:"04:30",m:"Mavericks @ Warriors",d:"Nacht auf Mi 23.12.",s:"Sky / WOW"}],
+  nx:"Fr 25.12., 17:55 · Spurs @ Knicks (Christmas Day)",ns:"Sky / WOW",
+  lp:"01:00 Raptors @ Wizards"}
 ];
 // Ergebnisse Vortag: at = Anstoß des ersten Spiels, Blöcke danach sortiert, nur Wettbewerbe mit Spielen. r = Ergebnis in Reihenfolge von m
 const R=[
- {n:"2. Bundesliga",at:"2026-12-18T18:30",i:"fb",c:"#1d3c78",note:"Fr 18.–So 20.12., 16. Spieltag",g:[
-  {m:"Nürnberg – Osnabrück",r:"2:2",d:"Fr 18.12."},
-  {m:"Cottbus – Kiel",r:"1:0",d:"Fr 18.12."},
-  {m:"Wolfsburg – Bielefeld",r:"1:1",d:"Sa 19.12."},
-  {m:"St. Pauli – Hertha",r:"1:4",d:"Sa 19.12."},
-  {m:"Karlsruhe – Dresden",r:"3:4",d:"Sa 19.12."},
-  {m:"Bochum – Magdeburg",r:"2:3",d:"Sa 19.12."},
-  {m:"Heidenheim – Braunschweig",r:"3:2",d:"So 20.12. · Hennrich, Schöppner, Costly – Ehlers, Awuah"},
-  {m:"Hannover – Kaiserslautern",r:"3:1",d:"So 20.12."},
-  {m:"Darmstadt – Fürth",r:"2:0",d:"So 20.12."}]},
- {n:"3. Liga",at:"2026-12-18T19:00",i:"fb",c:"#0f6e6e",note:"Fr 18.–So 20.12., 18. Spieltag",g:[
-  {m:"Viktoria Köln – Waldhof Mannheim",r:"1:0",d:"Fr 18.12. · Viktoria Herbstmeister"},
-  {m:"Regensburg – Fortuna Köln",r:"1:3",d:"Sa 19.12."},
-  {m:"Duisburg – Aachen",r:"3:3",d:"Sa 19.12."},
-  {m:"Würzburg – Großaspach",r:"1:3",d:"Sa 19.12."},
-  {m:"Rostock – Münster",r:"0:1",d:"Sa 19.12."},
-  {m:"Hoffenheim II – Wiesbaden",r:"1:0",d:"Sa 19.12."},
-  {m:"Meppen – Ingolstadt",r:"0:2",d:"Sa 19.12."},
-  {m:"Stuttgart II – Saarbrücken",r:"0:2",d:"So 20.12. · Lee 2 Tore"},
-  {m:"Verl – Havelse",r:"4:3",d:"So 20.12. · Kaube 2 Tore"},
-  {m:"Düsseldorf – RW Essen",r:"2:1",d:"So 20.12. · Schleusener 21., 57. – Sietan 7."}]},
- {n:"1. Bundesliga",at:"2026-12-18T20:30",i:"fb",c:"#d20515",note:"Fr 18.–So 20.12., 14. Spieltag (danach Winterpause)",g:[
-  {m:"Bayern – Bremen",r:"2:0",d:"Fr 18.12. · Díaz, Upamecano"},
-  {m:"Mainz – Köln",r:"2:2",d:"Sa 19.12."},
-  {m:"Leverkusen – Frankfurt",r:"4:1",d:"Sa 19.12."},
-  {m:"Augsburg – Paderborn",r:"3:2",d:"Sa 19.12."},
-  {m:"Elversberg – HSV",r:"1:1",d:"Sa 19.12."},
-  {m:"Leipzig – Dortmund",r:"2:0",d:"Sa 19.12. · Nkunku 2 Tore"},
-  {m:"Freiburg – Stuttgart",r:"2:1",d:"So 20.12. · Suzuki 16., Gotō 90.+4 – Mittelstädt 48."},
-  {m:"Union – Hoffenheim",r:"1:5",d:"So 20.12."},
-  {m:"Schalke – Gladbach",r:"2:1",d:"So 20.12. · Hwang 30., Ayhan 90.+4 – Kleindienst 50."}]},
- {n:"NBA",at:"2026-12-19T01:00",i:"bb",c:"#c8102e",note:"Nächte auf Sa, So und Mo (Auswahl)",g:[
-  {m:"Thunder @ Hornets",r:"109:121",d:"Nacht auf Sa 19.12."},
-  {m:"Clippers @ Heat",r:"106:117",d:"Nacht auf Sa 19.12."},
-  {m:"Trail Blazers @ Hornets",r:"119:108",d:"Nacht auf So 20.12. · n. V."},
-  {m:"Lakers @ Nuggets",r:"114:106",d:"Nacht auf So 20.12."},
-  {m:"Wizards @ Nets",r:"102:105",d:"So 20.12."},
-  {m:"Thunder @ Hawks",r:"120:110",d:"Nacht auf Mo 21.12."},
-  {m:"Pistons @ Celtics",r:"115:118",d:"Nacht auf Mo 21.12."}]},
- {n:"Premier League",at:"2026-12-19T13:30",i:"fb",c:"#3d0b5c",note:"Sa 19.–So 20.12., 16. Spieltag",g:[
-  {m:"Brentford – Newcastle",r:"1:4",d:"Sa 19.12."},
-  {m:"Bournemouth – Coventry",r:"1:1",d:"Sa 19.12."},
-  {m:"Leeds – Fulham",r:"3:0",d:"Sa 19.12."},
-  {m:"Man City – Hull City",r:"2:1",d:"Sa 19.12."},
-  {m:"Liverpool – Tottenham",r:"2:1",d:"Sa 19.12."},
-  {m:"Forest – Everton",r:"2:1",d:"So 20.12. · Ndoye, Delap"},
-  {m:"Brighton – Ipswich",r:"4:0",d:"So 20.12. · Gómez 2 Tore"},
-  {m:"Sunderland – Crystal Palace",r:"2:2",d:"So 20.12."},
-  {m:"Arsenal – Man United",r:"3:2",d:"So 20.12. · Havertz entscheidet"}]}
+ {n:"Premier League",at:"2026-12-21T21:00",i:"fb",c:"#3d0b5c",note:"Mo 21.12., 16. Spieltag",g:[
+  {m:"Chelsea – Aston Villa",r:"0:2",d:"Mo 21.12. · Alysson 9., 37.; Gelb-Rot João Gomes 55."}]},
+ {n:"NBA",at:"2026-12-22T01:00",i:"bb",c:"#c8102e",note:"Nacht auf Di 22.12. (Auswahl)",g:[
+  {m:"Knicks @ Cavaliers",r:"100:107",d:"Nacht auf Di 22.12."},
+  {m:"Bulls @ Heat",r:"122:128",d:"Nacht auf Di 22.12."}]}
 ];
 const Q=[
- ["sky.de – NBA Sendeplan (Knicks @ Cavaliers, Pistons @ Thunder)","https://www.sky.de/sport/nba/sendeplan"],
- ["JustWatch – Cavaliers–Knicks 22.12. (Sky / WOW)","https://sports.justwatch.com/de/basketball/NBA/new-york-knicks-cleveland-cavaliers"],
- ["ballports – Wo läuft die NBA (Sky/WOW)","https://ballports.com/wo-laeuft-nba"],
- ["Sport Flash – NBA 21.12.2026 (MEZ)","https://www.sport-flash.com/sports/basketball/ch/calendar/2026-12-21"],
- ["sportschau – Premier League 2026/27 Spiele (Chelsea–Villa Mo 21:00)","https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/se121880/2026-2027/spiele-und-ergebnisse"],
- ["chelseafc.com – Chelsea v Aston Villa 21.12.2026","https://www.chelseafc.com/en/match/chelsea-vs-aston-villa-english-premier-league-2026-12-21"],
- ["PremierLeagueNewsNow – Weihnachtsspielplan 2026/27","https://premierleaguenewsnow.com/2026/12/09/premier-league-christmas-fixtures-2026-27/"],
+ ["sky.de – NBA Sendeplan (Pistons @ Thunder 02:00, Mavericks @ Warriors 04:30, Weihnachtsspiele)","https://www.sky.de/sport/nba/sendeplan"],
+ ["basketball-world – Sky oder Prime: NBA diese Woche","https://www.basketball-world.news/artikel/sky-oder-prime-wer-zeigt-die-nba-heute-live-im-tv-und-stream-1263335"],
+ ["news.de – Thunder vs. Pistons auf Sky","https://www.news.de/sport/860290453/oklahoma-city-thunder-detroit-pistons-im-nba-live-stream-auf-sky-und-im-game-pass-basketball-live-mit-team-von-isaiah-hartenstein/1/"],
+ ["Sport Flash – NBA 22.12.2026 (ET)","https://www.sport-flash.com/sports/basketball/us/calendar/2026-12-22"],
+ ["legz – NBA 22.12.2026 (Spielorte)","https://www.legz.com.au/nba/matches?date=2026-12-22"],
+ ["ESPN – Chelsea 0-2 Aston Villa (21.12.2026)","https://www.espn.com/soccer/report/_/gameId/401879202"],
+ ["avfc.co.uk – Report Chelsea 0-2 Aston Villa","https://www.avfc.co.uk/news/2026/december/21/report-chelsea-0-2-aston-villa/"],
+ ["VAVEL – Knicks 100-107 Cavaliers","https://www.vavel.com/en-us/nba/2026/12/21/1284778-knicks-vs-cavaliers-live-score-updates-stats-and-nba-regular-season-play-by-play.html"],
+ ["legionreport – Cavaliers 107, Knicks 100","https://legionreport.com/knicks-vs-cavaliers-recap-december-21-2026/"],
+ ["ESPN – Heat 128-122 Bulls (21.12.2026)","https://www.espn.com/nba/game/_/gameId/401910163/bulls-heat"],
+ ["premierleague.com – Weihnachtsspielplan (Villa–Leeds 26.12., 12:30 UK)","https://www.premierleague.com/en/news/4713230"],
  ["netzwelt – Sportrechte 2026/27 (PL komplett bei Sky)","https://www.netzwelt.de/livestream/sportrechte.html"],
- ["hessenschau – Bundesliga, 14. Spieltag","https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100~_matchday-14.html"],
- ["bundesliga.com – Freiburg 2:1 Stuttgart (Liveticker)","https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14/sport-club-freiburg-vs-vfb-stuttgart/liveticker"],
- ["bundesliga.com – Schalke 2:1 Gladbach (Liveticker)","https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14/fc-schalke-04-vs-borussia-moenchengladbach/liveticker"],
- ["ESPN – Union Berlin 1-5 Hoffenheim","https://www.espn.com/soccer/match/_/gameId/401884694"],
- ["sport.de – Union–Hoffenheim 1:5","https://www.sport.de/fussball/deutschland-bundesliga/ma12194308/1-fc-union-berlin_tsg-hoffenheim/liveticker/"],
- ["hessenschau – 2. Bundesliga, 16. Spieltag","https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-2bl100~_matchday-16.html"],
- ["bundesliga.com – Heidenheim 3:2 Braunschweig","https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/16/1-fc-heidenheim-1846-vs-eintracht-braunschweig/liveticker"],
- ["fussballnationalmannschaft.net – Hannover–Lautern Endstand 3:1","https://www.fussballnationalmannschaft.net/fussball-heute-2-liga-hannover-kaiserslautern-aufstellung-tv-123358452.html"],
- ["sportschau/NDR – Hannover schlägt Kaiserslautern","https://www.sportschau.de/regional/ndr/hannover-96-gewinnt-voellig-verruecktes-spiel-gegen-kaiserslautern,hannover-1470.html"],
- ["ad-hoc-news – Darmstadt schlägt Fürth 2:0","https://www.ad-hoc-news.de/sport/ueberblick/darmstadt-schlaegt-fuerth-2-0-und-klettert-auf-rang-zwoelf/70691210"],
- ["bundesliga.com – Bochum–Magdeburg 2:3 (+ 2. BL Ergebnisse)","https://www.bundesliga.com/de/2bundesliga/news/vfl-bochum-1848-1-fc-magdeburg-spieltag-16-spielbericht-highlights-40499"],
- ["t-online – Düsseldorf 2:1 RW Essen (Ticker)","https://www.t-online.de/sport/live-ticker/fussball/3-liga/sdc_fm-60375/duesseldorf-rw-essen-3-liga-im-liveticker.html"],
- ["news.de – Stuttgart II 0:2 Saarbrücken","https://www.news.de/sport/860286745/vfb-stuttgart-ii-vs-1-fc-saarbruecken-am-20-12-2026-in-der-3-liga-26-27-tv-spielbericht-tore-aufstellung-und-tabelle-in-der-zusammenfassung/1/"],
- ["news.de – Verl 4:3 Havelse","https://www.news.de/sport/860286904/sc-verl-vs-tsv-havelse-am-20-12-2026-in-der-3-liga-26-27-tv-spielbericht-tore-aufstellung-und-tabelle-in-der-zusammenfassung/1/"],
- ["Osthessen-Zeitung – 3. Liga am Sonntag","https://www.osthessen-zeitung.de/einzelansicht/news/2026/dezember/die-3-liga-am-heutigen-sonntag-aktuell"],
- ["buli-tipphilfe – 3. Liga, 18. Spieltag","https://www.buli-tipphilfe.de/3-liga-spielplan/spieltag-18"],
- ["ESPN – Arsenal 3-2 Man Utd","https://www.espn.com/soccer/report/_/gameId/401879204"],
- ["ESPN – Brighton 4-0 Ipswich","https://www.espn.com/soccer/report/_/gameId/401878739"],
- ["Sky Sports – Forest 2-1 Everton","https://www.skysports.com/football/nottingham-forest-vs-everton/report/559602"],
- ["Sky Sports – Sunderland 2-2 Crystal Palace","https://www.skysports.com/football/sunderland-vs-crystal-palace/report/559603"],
- ["ESPN – Brentford 1-4 Newcastle","https://www.espn.com/soccer/match/_/gameId/401879203/newcastle-united-brentford"],
- ["ESPN – Liverpool 2-1 Spurs","https://www.espn.com/soccer/report/_/gameId/401879200"],
- ["ESPN – Lakers 114-106 Nuggets","https://www.espn.com/nba/recap?gameId=401910148"],
- ["NBA.com – Nets 105, Wizards 102","https://www.nba.com/watch/video/game-recap-nets-105-wizards-102"],
- ["ESPN – Thunder 120-110 Hawks","https://www.espn.com/nba/recap?gameId=401910154"],
- ["ESPN – Celtics 118-115 Pistons","https://www.espn.com/nba/game/_/gameId/401910156"],
- ["ABC News – Trail Blazers 119-108 Hornets (OT)","https://abcnews.com/Sports/wireStory/toumani-camaras-points-ot-trail-blazers-end-hornets-139067929"],
- ["anstosszeiten – Bundesliga 15. Spieltag","https://anstosszeiten.de/bundesliga/spieltag-15/"],
- ["anstosszeiten – 2. Bundesliga Spielplan","https://anstosszeiten.de/2-bundesliga/spielplan/"],
- ["anstosszeiten – 3. Liga 19. Spieltag","https://anstosszeiten.de/3-liga/spieltag-19/"],
+ ["anstosszeiten – Bundesliga 15. Spieltag (Dortmund–Mainz Fr 20:30)","https://anstosszeiten.de/bundesliga/spieltag-15/"],
+ ["bundesliga.com – 15. Spieltag 2026/27","https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/15"],
+ ["anstosszeiten – 2. Bundesliga 17. Spieltag","https://anstosszeiten.de/2-bundesliga/spieltag-17/"],
+ ["hessenschau – 2. Bundesliga, 17. Spieltag","https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-2bl100~_matchday-17.html"],
+ ["anstosszeiten – Aachen–Hoffenheim II (3. Liga, 19. Spieltag)","https://anstosszeiten.de/3-liga/spiel/alemannia-aachen-hoffenheim-ii/"],
  ["bundesliga.com – Champions League, 7. Spieltag","https://www.bundesliga.com/de/champions-league/spieltag/2026-2027/7"],
  ["UEFA – Conference League, K.-o.-Termine","https://www.uefa.com/uefaconferenceleague/news/02ac-223f77928d6a-2de79171896c-1000--conference-league-round-of-16-and-knockout-phase-play-of/"],
  ["formula1.com – Kalender 2027","https://www.formula1.com/en/racing/2027"]
