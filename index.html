@@ -88,10 +88,10 @@ footer li{margin:3px 0}
 {
 // ===== DATEN START (täglich ersetzen) =====
 const H={
- tag:"Mi 23.12.2026",
- win:"Mi 23.12., 06:00 – Do 24.12., 06:00 Uhr",
- rwin:"Di 22.12., 06:00 – Mi 23.12., 06:00 Uhr",
- stand:"23.12.2026, 06:00 Uhr · nur Sender, die das ganze Spiel sicher live zeigen",
+ tag:"Do 24.12.2026",
+ win:"Do 24.12., 06:00 – Fr 25.12., 06:00 Uhr",
+ rwin:"Mi 23.12., 06:00 – Do 24.12., 06:00 Uhr",
+ stand:"24.12.2026, 06:00 Uhr · nur Sender, die das ganze Spiel sicher live zeigen",
  next:{t:"17:55",m:"Spurs @ Knicks",tag:"Fr 25.12. (Christmas Day)",c:"NBA · Sky / WOW"}
 };
 // Vorschau: je Wettbewerb ein Block; at = erster Sendetermin (ISO, deutsche Zeit) – Blöcke werden danach sortiert. g: Live-Übertragungen {t,m,d,s} nach Zeit; nx/ns: nächster Termin mit Sender
@@ -110,37 +110,42 @@ const L=[
   nx:"Sa 26.12., 13:30 · Aston Villa – Leeds (17. Spieltag)",ns:"Sky / WOW"},
  {n:"Formel 1",at:"2027-03-12T12:30",i:"f1",c:"#15151e",g:[],nx:"Fr 12.03.2027, 12:30 · GP Bahrain, 1. Training (Rennen So 14.03., 16:00)",ns:"Sky / WOW"},
  {n:"NBA",at:"2026-12-25T17:55",i:"bb",c:"#c8102e",g:[],
-  nx:"Fr 25.12., 17:55 · Spurs @ Knicks (Christmas Day; danach 20:30 Heat @ Celtics, 23:00 76ers @ Lakers)",ns:"Sky / WOW (17:55 auch frei auf Sky Sport YouTube)",
-  lp:"Nacht auf Do 24.12.: 01:00 Cavaliers @ Wizards, Pistons @ Hawks, Hornets @ Magic · 01:30 Rockets @ 76ers, Bulls @ Heat, Trail Blazers @ Celtics, Spurs @ Nets, Jazz @ Knicks · 02:00 Timberwolves @ Bucks, Raptors @ Grizzlies, Thunder @ Pelicans · 03:00 Pacers @ Suns · 04:00 Nuggets @ Lakers, Mavericks @ Kings · 04:30 Warriors @ Clippers"}
+  nx:"Fr 25.12., 17:55 · Spurs @ Knicks (Christmas Day; danach 20:30 Heat @ Celtics, 23:00 76ers @ Lakers)",ns:"Sky / WOW",
+  lp:"Heiligabend: keine NBA-Spiele in der Nacht auf Fr 25.12."}
 ];
 // Ergebnisse Vortag: at = Anstoß des ersten Spiels, Blöcke danach sortiert, nur Wettbewerbe mit Spielen. r = Ergebnis in Reihenfolge von m
 const R=[
- {n:"NBA",at:"2026-12-23T01:00",i:"bb",c:"#c8102e",note:"Nacht auf Mi 23.12. (Mavericks @ Warriors: Endstand noch nicht bestätigt)",g:[
-  {m:"Raptors @ Wizards",r:"102:109",d:"Nacht auf Mi 23.12. · Wizards mit Schlussviertel-Rally"},
-  {m:"Pistons @ Thunder",r:"127:117",d:"Nacht auf Mi 23.12. · Pistons mit 20 Dreiern (Saisonbestwert)"}]}
+ {n:"NBA",at:"2026-12-24T01:00",i:"bb",c:"#c8102e",note:"Nacht auf Do 24.12. (übrige 9 Spiele: Endstand noch nicht bestätigt)",g:[
+  {m:"Hornets @ Magic",r:"129:114",d:"Brandon Miller 35 Pkt."},
+  {m:"Rockets @ 76ers",r:"124:97",d:"Durant 26 Pkt."},
+  {m:"Bulls @ Heat",r:"143:110",d:"Hield 25 Pkt. von der Bank"},
+  {m:"Spurs @ Nets",r:"94:90",d:"Wembanyama 25 Pkt., 16 Reb."},
+  {m:"Jazz @ Knicks",r:"127:114",d:"Markkanen 30 Pkt.; Jazz beenden 5er-Pleitenserie"},
+  {m:"Thunder @ Pelicans",r:"108:98",d:"Aday Mara 25 Pkt. (Karrierebestwert)"}]}
 ];
 const Q=[
- ["sky.de – NBA Sendeplan (keine Sky-Spiele Nacht auf Do 24.12.; Christmas Day 17:55/20:30/23:00)","https://www.sky.de/sport/nba/sendeplan"],
- ["sport.sky.de – NBA Regular Season live auf Sky (Week 10, Spurs @ Knicks frei auf YouTube)","https://sport.sky.de/nba/artikel/nba-live-uebertragung-auf-sky-sport/13380329/43458"],
- ["basketball-world – Sky oder Prime: NBA diese Woche","https://www.basketball-world.news/artikel/sky-oder-prime-wer-zeigt-die-nba-heute-live-im-tv-und-stream-1263335"],
- ["dslweb – NBA bei Prime Video (keine Spielliste für 23.–25.12.)","https://www.dslweb.de/amazon-prime-nba.php"],
- ["Sport Flash – NBA 23.12.2026 (ET)","https://www.sport-flash.com/sports/basketball/us/calendar/2026-12-23"],
- ["legz – NBA 23.12.2026 (Spielorte)","https://www.legz.com.au/nba/matches?date=2026-12-23"],
- ["KRMG/AP – Pistons beat Thunder 127-117","https://krmg.com/2026/12/22/pistons-beat-the-thunder-127-117-in-a-matchup-of-short-handed-teams/"],
- ["legionreport – Pistons 127, Thunder 117","https://legionreport.com/pistons-vs-thunder-recap-december-22-2026/"],
- ["Raptors Republic – Wizards 109, Raptors 102","https://raptorsrepublic.com/2026/12/22/quick-reaction-wizards-109-raptors-102/"],
- ["legionreport – Wizards 109, Raptors 102","https://legionreport.com/raptors-vs-wizards-recap-december-22-2026/"],
- ["ESPN – Mavericks @ Warriors (22.12.2026)","https://www.espn.com/nba/game/_/gameId/401910171/mavericks-warriors"],
- ["SI – Premier League Weihnachtsspielplan 2026/27 (Villa–Leeds 26.12., 12:30 UK)","https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"],
- ["premierleague.com – Festive fixtures","https://www.premierleague.com/en/news/4713230"],
+ ["sport.sky.de – NFL, NBA und NHL live an Weihnachten (Knicks–Spurs 17:55, Celtics–Heat 20:30, Lakers–76ers 23:00 auf Sky Sport)","https://sport.sky.de/mehr-sportarten/artikel/nfl-nba-und-nhl-live-an-weihnachten-und-silvester-alle-us-sport-highlights-bei-sky-sport-und-rtl/13626430/37562"],
+ ["FOX Sports – NBA Christmas 2026 Schedule (ET)","https://www.foxsports.com/stories/nba/2026-nba-christmas-games-schedule-matchups-start-times"],
+ ["SI – NBA Scoreboard 23.12.2026 (Ansetzungen)","https://www.si.com/nba/scoreboard"],
+ ["ESPN – Jazz 127, Knicks 114","https://www.espn.com/nba/recap/_/gameId/401910178"],
+ ["AP/The Ticket – Jazz besiegen Knicks","https://www.theticket.com/2026/12/23/led-by-keyonte-george-jazz-defeat-knicks-to-end-5-game-skid/"],
+ ["ESPN – Spurs 94, Nets 90","https://www.espn.com/nba/recap/_/gameId/401910176"],
+ ["KSAT/AP – Spurs schlagen Nets","https://www.ksat.com/sports/2026/12/24/spurs-tune-up-for-christmas-nba-finals-rematch-in-new-york-by-beating-the-nets/"],
+ ["ESPN – Thunder 108, Pelicans 98","https://www.espn.com/nba/recap/_/gameId/401910182"],
+ ["ESPN – Rockets 124, 76ers 97","https://www.espn.com/nba/recap/_/gameId/401910179"],
+ ["ESPN – Bulls 143, Heat 110","https://www.espn.com/nba/recap/_/gameId/401910177"],
+ ["ESPN – Hornets 129, Magic 114","https://www.espn.com/nba/recap/_/gameId/401910173"],
+ ["premierleague.com – Festive fixtures (Villa–Leeds 26.12., 12:30 UK)","https://www.premierleague.com/en/news/4713230"],
+ ["SI – Premier League Weihnachtsspielplan 2026/27","https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"],
  ["netzwelt – Sportrechte 2026/27 (PL komplett bei Sky)","https://www.netzwelt.de/livestream/sportrechte.html"],
- ["bundesliga.com – 15. Spieltag 2026/27 (Dortmund–Mainz Fr 08.01.)","https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/15"],
- ["anstosszeiten – Bundesliga 15. Spieltag","https://anstosszeiten.de/bundesliga/spieltag-15/"],
+ ["anstosszeiten – Bundesliga 15. Spieltag (Dortmund–Mainz Fr 08.01., 20:30)","https://anstosszeiten.de/bundesliga/spieltag-15/"],
+ ["bundesliga.com – 15. Spieltag 2026/27","https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/15"],
+ ["anstosszeiten – 2. Bundesliga 17. Spieltag","https://anstosszeiten.de/2-bundesliga/spieltag-17/"],
  ["hessenschau – 2. Bundesliga, 17. Spieltag","https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-2bl100~_matchday-17.html"],
  ["anstosszeiten – Aachen–Hoffenheim II (3. Liga, 19. Spieltag, MagentaSport)","https://anstosszeiten.de/3-liga/spiel/alemannia-aachen-hoffenheim-ii/"],
- ["bundesliga.com – Champions League, 7. Spieltag","https://www.bundesliga.com/de/champions-league/spieltag/2026-2027/7"],
- ["UEFA – Conference League, K.-o.-Termine","https://www.uefa.com/uefaconferenceleague/news/02ac-223f77928d6a-2de79171896c-1000--conference-league-round-of-16-and-knockout-phase-play-of/"],
- ["formula1.com – Kalender 2027","https://www.formula1.com/en/racing/2027"]
+ ["sportschau – Champions League, 7. Spieltag","https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league/se125038/2026-2027/rr/gm7/spiele-und-ergebnisse"],
+ ["footballwebpages – Europa League 21.01.2027","https://www.footballwebpages.co.uk/uefa-europa-league/20270121"],
+ ["formula1.com – Kalender 2027 (Bahrain 12.–14.03.)","https://www.formula1.com/en/racing/2027"]
 ];
 // Teamfarben: Name -> [Kürzel, Hintergrund, Schrift]. Unbekannte Teams bekommen Grau mit Kürzel.
 const C={
