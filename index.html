@@ -88,11 +88,11 @@ footer li{margin:3px 0}
 {
 // ===== DATEN START (täglich ersetzen) =====
 const H={
- tag:"Do 24.12.2026",
- win:"Do 24.12., 06:00 – Fr 25.12., 06:00 Uhr",
- rwin:"Mi 23.12., 06:00 – Do 24.12., 06:00 Uhr",
- stand:"24.12.2026, 06:00 Uhr · nur Sender, die das ganze Spiel sicher live zeigen",
- next:{t:"17:55",m:"Spurs @ Knicks",tag:"Fr 25.12. (Christmas Day)",c:"NBA · Sky / WOW"}
+ tag:"Fr 25.12.2026",
+ win:"Fr 25.12., 06:00 – Sa 26.12., 06:00 Uhr",
+ rwin:"Do 24.12., 06:00 – Fr 25.12., 06:00 Uhr",
+ stand:"25.12.2026, 05:45 Uhr · nur Sender, die das ganze Spiel sicher live zeigen",
+ next:{t:"17:55",m:"Spurs @ Knicks",tag:"Fr 25.12. (Christmas Day)",c:"NBA · Sky / WOW / skysport.de gratis"}
 };
 // Vorschau: je Wettbewerb ein Block; at = erster Sendetermin (ISO, deutsche Zeit) – Blöcke werden danach sortiert. g: Live-Übertragungen {t,m,d,s} nach Zeit; nx/ns: nächster Termin mit Sender
 const L=[
@@ -107,41 +107,29 @@ const L=[
  {n:"3. Liga",at:"2027-01-15T19:00",i:"fb",c:"#0f6e6e",g:[],
   nx:"Fr 15.01.2027, 19:00 · Aachen – Hoffenheim II (19. Spieltag)",ns:"MagentaSport"},
  {n:"Premier League",at:"2026-12-26T13:30",i:"fb",c:"#3d0b5c",g:[],
-  nx:"Sa 26.12., 13:30 · Aston Villa – Leeds (17. Spieltag)",ns:"Sky / WOW"},
+  nx:"Sa 26.12., 13:30 · Aston Villa – Leeds (17. Spieltag, Boxing Day)",ns:"Sky / WOW"},
  {n:"Formel 1",at:"2027-03-12T12:30",i:"f1",c:"#15151e",g:[],nx:"Fr 12.03.2027, 12:30 · GP Bahrain, 1. Training (Rennen So 14.03., 16:00)",ns:"Sky / WOW"},
- {n:"NBA",at:"2026-12-25T17:55",i:"bb",c:"#c8102e",g:[],
-  nx:"Fr 25.12., 17:55 · Spurs @ Knicks (Christmas Day; danach 20:30 Heat @ Celtics, 23:00 76ers @ Lakers)",ns:"Sky / WOW",
-  lp:"Heiligabend: keine NBA-Spiele in der Nacht auf Fr 25.12."}
+ {n:"NBA",at:"2026-12-25T17:55",i:"bb",c:"#c8102e",g:[
+  {t:"17:55",m:"Spurs @ Knicks",d:"Fr 25.12., Christmas Day (Tip-off 18:00)",s:"Sky / WOW / skysport.de / Sky Sport App / YouTube (gratis)"},
+  {t:"20:30",m:"Heat @ Celtics",d:"Fr 25.12., Christmas Day",s:"Sky / WOW"},
+  {t:"23:00",m:"76ers @ Lakers",d:"Fr 25.12., Christmas Day",s:"Sky / WOW"}],
+  nx:"Sa 26.12., 19:00 · Wizards vs. Trail Blazers (danach 7 weitere Spiele)",ns:"Sender noch offen",
+  lp:"Sa 26.12., 02:00 Thunder @ Timberwolves · 04:30 Nuggets @ Warriors"}
 ];
 // Ergebnisse Vortag: at = Anstoß des ersten Spiels, Blöcke danach sortiert, nur Wettbewerbe mit Spielen. r = Ergebnis in Reihenfolge von m
-const R=[
- {n:"NBA",at:"2026-12-24T01:00",i:"bb",c:"#c8102e",note:"Nacht auf Do 24.12. (übrige 9 Spiele: Endstand noch nicht bestätigt)",g:[
-  {m:"Hornets @ Magic",r:"129:114",d:"Brandon Miller 35 Pkt."},
-  {m:"Rockets @ 76ers",r:"124:97",d:"Durant 26 Pkt."},
-  {m:"Bulls @ Heat",r:"143:110",d:"Hield 25 Pkt. von der Bank"},
-  {m:"Spurs @ Nets",r:"94:90",d:"Wembanyama 25 Pkt., 16 Reb."},
-  {m:"Jazz @ Knicks",r:"127:114",d:"Markkanen 30 Pkt.; Jazz beenden 5er-Pleitenserie"},
-  {m:"Thunder @ Pelicans",r:"108:98",d:"Aday Mara 25 Pkt. (Karrierebestwert)"}]}
-];
+const R=[];
 const Q=[
  ["sport.sky.de – NFL, NBA und NHL live an Weihnachten (Knicks–Spurs 17:55, Celtics–Heat 20:30, Lakers–76ers 23:00 auf Sky Sport)","https://sport.sky.de/mehr-sportarten/artikel/nfl-nba-und-nhl-live-an-weihnachten-und-silvester-alle-us-sport-highlights-bei-sky-sport-und-rtl/13626430/37562"],
- ["FOX Sports – NBA Christmas 2026 Schedule (ET)","https://www.foxsports.com/stories/nba/2026-nba-christmas-games-schedule-matchups-start-times"],
- ["SI – NBA Scoreboard 23.12.2026 (Ansetzungen)","https://www.si.com/nba/scoreboard"],
- ["ESPN – Jazz 127, Knicks 114","https://www.espn.com/nba/recap/_/gameId/401910178"],
- ["AP/The Ticket – Jazz besiegen Knicks","https://www.theticket.com/2026/12/23/led-by-keyonte-george-jazz-defeat-knicks-to-end-5-game-skid/"],
- ["ESPN – Spurs 94, Nets 90","https://www.espn.com/nba/recap/_/gameId/401910176"],
- ["KSAT/AP – Spurs schlagen Nets","https://www.ksat.com/sports/2026/12/24/spurs-tune-up-for-christmas-nba-finals-rematch-in-new-york-by-beating-the-nets/"],
- ["ESPN – Thunder 108, Pelicans 98","https://www.espn.com/nba/recap/_/gameId/401910182"],
- ["ESPN – Rockets 124, 76ers 97","https://www.espn.com/nba/recap/_/gameId/401910179"],
- ["ESPN – Bulls 143, Heat 110","https://www.espn.com/nba/recap/_/gameId/401910177"],
- ["ESPN – Hornets 129, Magic 114","https://www.espn.com/nba/recap/_/gameId/401910173"],
+ ["sport.sky.de – NBA live im kostenlosen Stream (Knicks–Spurs gratis auf skysport.de, App, YouTube; Sky-NBA mit Sky und WOW)","https://sport.sky.de/basketball/artikel/nba-live-im-kostenlosen-stream-auf-sky-sport/13622295/34293"],
+ ["Fox News – 2026 NBA Christmas Games Schedule (ET)","https://www.foxnews.com/sports/2026-nba-christmas-games-schedule-matchups-start-times"],
+ ["NBC Chicago – NBA Christmas Schedule 2026 (ET)","https://www.nbcchicago.com/nba/nba-christmas-schedule-2026-games-matchups-times/"],
+ ["Sport Flash – NBA 26.12.2026 (UK-Zeit)","https://www.sport-flash.com/sports/basketball/uk/calendar/2026-12-26/nba-2026-2027"],
+ ["Band – Aston Villa x Leeds eröffnet den Boxing Day","https://www.band.com.br/esportes/futebol/aston-villa-x-leeds-abre-a-rodada-do-boxing-day-na-premier-league"],
  ["premierleague.com – Festive fixtures (Villa–Leeds 26.12., 12:30 UK)","https://www.premierleague.com/en/news/4713230"],
  ["SI – Premier League Weihnachtsspielplan 2026/27","https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"],
  ["netzwelt – Sportrechte 2026/27 (PL komplett bei Sky)","https://www.netzwelt.de/livestream/sportrechte.html"],
  ["anstosszeiten – Bundesliga 15. Spieltag (Dortmund–Mainz Fr 08.01., 20:30)","https://anstosszeiten.de/bundesliga/spieltag-15/"],
- ["bundesliga.com – 15. Spieltag 2026/27","https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/15"],
  ["anstosszeiten – 2. Bundesliga 17. Spieltag","https://anstosszeiten.de/2-bundesliga/spieltag-17/"],
- ["hessenschau – 2. Bundesliga, 17. Spieltag","https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-2bl100~_matchday-17.html"],
  ["anstosszeiten – Aachen–Hoffenheim II (3. Liga, 19. Spieltag, MagentaSport)","https://anstosszeiten.de/3-liga/spiel/alemannia-aachen-hoffenheim-ii/"],
  ["sportschau – Champions League, 7. Spieltag","https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league/se125038/2026-2027/rr/gm7/spiele-und-ergebnisse"],
  ["footballwebpages – Europa League 21.01.2027","https://www.footballwebpages.co.uk/uefa-europa-league/20270121"],
