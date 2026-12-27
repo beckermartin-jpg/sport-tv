@@ -1,7 +1,7 @@
 window.BRIEFING = {
  "date": "2026-12-27",
  "dateLabel": "Sonntag, 27. Dezember 2026",
- "created": "11:42",
+ "created": "11:46",
  "chips": [
   {
    "label": "Siersburg",
@@ -118,31 +118,31 @@ window.BRIEFING = {
    "rows": [
     {
      "where": "A8",
-     "note": "Luxemburg → Saarlouis: Baustelle Bundesgrenze – Moseltal – Verkehrssicherung Moselbrücke bei Schengen, 31.07.2026 bis 01.05.2027 (Stand 11:42 Uhr).",
+     "note": "Luxemburg → Saarlouis: Baustelle Bundesgrenze – Moseltal – Verkehrssicherung Moselbrücke bei Schengen, 31.07.2026 bis 01.05.2027 (Stand 11:46 Uhr).",
      "badge": "Baustelle",
      "level": "warn"
     },
     {
      "where": "A8",
-     "note": "Saarlouis → Luxemburg: Baustelle Perl-Borg – Bundesgrenze – Verkehrssicherung Moselbrücke bei Schengen, 31.07.2026 bis 01.05.2027 (Stand 11:42 Uhr).",
+     "note": "Saarlouis → Luxemburg: Baustelle Perl-Borg – Bundesgrenze – Verkehrssicherung Moselbrücke bei Schengen, 31.07.2026 bis 01.05.2027 (Stand 11:46 Uhr).",
      "badge": "Baustelle",
      "level": "warn"
     },
     {
      "where": "A8",
-     "note": "Saarlouis → Neunkirchen: Baustelle Saarbrücken – Friedrichsthal-Bildstock – Schallschutzarbeiten, 05.11.2026 bis 01.05.2027 (Stand 11:42 Uhr).",
+     "note": "Saarlouis → Neunkirchen: Baustelle Saarbrücken – Friedrichsthal-Bildstock – Schallschutzarbeiten, 05.11.2026 bis 01.05.2027 (Stand 11:46 Uhr).",
      "badge": "Baustelle",
      "level": "warn"
     },
     {
      "where": "A8",
-     "note": "Saarlouis → Neunkirchen: Baustelle Merchweiler – Friedrichsthal-Bildstock – Schallschutzarbeiten, 05.11.2026 bis 01.05.2027 (Stand 11:42 Uhr).",
+     "note": "Saarlouis → Neunkirchen: Baustelle Merchweiler – Friedrichsthal-Bildstock – Schallschutzarbeiten, 05.11.2026 bis 01.05.2027 (Stand 11:46 Uhr).",
      "badge": "Baustelle",
      "level": "warn"
     },
     {
      "where": "A620",
-     "note": "Saarbrücken → Saarlouis: Baustelle Saarbrücken-Westspangenbrücke – Saarbrücken-Malstatter Brücke – Kleingartenanlage, Umbau AS Westpange, 20.11.2025 bis 04.04.2028 (Stand 11:42 Uhr).",
+     "note": "Saarbrücken → Saarlouis: Baustelle Saarbrücken-Westspangenbrücke – Saarbrücken-Malstatter Brücke – Kleingartenanlage, Umbau AS Westpange, 20.11.2025 bis 04.04.2028 (Stand 11:46 Uhr).",
      "badge": "Baustelle",
      "level": "warn"
     }
@@ -229,7 +229,7 @@ window.BRIEFING = {
     {
      "tag": "Transfer",
      "title": "FC Bayern fühlt bei Rashford vor – Das sind die Hürden im Poker um den United-Stürmer",
-     "summary": "Der FC Bayern zeigt Interesse an Marcus Rashford von Manchester United und hat ein Angebot für Sacha Boey enthüllt. Gleichzeitig steht der Verein vor einem Dilemma bezüglich einer Verlängerung oder des Verkaufs eines Spielers.",
+     "summary": "Der FC Bayern zeigt Interesse an Marcus Rashford von Manchester United und hat ein Angebot für Sacha Boey enthüllt.",
      "sources": [
       {
        "name": "Transfermarkt",
@@ -238,7 +238,14 @@ window.BRIEFING = {
       {
        "name": "Fussball Transfers",
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVWFZY1JDSEVaRDdHRmRZeVo2RFBjcWJHUGRraUlPOXZ3d09yNmhBdldtTENjSXAwbjdFSEI5NzJvREJoWTlkMngtRThpbk9DbGRYUUNuQWFxUFV6QkJxeHpWX0hiMlVSeGcwWUprbGVuZWlJcHdOZmxCZFZwc0tleXBXT0pUU1QxWGpOMGRlVlBSejBj?oc=5"
-      },
+      }
+     ]
+    },
+    {
+     "tag": "Verein",
+     "title": "Verlängerung oder Verkauf? Bayern steht vor einem Millionen-Dilemma",
+     "summary": "",
+     "sources": [
       {
        "name": "FCBinside",
        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUnI0RkNtZEY1cU5oNFBRLXpGMlJKMFFuejJBVDQwWmJERnVIR21oakU3a0YtS0V5YXJMOE9uZVRFUFNRZkVMWFJVS0w1TEFsb2xkdTZrSVBIa1E2c1pIQ3hUZUxKVFZnczNDdkN1OTZOTFJkekpRNHpvNlNzUVd2dTlQSTdPdWZiSGc3RnE5Y0poZEcwODBXdmFpcXBnMy1Ucmc?oc=5"
@@ -246,32 +253,13 @@ window.BRIEFING = {
      ]
     },
     {
-     "tag": "Verein",
-     "title": "Bayern-Abgang bahnt sich an",
+     "tag": "Technik",
+     "title": "Größer als Dortmund: So groß soll die Allianz Arena nach dem Bayern-Traum werden",
      "summary": "",
      "sources": [
       {
-       "name": "fussballdaten.de",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HZXFkMUVsVWxwOTNnOTA1SnUzVk9mczJOTzZpb0twYVJhZ21IRGFaMEx1YVoxTm1vb2Z1WjY5WGlBYktvMUFnblh6aXUyc1JXMVhZcnhYbzRDQ0NaeHBoMGRSQ1NtS0xZVF9VLWlHdw?oc=5"
-      },
-      {
-       "name": "BR",
-       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTEVYZWVYZDR5eVQ1aGZEdkNnSGxNTXlzb0pUY01DNmVDMXZiQzhmNVg1R3ZiY1AtVDh3OWRoelB1Ul81ZHViRDdUc0R2eFdvZzROMlQ0bF9vNXo2ejJjUm5rdUdSN1FqSGtxZUlfN0gwUHVMYUNETzRxcTZmMjZpendNYk1iWGNfZm9OcUk2SFhfeVF0S1BGRDNUZ2VGanB1Qk5BNVVWc2txdEJBYmlpNEpvb0V4RlJsdG5lSkJzcktqTUJlajFvU1hadG5UbUdjOXg3ZVRHR2Y5TWdQ?oc=5"
-      }
-     ]
-    },
-    {
-     "tag": "Meinung",
-     "title": "Hamann irritiert über Bayern-Gerücht: \"Verstehe ich nicht wirklich\"",
-     "summary": "",
-     "sources": [
-      {
-       "name": "WEB.DE",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaDB1VFlBaVB0Nlg4bm4tT0NwN0pmSEF2c1VCcUZ1Z1lOc2tCX2VkaGtDOG1SNW5DVXRJYmFRcFFJQnNydXV3QnUxYnpGTVRaZnpNMURxZ2ZINVdzY0JTVUYxbkdJN0JWQW03VTYxU25mQ2xvN3ZtWHAtYi1mbG1yeVFtUnF3Y1lEbGwzbGoyT0pVS3hhdndNRkxSeGFkVFZ5c0dyc1ExSWVlM0NmOFJF?oc=5"
-      },
-      {
-       "name": "fussballdaten.de",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTDlfSExfVC1KY2QxRzdzMGxVeWdiUlZHdXZLOTVPTThibExudlRtMzM4WnlzVENuOW9Dby1XY3ZqdkM4Z0NDZXZ4ZXFqbExTZk5QbjBKNVoyVVNxeDdONTVtWFRaTW42TWsxb3p6emQ4ajdBeHREaEFTaGUwMnR5aVNHM1ZWQTFMUkZYejJhN0Z3bVNaVERPLXhn?oc=5"
+       "name": "Abendzeitung München",
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMkdHYVhvWTBBTVRJc0UwNy1VQUMwa2VZUUxYWUJ6TVRzYkF5ZGFnY0tULXRKSDJMdGEyWDFoelpEa0x3QVlqdTZGc1BGanJMS05TSVZsdWR2UEduSGN1VGpsQ2w5d0dfNXBfMDJmbHpmdmFpbG9ocTlzbEN5YjBFVWx2azBfMFdwamJWZ1VtUkVYQUxnelp6Y1p4aG9wc25HR0R3djRrZ01Gam15WTlVUjc3cmY5NWVFWmVpQUdXS0V2VUY5cTRUbU5PRC1vT3ZlcTNUVlVTYmdGWFh5V1pmWnBvVQ?oc=5"
       }
      ]
     }
