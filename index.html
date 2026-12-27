@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sport-TV Tagesvorschau</title>
-<meta name="claude:search" content="Tägliche Übersicht der Live-Sportübertragungen im deutschen TV und Stream für die nächsten 24 Stunden plus Ergebnisse vom Vortag: Champions League, Europa League, Conference League, Bundesliga, 2. Bundesliga, 3. Liga, Premier League, Formel 1 und NBA mit Uhrzeit und Sender.">
+<title>Morgenbriefing &amp; Sport-TV</title>
+<meta name="claude:search" content="Tägliches Morgenbriefing mit Wetter, Verkehr und Nachrichten sowie Übersicht der Live-Sportübertragungen im deutschen TV und Stream für die nächsten 24 Stunden plus Ergebnisse vom Vortag: Champions League, Europa League, Conference League, Bundesliga, 2. Bundesliga, 3. Liga, Premier League, Formel 1 und NBA mit Uhrzeit und Sender.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,800;1,800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -68,6 +68,31 @@ main{padding:22px 0 6px}
 .res .d{grid-column:1/-1;text-align:center;margin:0}
 @media(max-width:520px){.row{grid-template-columns:50px minmax(0,1fr)}.tv{grid-column:2;justify-content:flex-start}.row>b{font-size:21px}.res .row{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}.tm{font-size:14px}.bd{width:26px;height:26px;font-size:10px}}
 
+/* Morgenbriefing */
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+nav a{font-weight:700;font-size:14px;text-decoration:none;color:#fff;padding:8px 14px;border-radius:99px;border:1px solid rgba(255,255,255,.4)}
+nav a:hover,nav a:focus-visible{background:#fff;color:#111}
+.sec{scroll-margin-top:12px}
+.st{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-weight:600;font-size:15px}
+.st span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;background:#41d17d}
+.st .warn::before{background:var(--hot)}.st .bad::before{background:#fff;box-shadow:0 0 0 3px var(--live)}
+.old{background:var(--hot);color:#111;border-radius:12px;padding:10px 14px;margin:0 0 14px;font-weight:600}
+.wx{display:grid;grid-template-columns:1fr 1fr}
+.wx>div{padding:14px 16px}.wx>div+div{border-left:1px solid var(--line)}
+.wx h4,.nw h4{margin:0;font-size:16px;line-height:1.35}
+.wx p{margin:2px 0 10px;font-size:14px;color:var(--mute)}
+.wx .g{font:800 40px/1.1 "Barlow Condensed",sans-serif}
+.wx table{width:100%;border-collapse:collapse;font-size:14px}
+.wx td{padding:5px 0;border-top:1px solid var(--line)}.wx td+td{padding-left:8px}
+.wx td:nth-child(-n+3){white-space:nowrap}
+.vk .row{grid-template-columns:62px minmax(0,1fr) auto;font-size:15px}
+.bg{font:700 12px Inter,sans-serif;padding:4px 9px;border-radius:7px;background:#1b7a45;color:#fff;white-space:nowrap}
+.bg.warn{background:var(--hot);color:#111}.bg.bad{background:#c4122a}
+.nw{padding:12px 16px;border-top:1px solid var(--line)}
+.nw small{font-weight:700;color:var(--mute)}
+.nw p{margin:4px 0 0;font-size:15px}.nw .d a{text-decoration:underline;text-underline-offset:2px}
+@media(max-width:620px){.wx{grid-template-columns:1fr}.wx>div+div{border-left:0;border-top:1px solid var(--line)}.vk .row{grid-template-columns:50px minmax(0,1fr)}.vk .bg{grid-column:2;justify-self:start}}
+
 footer{padding:10px 0 36px;font-size:14px;color:var(--mute)}
 footer h2{font-size:22px;font-weight:800;text-transform:uppercase;color:var(--ink);margin:6px 0 8px}
 footer ul{margin:0;padding-left:18px}
@@ -77,13 +102,16 @@ footer li{margin:3px 0}
 <body>
 <header><div class="wrap" id="hd"></div></header>
 <main class="wrap">
-  <div class="sec"><h2>Heute live</h2><span id="win"></span></div>
+  <div id="brief"></div>
+  <div class="sec" id="live"><h2>Heute live</h2><span id="win"></span></div>
   <div id="list"></div>
-  <div class="sec" style="margin-top:26px"><h2>Ergebnisse</h2><span id="rwin"></span></div>
+  <div class="sec" id="erg" style="margin-top:26px"><h2>Ergebnisse</h2><span id="rwin"></span></div>
   <div id="res"></div>
 </main>
 <footer class="wrap"><h2>Quellen</h2><ul id="src"></ul></footer>
 
+<!-- Morgenbriefing-Daten: schreibt der Spark täglich nach briefing.js -->
+<script src="briefing.js"></script>
 <script>
 {
 // ===== DATEN START (täglich ersetzen) =====
@@ -219,7 +247,8 @@ const by=(a,b)=>(a.at||'9999')<(b.at||'9999')?-1:(a.at||'9999')>(b.at||'9999')?1
 const LS=[...L].sort(by),RS=[...R].sort(by);
 const live=L.reduce((a,l)=>a+l.g.length,0);
 
-document.getElementById('hd').innerHTML=`<h1>Sport-TV <em>heute</em></h1><p class="sub">${e(H.tag)} · Live in Deutschland, ${e(H.win)}</p>`+
+document.getElementById('hd').innerHTML=`<h1>Morgenbriefing <em>&amp; Sport-TV</em></h1><p class="sub">${e(H.tag)}</p><div id="st"></div>`+
+ `<nav aria-label="Abschnitte" id="nav"><a href="#live">Heute live</a><a href="#erg">Ergebnisse</a></nav>`+
  `<div class="chips">${LS.map(l=>`<span class="chip${l.g.length?' on':''}">${e(l.n)}${l.g.length?' · '+l.g.length:''}</span>`).join('')}</div>`+
  (H.next?`<div class="next"><div class="t">${e(H.next.t)}</div><div class="m">${tm(H.next.m)}<span class="live">${e(H.next.tag||'live')}</span></div><div class="c">Nächstes Live-Spiel · ${e(H.next.c)}</div></div>`:'');
 document.getElementById('win').textContent=`${live} Übertragung${live===1?'':'en'} · ${H.win}`;
@@ -236,6 +265,38 @@ const rr=g=>{const p=sp(g.m),s=String(g.r).split(':').map(Number),a=s[0]>s[1]?'w
 document.getElementById('res').innerHTML=R.length?RS.map(l=>`<section class="lg res">${hd(l)}<small>${l.note?e(l.note)+' · ':''}${l.g.length} Ergebnis${l.g.length===1?'':'se'}</small></h3>${l.g.map(rr).join('')}</section>`).join(''):'<section class="lg"><div class="none">Keine Spiele im Vortageszeitraum.</div></section>';
 
 document.getElementById('src').innerHTML=`<li>Stand: ${e(H.stand)}</li>`+Q.map(q=>`<li><a href="${e(q[1])}">${e(q[0])}</a></li>`).join('');
+
+// ===== MORGENBRIEFING (Daten aus briefing.js, window.BRIEFING) =====
+const B=window.BRIEFING;
+if(B){
+ const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Berlin'}).format(new Date());
+ const FC={weather:"#1c5f99",autobahn:"#2b5f48",transit:"#6b3a1e",formula1:"#15151e",news_fcs:"#004b9a",news_bayern:"#b80424"};
+ const url=u=>/^https?:\/\//.test(u)?e(u):'#';
+ const box=(c,cls,body,extra='')=>`<section class="lg ${cls}">${hd({n:c.title,c:FC[c.id]||"#33414f"})}${extra}</h3>${c.error?`<div class="none">${e(c.error)}</div>`:body}</section>`;
+ const R0={
+  weather:c=>box(c,'',`<div class="wx">${(c.locations||[]).map(o=>`<div><h4>${e(o.name)}</h4><div class="g">${e(o.temp)}</div><p>${o.cond_lines.map(e).join('<br>')}</p><table>${o.hours.map(h=>`<tr><td>${e(h.time)}</td><td>${e(h.temp)}</td><td>${e(h.rain)} Regen</td><td>${e(h.cond)}</td></tr>`).join('')}</table></div>`).join('')}</div>`),
+  statuslist:c=>box(c,'vk',(c.rows||[]).map(r=>`<div class="row"><b>${e(r.where)}</b><div>${e(r.note.replace(/ \(Stand [\d:]+ Uhr\)/,''))}</div><span class="bg ${r.level}">${e(r.badge)}</span></div>`).join('')),
+  news:c=>box(c,'',(c.items||[]).map(n=>`<div class="nw"><small>${e(n.tag)}</small><h4>${e(n.title)}</h4>${n.summary?`<p>${e(n.summary)}</p>`:''}${n.sources.length?`<span class="d">${n.sources.map(q=>`<a href="${url(q.url)}">${e(q.name)}</a>`).join(' · ')}</span>`:''}</div>`).join('')),
+  error:c=>box(c,'','')
+ };
+ const news=c=>c.id.startsWith('news')||c.id==='formula1';
+ const part=(id,name,cs)=>cs.length?`<div class="sec" id="${id}"><h2>${name}</h2></div>${cs.map(c=>(R0[c.kind]||R0.error)(c)).join('')}`:'';
+ const day=B.cards.filter(c=>!news(c)),nw=B.cards.filter(news);
+ document.getElementById('brief').innerHTML=
+  (B.date===today?'':`<p class="old">Wetter, Verkehr und Nachrichten sind vom ${e(B.dateLabel)}. Das neue Briefing ist noch nicht da.</p>`)+
+  part('wetter','Wetter und Verkehr',day)+part('news','Nachrichten',nw);
+ document.getElementById('st').innerHTML=`<div class="st">${B.chips.map(c=>`<span class="${c.level}">${e(c.label)}: ${e(c.text)}</span>`).join('')}</div>`;
+ document.getElementById('nav').insertAdjacentHTML('afterbegin',(day.length?'<a href="#wetter">Wetter und Verkehr</a>':'')+(nw.length?'<a href="#news">Nachrichten</a>':''));
+ // Wettbewerbe, die Sport-TV nicht führt (DFB-Pokal, Nationalmannschaft, Turniere)
+ const own=new Set(L.map(l=>l.n));
+ const more=(B.date===today?B.results:[]).filter(r=>r.matches.length&&!own.has(r.name.split(' · ')[0]));
+ if(more.length){
+  const res=document.getElementById('res');
+  if(!R.length)res.innerHTML='';
+  res.insertAdjacentHTML('beforeend',more.map(r=>`<section class="lg res">${hd({n:r.name,c:"#2b5f48",i:"fb"})}<small>${r.matches.length} Ergebnis${r.matches.length===1?'':'se'}</small></h3>${r.matches.map(m=>rr({m:`${m.home} – ${m.away}`,r:m.score.split(' ')[0],d:[m.score.split(' ').slice(1).join(' '),m.note].filter(Boolean).join(' · ')})).join('')}${r.context?`<div class="lp">${e(r.context)}</div>`:''}</section>`).join(''));
+ }
+ document.getElementById('src').insertAdjacentHTML('afterbegin',`<li>Briefing vom ${e(B.dateLabel)}, ${e(B.created)} Uhr: Wetter von Open-Meteo, gegengeprüft mit dem Deutschen Wetterdienst (über Bright Sky); Verkehr von der Autobahn GmbH; Nachrichten mit Link beim Beitrag</li>`);
+}
 }
 </script>
 </body>
