@@ -1,17 +1,17 @@
 window.BRIEFING = {
- "date": "2026-12-27",
- "dateLabel": "Sonntag, 27. Dezember 2026",
- "created": "11:46",
+ "date": "2026-12-28",
+ "dateLabel": "Montag, 28. Dezember 2026",
+ "created": "05:00",
  "chips": [
   {
    "label": "Siersburg",
-   "text": "6 °C, bedeckt, am Nachmittag leichter Regen",
-   "level": "ok"
+   "text": "7 °C, leichter Regen",
+   "level": "warn"
   },
   {
    "label": "Friedrichsthal",
-   "text": "6 °C, bedeckt",
-   "level": "ok"
+   "text": "7 °C, Nieselregen, ab Mittag bedeckt",
+   "level": "warn"
   },
   {
    "label": "Autobahn",
@@ -27,85 +27,85 @@ window.BRIEFING = {
    "locations": [
     {
      "name": "Siersburg",
-     "temp": "6 °C",
+     "temp": "7 °C",
      "cond_lines": [
-      "Bedeckt, am Nachmittag leichter Regen",
-      "Min 4 °C · Max 6 °C",
-      "Wind 18 km/h West",
+      "Leichter Regen",
+      "Min 5 °C · Max 9 °C",
+      "Wind 20 km/h Südwest",
       "Gegengeprüft mit DWD"
      ],
      "hours": [
       {
        "time": "06:00",
-       "temp": "6 °C",
-       "rain": "0 %",
-       "cond": "bedeckt"
-      },
-      {
-       "time": "09:00",
-       "temp": "5 °C",
-       "rain": "40 %",
-       "cond": "Schauer"
-      },
-      {
-       "time": "12:00",
-       "temp": "6 °C",
-       "rain": "50 %",
-       "cond": "bedeckt"
-      },
-      {
-       "time": "15:00",
-       "temp": "6 °C",
-       "rain": "55 %",
+       "temp": "7 °C",
+       "rain": "3 %",
        "cond": "leichter Regen"
       },
       {
-       "time": "18:00",
-       "temp": "5 °C",
-       "rain": "15 %",
+       "time": "09:00",
+       "temp": "8 °C",
+       "rain": "93 %",
+       "cond": "leichter Regen"
+      },
+      {
+       "time": "12:00",
+       "temp": "8 °C",
+       "rain": "18 %",
+       "cond": "leichter Regen"
+      },
+      {
+       "time": "15:00",
+       "temp": "8 °C",
+       "rain": "8 %",
        "cond": "bedeckt"
+      },
+      {
+       "time": "18:00",
+       "temp": "7 °C",
+       "rain": "8 %",
+       "cond": "leichter Regen"
       }
      ]
     },
     {
      "name": "Friedrichsthal",
-     "temp": "6 °C",
+     "temp": "7 °C",
      "cond_lines": [
-      "Bedeckt",
-      "Min 4 °C · Max 6 °C",
-      "Wind 14 km/h West",
+      "Nieselregen, ab Mittag bedeckt",
+      "Min 5 °C · Max 8 °C",
+      "Wind 16 km/h Südwest",
       "Gegengeprüft mit DWD"
      ],
      "hours": [
       {
        "time": "06:00",
-       "temp": "6 °C",
-       "rain": "0 %",
-       "cond": "bedeckt"
+       "temp": "7 °C",
+       "rain": "3 %",
+       "cond": "Nieselregen"
       },
       {
        "time": "09:00",
-       "temp": "5 °C",
-       "rain": "65 %",
-       "cond": "Schauer"
-      },
-      {
-       "time": "12:00",
-       "temp": "6 °C",
-       "rain": "48 %",
+       "temp": "8 °C",
+       "rain": "93 %",
        "cond": "bedeckt"
       },
       {
+       "time": "12:00",
+       "temp": "8 °C",
+       "rain": "30 %",
+       "cond": "Nieselregen"
+      },
+      {
        "time": "15:00",
-       "temp": "6 °C",
-       "rain": "58 %",
+       "temp": "8 °C",
+       "rain": "8 %",
        "cond": "bedeckt"
       },
       {
        "time": "18:00",
-       "temp": "5 °C",
-       "rain": "25 %",
-       "cond": "bedeckt"
+       "temp": "7 °C",
+       "rain": "8 %",
+       "cond": "leichter Regen"
       }
      ]
     }
@@ -118,31 +118,31 @@ window.BRIEFING = {
    "rows": [
     {
      "where": "A8",
-     "note": "Luxemburg → Saarlouis: Baustelle Bundesgrenze – Moseltal – Verkehrssicherung Moselbrücke bei Schengen, 31.07.2026 bis 01.05.2027 (Stand 11:46 Uhr).",
+     "note": "Luxemburg → Saarlouis: Baustelle Bundesgrenze – Moseltal – Verkehrssicherung Moselbrücke bei Schengen, 31.07.2026 bis 01.05.2027 (Stand 05:00 Uhr).",
      "badge": "Baustelle",
      "level": "warn"
     },
     {
      "where": "A8",
-     "note": "Saarlouis → Luxemburg: Baustelle Perl-Borg – Bundesgrenze – Verkehrssicherung Moselbrücke bei Schengen, 31.07.2026 bis 01.05.2027 (Stand 11:46 Uhr).",
+     "note": "Saarlouis → Luxemburg: Baustelle Perl-Borg – Bundesgrenze – Verkehrssicherung Moselbrücke bei Schengen, 31.07.2026 bis 01.05.2027 (Stand 05:00 Uhr).",
      "badge": "Baustelle",
      "level": "warn"
     },
     {
      "where": "A8",
-     "note": "Saarlouis → Neunkirchen: Baustelle Saarbrücken – Friedrichsthal-Bildstock – Schallschutzarbeiten, 05.11.2026 bis 01.05.2027 (Stand 11:46 Uhr).",
+     "note": "Saarlouis → Neunkirchen: Baustelle Saarbrücken – Friedrichsthal-Bildstock – Schallschutzarbeiten, 05.11.2026 bis 01.05.2027 (Stand 05:00 Uhr).",
      "badge": "Baustelle",
      "level": "warn"
     },
     {
      "where": "A8",
-     "note": "Saarlouis → Neunkirchen: Baustelle Merchweiler – Friedrichsthal-Bildstock – Schallschutzarbeiten, 05.11.2026 bis 01.05.2027 (Stand 11:46 Uhr).",
+     "note": "Saarlouis → Neunkirchen: Baustelle Merchweiler – Friedrichsthal-Bildstock – Schallschutzarbeiten, 05.11.2026 bis 01.05.2027 (Stand 05:00 Uhr).",
      "badge": "Baustelle",
      "level": "warn"
     },
     {
      "where": "A620",
-     "note": "Saarbrücken → Saarlouis: Baustelle Saarbrücken-Westspangenbrücke – Saarbrücken-Malstatter Brücke – Kleingartenanlage, Umbau AS Westpange, 20.11.2025 bis 04.04.2028 (Stand 11:46 Uhr).",
+     "note": "Saarbrücken → Saarlouis: Baustelle Saarbrücken-Westspangenbrücke – Saarbrücken-Malstatter Brücke – Kleingartenanlage, Umbau AS Westpange, 20.11.2025 bis 04.04.2028 (Stand 05:00 Uhr).",
      "badge": "Baustelle",
      "level": "warn"
     }
@@ -165,39 +165,39 @@ window.BRIEFING = {
      ]
     },
     {
-     "tag": "Weltmeister",
-     "title": "Kimi Antonelli ist der jüngste Formel-1-Weltmeister - aber nicht der schnellste",
+     "tag": "Fahrer",
+     "title": "Formel 1: So nah war Max Verstappen 2026 am Rücktritt",
      "summary": "",
      "sources": [
       {
-       "name": "Motorsport-Total.com",
-       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSmxNSHpmUkxtcGhpdEd2cnFtNmN4ZzRZSmZZTmhiQ0ZpT2VqVDg1X3VWWXZxcWhvcTdBZnA3eWRNUWZZWS1GdGZBbF9teWFKOEpsaHI5WVl1SWd3X0Q3SmZnLXNmR09tU0xaeHN3MV9OdHAxdmtJazdlMnVSUHlYY3UxeWhLVWhBRHBKcVFCZVVrdHdEdFFDcEhERFo1enJXeDFndlI2ZHJQdk9GX0tPdjNIbmEzUXNIQXVyUnRHNlE0T1NZMlF4M0ozZFJYMlk?oc=5"
+       "name": "SPORT1",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS3FZM3VRTVlTa0Q0cDBWVmRLcFRIUldCdE1hMkdOeXBUNmxMQVJHSzVLZklTSkpMallVNG5HODFqWm8ydFYyV1MtUHA5ajJZSloxUnpEQjNqdmtGNE5oNU5zd2t5d2ZBYk9HMlJCSlJRdl9idmFCWUV4eU9ab0ljMFVZbjVuX1hnb3otd1FKOFhWenJ0RXV6SVNGelg5MllvZGtkRmxBaU9ZeXJJ?oc=5"
       },
       {
-       "name": "Eurosport",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1dHWk9lWEVva25CcWViRUhFNGJhUnU5dG1IU3NkMTJmdHA3WUhnRGxxaWRSNlY5bW1qR0lGdXgzYW1pMEZLUktlX2FLUDNFX2RaU2FQQ3draFpJNkY2cXhmY1dBQkxVaWpsZ21ZdldnT2xMeFQ1XzBkTW5BT1pSbXlBd1ZESzlJYVh5WGRsMjQwZFY0ejBPYlpCSmo5ZDVTbnZUakROZU1XVDJjR09IT1Ftd1lldTJJdXg0?oc=5"
+       "name": "Motorsport-Total.com",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOGJKbHdpRG9aVHVpSFpsVElhWlVKSnFLRDgwc2ktamRuYkptOS0zRVcwejB5ZHA3WUxQcmRId2JTNjhYbEVkVi16RVAxUDk2VldDYVo4MnJVa1p4MTJuVzhoQnJrbnd2bEV0eDJRb0hTSS1BQU9UbmJvcjBYM05hdmlraXI4NXFfZWNqLVZtQ0pTZENEZV9xWG5ZQ09yREZMcWFxUjNNdWg4cWd5LTZqb0VkbGhLa3Y4UkFKYzA3ZGk4OWU2?oc=5"
+      }
+     ]
+    },
+    {
+     "tag": "Transfer",
+     "title": "Audi-Hammer in der Formel 1? Teamchef zerstört Hülkenberg-Traum für 2027",
+     "summary": "",
+     "sources": [
+      {
+       "name": "DerWesten",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc2dxYXB5Z3lYUEhDQWxGdFFSdlRmTEVWMkNSVUxyUFdDMFVFNUpLYlNlY09Scm52Z1UzNnNTRFRBS2x4dFlJSWR5V2ZVRmE1VXZqMEw3VWhuWUR5WnZFajMtaWpEbXFjNE9TY1Nld2dfU3lXUWRYZmNNZG1SRmk4Q1d4OWZEcjA1ekVKTUdlM3k0SlJ6UkNrWHhTNUxwLTJQaUE?oc=5"
       }
      ]
     },
     {
      "tag": "Technik",
-     "title": "Warum Hondas Technikvorsprung unter dem neuen F1-Reglement verpuffte",
+     "title": "Honda erklärt, warum seine Verbrennungstechnik 2026 nicht mehr funktionierte",
      "summary": "",
      "sources": [
       {
        "name": "Formel1.de",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ21mUHpsR1o5bEFBZjBLdGFSTE9yM25hbnRoZUVlY0FnVFdFLThPV3NSb3lnRUN2Y3VHc2VFN2wzVnlIVzZvVW5LNE81WHo2NG5GeHlQUTZNY25VX2lXYWpnOHU0U1BHSmQ2aXVLTzNuNXNPdGdXeEVRQ3UwdWRBSG1QdG1FdTlkOU5RYlh6ZXpzUXBrOTZJaE8yYnpRWlV1cmpSRkVQV2pYQXlsazFxU0Nn?oc=5"
-      }
-     ]
-    },
-    {
-     "tag": "Verein",
-     "title": "Muss der nächste Ferrari-Teamchef bestimmen, welcher Fahrer die Nr. 1 ist?",
-     "summary": "",
-     "sources": [
-      {
-       "name": "SPEEDWEEK.com",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN09Bb2JhTkFtMkRQWURoeXpjWjlKa2VuT2RMajZ5NVJUQk4wejgwTElKU1FlZ1lWQkhUQmlGUDF4bTNhQ3hoRS0zVTFwMy1MbnBBbGJzZW44UGd4M1A0TWlBdFRlWVZ2NnluVU9WVmpkUjFZdUJtRy12d3o0akRWN2d2RW8tVVlNOExSV1dfODlDSTNr?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeDBOSEM1eUUwRnRXNndlZEFnUkdnOUYwSU1obW5KblIyU0N5Z1FLTHUtZ2RobVdZdWF2U0diczFkS1BLNkhialFQbjdoV3BCZEM3RG5GOWUwNUNLajNMT1RUS2laRm8xbWtfUVpGcHdPeDV0RGhPZ0lHOW82cFBWYVFVbDk4U3BEekpNMFNYYU1yOGNfUnVfbk1Pa09ZQ1pudmVNYWFNMGdpVjA1aWZISGR2NmhpOHdUNXIxRw?oc=5"
       }
      ]
     }
@@ -228,38 +228,42 @@ window.BRIEFING = {
    "items": [
     {
      "tag": "Transfer",
-     "title": "FC Bayern fühlt bei Rashford vor – Das sind die Hürden im Poker um den United-Stürmer",
-     "summary": "Der FC Bayern zeigt Interesse an Marcus Rashford von Manchester United und hat ein Angebot für Sacha Boey enthüllt.",
+     "title": "FC Bayern: Insider mit wilder Olise-Enthüllung – Mega-Knall steht bevor",
+     "summary": "",
      "sources": [
       {
-       "name": "Transfermarkt",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaDdRQWcwYjBuSEd6MXlPdi1BTVViZjM5NzhWWU5QMC1UeGlRVmtCWkJKdWlTSUdpWjRUbFkzOEktWERFREhhcFlUSzFmcFhaQzZfZ0ZfYnEwNzFJX3Q2bTBhVXNCNGFlZkVXYl9hRkJ2dGt4bDFvdlRkc3JwUVRWcWhQVEVuazFmSF9zbVYxOUo3Y1J6b0tqRG9EZTM1X255d0lzLWRUWTlWQmh4X3FtVmtWWjl1Wnd4Wkt4cUhRNEtNR1htWW9OTg?oc=5"
+       "name": "DerWesten",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa25HUThEY3JlbnpyUno2ajJ4R3NBRXRtZEt6N3FZUWNuVUZZWXFPTjdvVTZyVHI0RlRfYUpKcEUxQ1ZoN05RWHJUME11N2E0RmxtOG1GRHpVamxWejZlRWxoWlF6Um1XMktYWUZBekx4am1Xb05uNGc2eXNrNVhYS20tZ0Jsb09fbUtSZS14VER4Ny1jcU9LQTdJQk0tSlRabVFUSw?oc=5"
+      },
+      {
+       "name": "fussballdaten.de",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbnZFWUdrbDJZVDZnTzY3cmRCcFlENThDSG9wcExfTkFGNE85dlNrenRDdGZmT3NrY3gtUUZyUWN6MUt5SjZPQjBZQmhlTHRKWnFUazgtR040TDVOZE1fZVBCRFozS0RvVWJSVkNuOTRpQW9FdWRtZ3ZURVNLNjFKYWxvWERjQ1NnNzhKQjlPaXliMTlXUk5B?oc=5"
+      }
+     ]
+    },
+    {
+     "tag": "Transfer",
+     "title": "\"Kam in mein Büro\": Joshua Kimmich forderte von Boss des FC Bayern München Transfers",
+     "summary": "",
+     "sources": [
+      {
+       "name": "SPOX",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTW03Vlp6QXc2cHY4dFprZVIyS2NWRWtCWEx4QzlHdDczdklkeG1teUozb2VYcTBHN3lkSjFkX25uaC1uV1lGWTFoLV9iMm9rdnpuS0ZZNHBUSUNQczJFRlRuNFBtMkxBQ001REtKbm5uS1dTZFhsaWx0MlNYSHU0ZnBNWDR5V2stUy1Ebl94cWZhdlJoTDJuUGtLdDIyQnBYc3RPLVhFRWgyREdDa2lvZkY5TVVKcFF4dmpMandhUlJwcU16OU1LU3pMX3JLVzVGaVJKQQ?oc=5"
       },
       {
        "name": "Fussball Transfers",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVWFZY1JDSEVaRDdHRmRZeVo2RFBjcWJHUGRraUlPOXZ3d09yNmhBdldtTENjSXAwbjdFSEI5NzJvREJoWTlkMngtRThpbk9DbGRYUUNuQWFxUFV6QkJxeHpWX0hiMlVSeGcwWUprbGVuZWlJcHdOZmxCZFZwc0tleXBXT0pUU1QxWGpOMGRlVlBSejBj?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQnpGVGNZMWtWNDVjN3J5Sng5VklHOEZ1RmI3NzJKd0o2VURVTURuVVd3T3p5Q19LOWliR1FsTGE0b3pXZ01XWGxQYkpCSkMtOVF3UjZVZmpvemQ1bnYwVkF4Rk9EQmxoM3VKb1piSGRFd3BzLTc5bWNoXzQtX0tqRF83VG9SYjZrTzU3UllINnBZZkVha0t0bFJHZnZ0aXZmaEtN?oc=5"
       }
      ]
     },
     {
      "tag": "Verein",
-     "title": "Verlängerung oder Verkauf? Bayern steht vor einem Millionen-Dilemma",
+     "title": "FC Bayern bestätigt Mitglieder-Austritte wegen Musiala-Debatte",
      "summary": "",
      "sources": [
       {
-       "name": "FCBinside",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUnI0RkNtZEY1cU5oNFBRLXpGMlJKMFFuejJBVDQwWmJERnVIR21oakU3a0YtS0V5YXJMOE9uZVRFUFNRZkVMWFJVS0w1TEFsb2xkdTZrSVBIa1E2c1pIQ3hUZUxKVFZnczNDdkN1OTZOTFJkekpRNHpvNlNzUVd2dTlQSTdPdWZiSGc3RnE5Y0poZEcwODBXdmFpcXBnMy1Ucmc?oc=5"
-      }
-     ]
-    },
-    {
-     "tag": "Technik",
-     "title": "Größer als Dortmund: So groß soll die Allianz Arena nach dem Bayern-Traum werden",
-     "summary": "",
-     "sources": [
-      {
-       "name": "Abendzeitung München",
-       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMkdHYVhvWTBBTVRJc0UwNy1VQUMwa2VZUUxYWUJ6TVRzYkF5ZGFnY0tULXRKSDJMdGEyWDFoelpEa0x3QVlqdTZGc1BGanJMS05TSVZsdWR2UEduSGN1VGpsQ2w5d0dfNXBfMDJmbHpmdmFpbG9ocTlzbEN5YjBFVWx2azBfMFdwamJWZ1VtUkVYQUxnelp6Y1p4aG9wc25HR0R3djRrZ01Gam15WTlVUjc3cmY5NWVFWmVpQUdXS0V2VUY5cTRUbU5PRC1vT3ZlcTNUVlVTYmdGWFh5V1pmWnBvVQ?oc=5"
+       "name": "WEB.DE",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUUdUQk1QZFR4MGdUcnNVa25jMjdabjVreVdCT1FKQWVTclUwTGlsQ0FicmZkYlBycmgxaDhmeU12bkpoSk9kMGRnYzJZUTlIYkFzZERTTVRNZDlrYVl5Q24tcEhOenhNX2RrSzItdDZtZlhSQVpHMXlHaEpzV3Fnd3k0UDI2ZnA3b20wX1FFTzZfejhWWm8zaWtaaGVqZUdnNzdVNE9xVzc3OFJQYjVTcUx6bWtGQkpfOHRvTHFjak5ZNjcwVExSS0Fn?oc=5"
       }
      ]
     }
