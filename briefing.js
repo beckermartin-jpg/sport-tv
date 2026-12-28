@@ -10,7 +10,7 @@ window.BRIEFING = {
   },
   {
    "label": "Friedrichsthal",
-   "text": "7 °C, Nieselregen, ab Mittag bedeckt",
+   "text": "7 °C, Nieselregen",
    "level": "warn"
   },
   {
@@ -71,7 +71,7 @@ window.BRIEFING = {
      "name": "Friedrichsthal",
      "temp": "7 °C",
      "cond_lines": [
-      "Nieselregen, ab Mittag bedeckt",
+      "Nieselregen",
       "Min 5 °C · Max 8 °C",
       "Wind 16 km/h Südwest",
       "Gegengeprüft mit DWD"
