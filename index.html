@@ -116,11 +116,11 @@ footer li{margin:3px 0}
 {
 // ===== DATEN START (täglich ersetzen) =====
 const H={
- tag:"Mo 28.12.2026",
- win:"Mo 28.12., 06:00 – Di 29.12., 06:00 Uhr",
- rwin:"Fr 25.12., 06:00 – Mo 28.12., 06:00 Uhr (Wochenende)",
- stand:"28.12.2026, 05:44 Uhr · nur Sender, die das ganze Spiel sicher live zeigen",
- next:{t:"02:00",m:"Cavaliers @ Celtics",tag:"Di 29.12.",c:"NBA · Sky / WOW"}
+ tag:"Di 29.12.2026",
+ win:"Di 29.12., 06:00 – Mi 30.12., 06:00 Uhr",
+ rwin:"Mo 28.12., 06:00 – Di 29.12., 06:00 Uhr",
+ stand:"29.12.2026, 05:42 Uhr · nur Sender, die das ganze Spiel sicher live zeigen",
+ next:{t:"20:30",m:"Hull City – Leeds",tag:"Di 29.12.",c:"Premier League · Sky / WOW"}
 };
 // Vorschau: je Wettbewerb ein Block; at = erster Sendetermin (ISO, deutsche Zeit) – Blöcke werden danach sortiert. g: Live-Übertragungen {t,m,d,s} nach Zeit; nx/ns: nächster Termin mit Sender
 const L=[
@@ -134,92 +134,38 @@ const L=[
   nx:"Fr 15.01.2027, 18:30 · Bielefeld – Hannover, Fürth – Karlsruhe (17. Spieltag)",ns:"Sky / WOW"},
  {n:"3. Liga",at:"2027-01-15T19:00",i:"fb",c:"#0f6e6e",g:[],
   nx:"Fr 15.01.2027, 19:00 · Aachen – Hoffenheim II (19. Spieltag)",ns:"MagentaSport"},
- {n:"Premier League",at:"2026-12-29T20:30",i:"fb",c:"#3d0b5c",g:[],
-  nx:"Di 29.12., 20:30 · Hull City – Leeds, Tottenham – Brighton (18. Spieltag; 21:15 Everton – Man City)",ns:"Sky / WOW"},
+ {n:"Premier League",at:"2026-12-29T20:30",i:"fb",c:"#3d0b5c",g:[
+  {t:"20:30",m:"Hull City – Leeds",d:"Di 29.12., 18. Spieltag",s:"Sky / WOW"},
+  {t:"20:30",m:"Tottenham – Brighton",d:"Di 29.12., 18. Spieltag",s:"Sky / WOW"},
+  {t:"21:15",m:"Everton – Man City",d:"Di 29.12., 18. Spieltag",s:"Sky / WOW"}],
+  nx:"Mi 30.12., 20:30 · Coventry – Brentford, Crystal Palace – Bournemouth, Fulham – Arsenal + 2 weitere (18. Spieltag; 21:15 Aston Villa – Liverpool, Ipswich – Chelsea)",ns:"Sky / WOW"},
  {n:"Formel 1",at:"2027-03-12T12:30",i:"f1",c:"#15151e",g:[],nx:"Fr 12.03.2027, 12:30 · GP Bahrain, 1. Training (Rennen So 14.03., 16:00)",ns:"Sky / WOW"},
- {n:"NBA",at:"2026-12-29T02:00",i:"bb",c:"#c8102e",g:[
-  {t:"02:00",m:"Cavaliers @ Celtics",d:"Nacht auf Di 29.12.",s:"Sky / WOW"},
-  {t:"04:30",m:"Timberwolves @ Nuggets",d:"Nacht auf Di 29.12.",s:"Sky / WOW"}],
-  nx:"Mi 30.12., 02:00 · Heat @ Mavericks (04:30 Rockets @ Lakers)",ns:"Sky / WOW",
-  lp:"Di 29.12., 01:30 Pelicans @ Raptors · 03:00 Warriors @ Suns"}
+ {n:"NBA",at:"2026-12-30T02:00",i:"bb",c:"#c8102e",g:[
+  {t:"02:00",m:"Heat @ Mavericks",d:"Nacht auf Mi 30.12.",s:"Sky / WOW"},
+  {t:"04:30",m:"Rockets @ Lakers",d:"Nacht auf Mi 30.12.",s:"Sky / WOW"}],
+  nx:"Sa 02.01., 18:55 · Cavaliers @ Hornets",ns:"Sky / WOW",
+  lp:"Mi 30.12., 01:00 Bulls @ Hawks, Magic @ Hornets, Clippers @ Pacers · 02:00 Spurs @ Grizzlies, Bucks @ Thunder · 04:00 Nets @ Trail Blazers, 76ers @ Kings"}
 ];
 // Ergebnisse Vortag: at = Anstoß des ersten Spiels, Blöcke danach sortiert, nur Wettbewerbe mit Spielen. r = Ergebnis in Reihenfolge von m
 const R=[
- {n:"NBA",at:"2026-12-25T18:00",i:"bb",c:"#c8102e",note:"Fr 25.12. (Christmas Day) bis Nacht auf Mo 28.12.",g:[
-  {m:"Spurs @ Knicks",r:"93:91",d:"Fr 25.12."},
-  {m:"Heat @ Celtics",r:"85:131",d:"Fr 25.12."},
-  {m:"76ers @ Lakers",r:"126:104",d:"Fr 25.12."},
-  {m:"Thunder @ Timberwolves",r:"114:107",d:"Nacht auf Sa 26.12."},
-  {m:"Nuggets @ Warriors",r:"116:108",d:"Nacht auf Sa 26.12."},
-  {m:"Hornets @ Hawks",r:"111:107",d:"Sa 26.12."},
-  {m:"Trail Blazers @ Wizards",r:"113:123",d:"Nacht auf So 27.12."},
-  {m:"Pelicans @ Nets",r:"110:113",d:"Nacht auf So 27.12."},
-  {m:"Raptors @ Magic",r:"84:94",d:"Nacht auf So 27.12."},
-  {m:"Pistons @ Bulls",r:"115:106",d:"Nacht auf So 27.12."},
-  {m:"Suns @ Mavericks",r:"109:117",d:"Nacht auf So 27.12., Flagg 41 Pkt."},
-  {m:"Pacers @ Jazz",r:"118:114",d:"Nacht auf So 27.12."},
-  {m:"Grizzlies @ Clippers",r:"122:100",d:"Nacht auf So 27.12."},
-  {m:"Thunder @ Rockets",r:"119:102",d:"So 27.12."},
-  {m:"Hornets @ Heat",r:"129:123",d:"Nacht auf Mo 28.12."},
-  {m:"Wizards @ Cavaliers",r:"104:123",d:"Nacht auf Mo 28.12."},
-  {m:"Nets @ Knicks",r:"106:115",d:"Nacht auf Mo 28.12."},
-  {m:"Bucks @ Magic",r:"92:113",d:"Nacht auf Mo 28.12."},
-  {m:"Jazz @ Kings",r:"122:117",d:"Nacht auf Mo 28.12."},
-  {m:"Trail Blazers @ Pistons",r:"97:104",d:"Nacht auf Mo 28.12."},
-  {m:"Hawks @ Spurs",r:"96:132",d:"Nacht auf Mo 28.12."},
-  {m:"Pacers @ Nuggets",r:"102:125",d:"Nacht auf Mo 28.12."},
-  {m:"Timberwolves @ Warriors",r:"104:105",d:"Nacht auf Mo 28.12."},
-  {m:"76ers @ Clippers",r:"119:117",d:"Nacht auf Mo 28.12."},
-  {m:"Grizzlies @ Lakers",r:"98:110",d:"Nacht auf Mo 28.12."}]},
- {n:"Premier League",at:"2026-12-26T13:30",i:"fb",c:"#3d0b5c",note:"Sa 26.12. (Boxing Day) & So 27.12. (17. Spieltag)",g:[
-  {m:"Aston Villa – Leeds",r:"2:0",d:"Sa 26.12."},
-  {m:"Everton – Sunderland",r:"0:2",d:"Sa 26.12."},
-  {m:"Fulham – Brighton",r:"0:4",d:"Sa 26.12."},
-  {m:"Ipswich – Brentford",r:"0:0",d:"Sa 26.12."},
-  {m:"Tottenham – Bournemouth",r:"1:0",d:"Sa 26.12."},
-  {m:"Hull City – Liverpool",r:"1:1",d:"Sa 26.12."},
-  {m:"Newcastle – Man City",r:"1:2",d:"Sa 26.12."},
-  {m:"Coventry – Chelsea",r:"1:3",d:"So 27.12., João Pedro 3×"},
-  {m:"Man United – Forest",r:"2:0",d:"So 27.12., Tielemans, Rashford"},
-  {m:"Crystal Palace – Arsenal",r:"1:1",d:"So 27.12., Havertz; Disasi"}]}
+ {n:"NBA",at:"2026-12-29T01:30",i:"bb",c:"#c8102e",note:"Nacht auf Di 29.12.",g:[
+  {m:"Pelicans @ Raptors",r:"95:108",d:"Nacht auf Di 29.12."},
+  {m:"Cavaliers @ Celtics",r:"120:134",d:"Nacht auf Di 29.12."},
+  {m:"Warriors @ Suns",r:"107:110",d:"Nacht auf Di 29.12."}]}
 ];
 const Q=[
- ["sky.de – NBA-Sendeplan (29.12. 02:00 Cavaliers @ Celtics, 04:30 Timberwolves @ Nuggets; 30.12.)","https://www.sky.de/sport/nba/sendeplan"],
- ["ballports – Wo läuft die NBA (Sky Sport 1 / Sky Sport Mix · WOW; Pelicans–Raptors, Warriors–Suns nur League Pass)","https://ballports.com/wo-laeuft-nba"],
- ["wowtv.de – NBA Live-Stream","https://www.wowtv.de/live-sport/nba"],
- ["sportsmediawatch – NBA TV-Plan (Mo 28.12., ET)","https://www.sportsmediawatch.com/nba-tv-schedule/"],
- ["sport.sky.de – NBA live auf Sky Sport (Christmas Games)","https://sport.sky.de/artikel/nba-live-uebertragung-auf-sky-sport/13380329/35311"],
- ["nba.com – Christmas 2026 Ergebnisse","https://www.nba.com/christmas?lid=v3fnxkysmb9k"],
- ["nba.com – Starting 5 (24.12.2026, Christmas-Spielplan)","https://www.nba.com/news/starting-5-december-24-2026"],
- ["nba.com – Recap Wizards 123, Trail Blazers 113 (26.12.)","https://www.nba.com/watch/video/game-recap-wizards-123-trail-blazers-113-dec-26"],
- ["nba.com – Recap Magic 94, Raptors 84 (26.12.)","https://www.nba.com/watch/video/game-recap-magic-94-raptors-84-dec-26"],
- ["nba.com – Recap Pistons 115, Bulls 106 (26.12.)","https://www.nba.com/watch/video/game-recap-pistons-115-bulls-106-dec-26?plsrc=nba&collection=2026-27-game-recaps"],
- ["nba.com – Recap Grizzlies 122, Clippers 100 (26.12.)","https://www.nba.com/watch/video/game-recap-grizzlies-122-clippers-100-dec-26?plsrc=nba&collection=2026-27-game-recaps"],
- ["ESPN – Hornets 111-107 Hawks (26.12.2026)","https://www.espn.com/nba/recap/_/gameId/401910188"],
- ["ESPN – Nets 113-110 Pelicans (26.12.2026)","https://www.espn.com/nba/recap?gameId=401910190"],
- ["nba.com – Recap Pacers 118, Jazz 114 (26.12.)","https://www.nba.com/watch/video/game-recap-pacers-118-jazz-114-dec-26?plsrc=nba&collection=2026-27-game-recaps"],
- ["Legion Report – Mavericks 117, Suns 109 (26.12.2026)","https://legionreport.com/suns-vs-mavericks-recap-december-26-2026/"],
- ["nba.com – Recap Thunder 119, Rockets 102 (27.12.)","https://www.nba.com/watch/video/game-recap-thunder-119-rockets-102-dec-27-000140?plsrc=nba&collection=2026-27-game-recaps"],
- ["ESPN – Hornets 129-123 Heat (27.12.2026)","https://www.espn.com/nba/recap?gameId=401910197"],
- ["nba.com – Recap Cavaliers 123, Wizards 104 (27.12.)","https://www.nba.com/watch/video/game-recap-cavaliers-123-wizards-104-dec-27?plsrc=nba&collection=2026-27-game-recaps"],
- ["nba.com – Recap Knicks 115, Nets 106 (27.12.)","https://www.nba.com/watch/video/game-recap-knicks-115-nets-106-dec-27?plsrc=nba&collection=2026-27-game-recaps"],
- ["nba.com – Recap Magic 113, Bucks 92 (27.12.)","https://www.nba.com/watch/video/game-recap-magic-113-bucks-92-dec-27?plsrc=nba&collection=2026-27-game-recaps"],
- ["nba.com – Recap Jazz 122, Kings 117 (27.12.)","https://www.nba.com/watch/video/game-recap-jazz-122-kings-117-dec-27?plsrc=nba&collection=2026-27-game-recaps"],
- ["nba.com – Recap Pistons 104, Trail Blazers 97 (27.12.)","https://www.nba.com/watch/video/game-recap-pistons-104-trail-blazers-97-dec-27?plsrc=nba&collection=2026-27-game-recaps"],
- ["nba.com – Recap Spurs 132, Hawks 96 (27.12.)","https://www.nba.com/watch/video/game-recap-spurs-132-hawks-96-dec-27?plsrc=nba&collection=2026-27-game-recaps"],
- ["ESPN – NBA-Ergebnisse 27.12.2026 (US-Datum)","https://www.espn.com/nba/scoreboard/_/date/20261227"],
- ["footballwebpages – PL-Ergebnisse 26.12.2026","https://www.footballwebpages.co.uk/premier-league/20261226"],
- ["101greatgoals – PL Boxing Day (UK-Zeiten, Sky Sports)","https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams/"],
- ["FOX Sports – Coventry 1-3 Chelsea (27.12.2026)","https://www.foxsports.com/soccer/premier-league-coventry-city-vs-chelsea-dec-27-2026-game-boxscore-891227"],
- ["sportschau – Coventry – Chelsea 1:3","https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153631/coventry-city_chelsea-fc/info"],
- ["ESPN – Man Utd 2-0 Nottm Forest (27.12.2026)","https://www.espn.com/soccer/report/_/gameId/401879195"],
- ["theScore – Crystal Palace 1-1 Arsenal (27.12.2026)","https://www.thescore.com/epl/event/98431"],
- ["SI – PL-Festtagsspielplan 2026/27 (kein Spiel am 28.12.; 29./30.12.)","https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule/app/"],
- ["footballwebpages – PL 29.12.2026","https://www.footballwebpages.co.uk/premier-league/20261229"],
+ ["sport.sky.de – NBA live auf Sky Sport (Stand 28.12.: 30.12. 02:00 Heat @ Mavericks, 04:30 Rockets @ Lakers; nächstes Sky-Spiel 02.01. Cavaliers @ Hornets)","https://sport.sky.de/artikel/nba-live-uebertragung-auf-sky-sport/13380329/35311"],
+ ["ESPN API – NBA-Scoreboard 28.12.2026 (US-Datum)","https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261228"],
+ ["ESPN API – NBA-Spielplan 29.12.2026 (US-Datum)","https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261229"],
+ ["ESPN API – Premier League 29.12.2026","https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261229"],
+ ["ESPN API – Premier League 30.12.2026","https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230"],
+ ["sport.sky.de – Everton – Man City (Di 29.12.2026, 21:15)","https://sport.sky.de/fussball/everton-vs-man-city/tabelle/4754546859224670232"],
+ ["livesoccertv – Everton vs Man City (Deutschland: Sky Sport Premier League / WOW)","https://www.livesoccertv.com/match/everton-vs-manchester-city/17rse"],
  ["netzwelt – Sportrechte 2026/27 (PL komplett bei Sky)","https://www.netzwelt.de/livestream/sportrechte.html"],
  ["ran.de – Dortmund–Mainz live auf Sat.1, Joyn, Sky/WOW (Fr 08.01.2027, 20:30)","https://ran.joyn.de/sports/fussball/bundesliga/bvb-vs1-fsv-mainz05-live-das-bundesliga-duell-im-free-tv-auf-sat1-und-im-kostenlosen-joyn-livestream-235413"],
  ["anstosszeiten – 2. Bundesliga 17. Spieltag","https://anstosszeiten.de/2-bundesliga/spieltag-17/"],
- ["anstosszeiten – 3. Liga 19. Spieltag (Aachen–Hoffenheim II, MagentaSport)","https://anstosszeiten.de/3-liga/spieltag-19/"],
+ ["sportschau – 3. Liga 19. Spieltag: Aachen – Hoffenheim II","https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-3-liga/ma12243163/alemannia-aachen_1899-hoffenheim-ii/blitztabelle"],
+ ["anstosszeiten – 3. Liga 19. Spieltag (MagentaSport)","https://anstosszeiten.de/3-liga/spieltag-19/"],
  ["sportschau – Champions League, 7. Spieltag","https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league/se125038/2026-2027/rr/gm7/spiele-und-ergebnisse"],
  ["footballwebpages – Europa League 21.01.2027","https://www.footballwebpages.co.uk/uefa-europa-league/20270121"],
  ["formula1.com – Kalender 2027 (Bahrain 12.–14.03.)","https://www.formula1.com/en/racing/2027"]
