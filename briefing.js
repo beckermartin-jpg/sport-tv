@@ -1,16 +1,16 @@
 window.BRIEFING = {
- "date": "2026-12-28",
- "dateLabel": "Montag, 28. Dezember 2026",
+ "date": "2026-12-29",
+ "dateLabel": "Dienstag, 29. Dezember 2026",
  "created": "05:00",
  "chips": [
   {
    "label": "Siersburg",
-   "text": "7 °C, leichter Regen",
-   "level": "warn"
+   "text": "6 °C, bedeckt, ab Mittag leichter Regen",
+   "level": "ok"
   },
   {
    "label": "Friedrichsthal",
-   "text": "7 °C, Nieselregen",
+   "text": "6 °C, Nieselregen, ab Mittag meist bedeckt",
    "level": "warn"
   },
   {
@@ -27,85 +27,85 @@ window.BRIEFING = {
    "locations": [
     {
      "name": "Siersburg",
-     "temp": "7 °C",
+     "temp": "6 °C",
      "cond_lines": [
-      "Leichter Regen",
-      "Min 5 °C · Max 9 °C",
-      "Wind 20 km/h Südwest",
+      "Bedeckt, ab Mittag leichter Regen",
+      "Min 5 °C · Max 7 °C",
+      "Wind 15 km/h West",
       "Gegengeprüft mit DWD"
      ],
      "hours": [
       {
        "time": "06:00",
-       "temp": "7 °C",
+       "temp": "6 °C",
        "rain": "3 %",
        "cond": "leichter Regen"
       },
       {
        "time": "09:00",
-       "temp": "8 °C",
-       "rain": "93 %",
+       "temp": "6 °C",
+       "rain": "15 %",
        "cond": "leichter Regen"
       },
       {
        "time": "12:00",
-       "temp": "8 °C",
-       "rain": "18 %",
+       "temp": "6 °C",
+       "rain": "5 %",
        "cond": "leichter Regen"
       },
       {
        "time": "15:00",
-       "temp": "8 °C",
+       "temp": "7 °C",
        "rain": "8 %",
-       "cond": "bedeckt"
+       "cond": "leichter Regen"
       },
       {
        "time": "18:00",
-       "temp": "7 °C",
-       "rain": "8 %",
+       "temp": "6 °C",
+       "rain": "18 %",
        "cond": "leichter Regen"
       }
      ]
     },
     {
      "name": "Friedrichsthal",
-     "temp": "7 °C",
+     "temp": "6 °C",
      "cond_lines": [
-      "Nieselregen",
-      "Min 5 °C · Max 8 °C",
-      "Wind 16 km/h Südwest",
+      "Nieselregen, ab Mittag meist bedeckt",
+      "Min 5 °C · Max 7 °C",
+      "Wind 10 km/h West",
       "Gegengeprüft mit DWD"
      ],
      "hours": [
       {
        "time": "06:00",
-       "temp": "7 °C",
-       "rain": "3 %",
-       "cond": "Nieselregen"
+       "temp": "6 °C",
+       "rain": "13 %",
+       "cond": "bedeckt"
       },
       {
        "time": "09:00",
-       "temp": "8 °C",
-       "rain": "93 %",
-       "cond": "bedeckt"
-      },
-      {
-       "time": "12:00",
-       "temp": "8 °C",
-       "rain": "30 %",
+       "temp": "6 °C",
+       "rain": "10 %",
        "cond": "Nieselregen"
       },
       {
-       "time": "15:00",
-       "temp": "8 °C",
+       "time": "12:00",
+       "temp": "6 °C",
        "rain": "8 %",
        "cond": "bedeckt"
       },
       {
-       "time": "18:00",
-       "temp": "7 °C",
-       "rain": "8 %",
+       "time": "15:00",
+       "temp": "6 °C",
+       "rain": "10 %",
        "cond": "leichter Regen"
+      },
+      {
+       "time": "18:00",
+       "temp": "6 °C",
+       "rain": "25 %",
+       "cond": "bedeckt"
       }
      ]
     }
@@ -165,39 +165,39 @@ window.BRIEFING = {
      ]
     },
     {
-     "tag": "Fahrer",
-     "title": "Formel 1: So nah war Max Verstappen 2026 am Rücktritt",
+     "tag": "Tickets",
+     "title": "Formel 1: Großer Preis von Belgien am 29. Dezember 2026 um 12:00 Uhr auf Sky Sport F1 HD",
      "summary": "",
      "sources": [
       {
-       "name": "SPORT1",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS3FZM3VRTVlTa0Q0cDBWVmRLcFRIUldCdE1hMkdOeXBUNmxMQVJHSzVLZklTSkpMallVNG5HODFqWm8ydFYyV1MtUHA5ajJZSloxUnpEQjNqdmtGNE5oNU5zd2t5d2ZBYk9HMlJCSlJRdl9idmFCWUV4eU9ab0ljMFVZbjVuX1hnb3otd1FKOFhWenJ0RXV6SVNGelg5MllvZGtkRmxBaU9ZeXJJ?oc=5"
-      },
-      {
-       "name": "Motorsport-Total.com",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOGJKbHdpRG9aVHVpSFpsVElhWlVKSnFLRDgwc2ktamRuYkptOS0zRVcwejB5ZHA3WUxQcmRId2JTNjhYbEVkVi16RVAxUDk2VldDYVo4MnJVa1p4MTJuVzhoQnJrbnd2bEV0eDJRb0hTSS1BQU9UbmJvcjBYM05hdmlraXI4NXFfZWNqLVZtQ0pTZENEZV9xWG5ZQ09yREZMcWFxUjNNdWg4cWd5LTZqb0VkbGhLa3Y4UkFKYzA3ZGk4OWU2?oc=5"
-      }
-     ]
-    },
-    {
-     "tag": "Transfer",
-     "title": "Audi-Hammer in der Formel 1? Teamchef zerstört Hülkenberg-Traum für 2027",
-     "summary": "",
-     "sources": [
-      {
-       "name": "DerWesten",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc2dxYXB5Z3lYUEhDQWxGdFFSdlRmTEVWMkNSVUxyUFdDMFVFNUpLYlNlY09Scm52Z1UzNnNTRFRBS2x4dFlJSWR5V2ZVRmE1VXZqMEw3VWhuWUR5WnZFajMtaWpEbXFjNE9TY1Nld2dfU3lXUWRYZmNNZG1SRmk4Q1d4OWZEcjA1ekVKTUdlM3k0SlJ6UkNrWHhTNUxwLTJQaUE?oc=5"
+       "name": "TV Movie",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNdTEyTXBkRm5pcFVYUWs3cjRGSGNmRlgxTjJoc1ctSmVYZ2pDS3ROeXdvY0ZLOHhiZXNfdnljOHhKNzdTNzZxdVI3QkdSNEtSWFRWLWpoTTFVU0dpdkI5SDh1c1FwSmg0QWRTUTBtbDFHckZCemRjLWo1b3Zoejg?oc=5"
       }
      ]
     },
     {
      "tag": "Technik",
-     "title": "Honda erklärt, warum seine Verbrennungstechnik 2026 nicht mehr funktionierte",
+     "title": "10 bis 20 Prozent mehr Verschleiß: Pirelli verspricht spannendere Formel-1-Rennen 2027",
+     "summary": "Pirelli bringt 2027 einen neuen weichen Reifen und verspricht mehr Verschleiß, um die Formel-1-Rennen wieder spannender zu machen.",
+     "sources": [
+      {
+       "name": "motorsport-magazin.com",
+       "url": "https://www.motorsport-magazin.com/formel1/news-301733-10-bis-20-prozent-mehr-verschleiss-pirelli-verspricht-spannendere-formel-1-rennen-2027/"
+      }
+     ]
+    },
+    {
+     "tag": "Transfer",
+     "title": "„Die beste Entscheidung“: Deshalb kehrte Mick Schumacher der Königsklasse den Rücken",
      "summary": "",
      "sources": [
       {
-       "name": "Formel1.de",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeDBOSEM1eUUwRnRXNndlZEFnUkdnOUYwSU1obW5KblIyU0N5Z1FLTHUtZ2RobVdZdWF2U0diczFkS1BLNkhialFQbjdoV3BCZEM3RG5GOWUwNUNLajNMT1RUS2laRm8xbWtfUVpGcHdPeDV0RGhPZ0lHOW82cFBWYVFVbDk4U3BEekpNMFNYYU1yOGNfUnVfbk1Pa09ZQ1pudmVNYWFNMGdpVjA1aWZISGR2NmhpOHdUNXIxRw?oc=5"
+       "name": "Merkur.de",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXVfVW9JdGs3M29aa3R6X3c1eUc2ekZWNFRyQ1ZQWVlnbm9wSXMtV1RzRjNFWm5pMklkNnp0S3J5MUw4Ymt6VmpkMmxyLW00eV9uOUdfR19JckVyZjhsa1dhbG9Ib2tIcXBUV09XTnNTYWl2ZThPcGp3dnpzVDB3YjNtVXRTNzh1RTd6OWdiUVVwQVNybG5nT0ctWQ?oc=5"
+      },
+      {
+       "name": "Motorsport-Total.com",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNDc5VnhSSXVPRXQxeVJZUDYxc2p4WTJpaUJXMjczNlV2TDNHeTlSQ3pyd0ZPbXdqWVJla2FKeG9tNkljcnAwUFpPSm1DM01Jc00wWUIxaFRHaEZHN3V1NFVpbm4tQUJTTVdTUTEyRm1KUHRzVTdpclNtZGp4cWxCSXptSFJoSkRvbWN0VFBxWVhJWE5ab2pnT05DWTJ2OUlNMUsxUXFCVERjdTJiMjFZ?oc=5"
       }
      ]
     }
@@ -216,6 +216,10 @@ window.BRIEFING = {
       {
        "name": "fc-saarbruecken.de",
        "url": "https://www.fc-saarbruecken.de/vvk-infos-zum-heimspiel-gegen-verl/"
+      },
+      {
+       "name": "WDR",
+       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOUwtX2hQN3VuOWZLb0M5LUxLZVlKVzRSb05tZ1ZuUDBlZG9RQkF3ZDFBcVdxRWpuZG8tTWhBeEY5SEZMTzlSbC1BQXVidXlORmU1d1FBaGJBYVpwdmhob0pIT19LZ3VoV0tJcFVLcXgtQVlnaXAxa0dTVXdxbk4zTWpSaGt0c04zM0JzSDZtZkhyelRlTnYxQmg0UXFmQm5zcXhkTktMem1XTjFtNnhZUFI4d1VYRjNTRkJwTThuWV9USjNjaG9ib2N4a1lXbmdTZGhjTFdwc3lOWWRLOG9XOFdtdXBxWHd2N3hLWWxRcmhtQmt0OWJr?oc=5"
       }
      ]
     }
@@ -228,42 +232,42 @@ window.BRIEFING = {
    "items": [
     {
      "tag": "Transfer",
-     "title": "FC Bayern: Insider mit wilder Olise-Enthüllung – Mega-Knall steht bevor",
+     "title": "Ein Ex-Spieler des FC Bayern für 100 Millionen? Kenan Yildiz womöglich vor spektakulärem Wintertransfer",
      "summary": "",
      "sources": [
       {
-       "name": "DerWesten",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa25HUThEY3JlbnpyUno2ajJ4R3NBRXRtZEt6N3FZUWNuVUZZWXFPTjdvVTZyVHI0RlRfYUpKcEUxQ1ZoN05RWHJUME11N2E0RmxtOG1GRHpVamxWejZlRWxoWlF6Um1XMktYWUZBekx4am1Xb05uNGc2eXNrNVhYS20tZ0Jsb09fbUtSZS14VER4Ny1jcU9LQTdJQk0tSlRabVFUSw?oc=5"
+       "name": "SPOX",
+       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWVB4WUp1UjdYdkNLRmE0TExpcUJyMENqSXpKUEZ5dnU2LWdLT1BWVVJpV0ZFXy1SY3lOM1h3YzZrTEpqaFRxUUhHQk0xc193TGg5SW1YcXZNTklEQW1NT3ZLWUJZWV9JRDBNb0xOSW5Mb0NaWTAweU9jYl81c240bjJqQ3BnX1JGSlVGdXFkMkFPb1lzSXpmZkF0M01jRHA4QlBGTndodU9MTjlLU09tYjBDUGVQX0I1MVZncm5yaFFNTTdXUk1TWTNGUjVXSDQ5d2hRdk9wV1dORHFtZ1VSSE0tS04tZEhYeS02SjRmUXVfdw?oc=5"
       },
       {
-       "name": "fussballdaten.de",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbnZFWUdrbDJZVDZnTzY3cmRCcFlENThDSG9wcExfTkFGNE85dlNrenRDdGZmT3NrY3gtUUZyUWN6MUt5SjZPQjBZQmhlTHRKWnFUazgtR040TDVOZE1fZVBCRFozS0RvVWJSVkNuOTRpQW9FdWRtZ3ZURVNLNjFKYWxvWERjQ1NnNzhKQjlPaXliMTlXUk5B?oc=5"
+       "name": "Sport.de",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU3liSVVhUFptdGJQUF9xUnNGS2s1TnZwakdQelBROFZKSFQ4b3cwQVNBZ1haUTJfRDFHVmpsdEpjX1hrbXIzSkJqamduLU9BeDd0ODd3SkktbFY2VXVPdWdHMllpR1JFSUJ4YnY0bkgxdlVzbkRWZ3dGZnRuVi04SGYtUm1xWkkyV2xlRnR1VDVROVFq?oc=5"
       }
      ]
     },
     {
      "tag": "Transfer",
-     "title": "\"Kam in mein Büro\": Joshua Kimmich forderte von Boss des FC Bayern München Transfers",
+     "title": "FC Bayern: Leihgabe Ibrahimovic wechselt die Seiten",
      "summary": "",
      "sources": [
       {
-       "name": "SPOX",
-       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTW03Vlp6QXc2cHY4dFprZVIyS2NWRWtCWEx4QzlHdDczdklkeG1teUozb2VYcTBHN3lkSjFkX25uaC1uV1lGWTFoLV9iMm9rdnpuS0ZZNHBUSUNQczJFRlRuNFBtMkxBQ001REtKbm5uS1dTZFhsaWx0MlNYSHU0ZnBNWDR5V2stUy1Ebl94cWZhdlJoTDJuUGtLdDIyQnBYc3RPLVhFRWgyREdDa2lvZkY5TVVKcFF4dmpMandhUlJwcU16OU1LU3pMX3JLVzVGaVJKQQ?oc=5"
-      },
-      {
        "name": "Fussball Transfers",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQnpGVGNZMWtWNDVjN3J5Sng5VklHOEZ1RmI3NzJKd0o2VURVTURuVVd3T3p5Q19LOWliR1FsTGE0b3pXZ01XWGxQYkpCSkMtOVF3UjZVZmpvemQ1bnYwVkF4Rk9EQmxoM3VKb1piSGRFd3BzLTc5bWNoXzQtX0tqRF83VG9SYjZrTzU3UllINnBZZkVha0t0bFJHZnZ0aXZmaEtN?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT29Nb3gwWTRlUGJnejFnRzBhQ0Y5Z1pDTnY0blJTT1k3SWdMQ0JwWE13azBWdy1rSEstVHB2Qkg4SEtSMTROQV93UzBtUGFGb3A3WEppbFBfc0kzNHg1dzY2T3R3Z2lLSFRqVGdfNHUzVWlickdrZV8xN1oyWEVLUkw3ODd2OUxUX1hjM2MzZ0ZIUl9saWtzX2dqVjk0eXBhTE85cg?oc=5"
       }
      ]
     },
     {
-     "tag": "Verein",
-     "title": "FC Bayern bestätigt Mitglieder-Austritte wegen Musiala-Debatte",
+     "tag": "Transfer",
+     "title": "Bayern-Abschied im Sommer? Leipzig-Boss spricht Klartext zu Karl",
      "summary": "",
      "sources": [
       {
-       "name": "WEB.DE",
-       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUUdUQk1QZFR4MGdUcnNVa25jMjdabjVreVdCT1FKQWVTclUwTGlsQ0FicmZkYlBycmgxaDhmeU12bkpoSk9kMGRnYzJZUTlIYkFzZERTTVRNZDlrYVl5Q24tcEhOenhNX2RrSzItdDZtZlhSQVpHMXlHaEpzV3Fnd3k0UDI2ZnA3b20wX1FFTzZfejhWWm8zaWtaaGVqZUdnNzdVNE9xVzc3OFJQYjVTcUx6bWtGQkpfOHRvTHFjak5ZNjcwVExSS0Fn?oc=5"
+       "name": "fussballdaten.de",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeVdINkNpSkYwMktJaVl2ZFFQclRFOTFvNkNJNF9qLTdTLWx6YUpveHg2Q2d4SUE4QWRuell0UFItS3o2VktXeDBlelliU0gwX3RLVGZIRTdMakQ3Z29Kb3NYcVU0VW13VGdWSE9JSndUQWhaR0hEREtfUnhBM08wWjZjYnAyMU83cXdfNXI2Tk4wd3hWRjdB?oc=5"
+      },
+      {
+       "name": "FOCUS online",
+       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT1hCTDFoOWhHRl9EZnh3MlJrWEFCaGluaERZRU5mSlB3c0RpY1pTeTlVbnB3VGxVZUpXU2tpa05zd1NzUGk0WVp4dW9oejRRUXY2VmZVS2dEaGlQZTBpdnhsbGJVZzh5OUlBbXRCMUNjZVJvb1V0X2ctMHJwWWRRRmZyYnB2RVRxYUVLbFFSYlJWV1pYWnN6LV80U0lJS210b0RFSUFGOFlsRUlDS0FrZDV2Rkx6RDlVd1BkT0xPeGY5RlV2elRWT3d0S2t4eFpMSkY4aEJ2bWFMeVl2dGFUQ0Y1TEh2Qk9hQ2c?oc=5"
       }
      ]
     }
