@@ -1,17 +1,17 @@
 window.BRIEFING = {
- "date": "2026-12-31",
- "dateLabel": "Donnerstag, 31. Dezember 2026",
+ "date": "2027-01-01",
+ "dateLabel": "Freitag, 1. Januar 2027",
  "created": "05:00",
  "chips": [
   {
    "label": "Siersburg",
-   "text": "5 °C, wolkig, ab Mittag bedeckt",
-   "level": "ok"
+   "text": "2 °C, Schauer, am Nachmittag leichter Regen",
+   "level": "warn"
   },
   {
    "label": "Friedrichsthal",
-   "text": "6 °C, wolkig, ab Mittag bedeckt",
-   "level": "ok"
+   "text": "3 °C, Schauer, am Nachmittag leichter Regen",
+   "level": "warn"
   },
   {
    "label": "Autobahn",
@@ -27,85 +27,85 @@ window.BRIEFING = {
    "locations": [
     {
      "name": "Siersburg",
-     "temp": "5 °C",
+     "temp": "2 °C",
      "cond_lines": [
-      "Wolkig, ab Mittag bedeckt",
-      "Min 3 °C · Max 6 °C",
-      "Wind 22 km/h Südwest",
+      "Schauer, am Nachmittag leichter Regen",
+      "Min 1 °C · Max 6 °C",
+      "Wind 23 km/h Südwest",
       "Gegengeprüft mit DWD"
      ],
      "hours": [
       {
        "time": "06:00",
-       "temp": "5 °C",
-       "rain": "53 %",
+       "temp": "2 °C",
+       "rain": "43 %",
        "cond": "bedeckt"
       },
       {
        "time": "09:00",
-       "temp": "3 °C",
-       "rain": "95 %",
-       "cond": "leichter Regen"
+       "temp": "2 °C",
+       "rain": "33 %",
+       "cond": "Schauer"
       },
       {
        "time": "12:00",
-       "temp": "4 °C",
-       "rain": "53 %",
-       "cond": "bedeckt"
+       "temp": "3 °C",
+       "rain": "93 %",
+       "cond": "leichter Regen"
       },
       {
        "time": "15:00",
-       "temp": "5 °C",
-       "rain": "8 %",
-       "cond": "bedeckt"
+       "temp": "3 °C",
+       "rain": "100 %",
+       "cond": "leichter Regen"
       },
       {
        "time": "18:00",
-       "temp": "3 °C",
-       "rain": "10 %",
-       "cond": "bedeckt"
+       "temp": "5 °C",
+       "rain": "100 %",
+       "cond": "leichter Regen"
       }
      ]
     },
     {
      "name": "Friedrichsthal",
-     "temp": "6 °C",
+     "temp": "3 °C",
      "cond_lines": [
-      "Wolkig, ab Mittag bedeckt",
-      "Min 2 °C · Max 6 °C",
-      "Wind 16 km/h Südwest",
+      "Schauer, am Nachmittag leichter Regen",
+      "Min 1 °C · Max 6 °C",
+      "Wind 19 km/h Südwest",
       "Gegengeprüft mit DWD"
      ],
      "hours": [
       {
        "time": "06:00",
-       "temp": "5 °C",
-       "rain": "45 %",
-       "cond": "bedeckt"
+       "temp": "2 °C",
+       "rain": "85 %",
+       "cond": "Schauer"
       },
       {
        "time": "09:00",
-       "temp": "5 °C",
-       "rain": "98 %",
-       "cond": "leichter Regen"
+       "temp": "2 °C",
+       "rain": "23 %",
+       "cond": "bedeckt"
       },
       {
        "time": "12:00",
-       "temp": "4 °C",
-       "rain": "48 %",
-       "cond": "bedeckt"
+       "temp": "3 °C",
+       "rain": "90 %",
+       "cond": "leichter Regen"
       },
       {
        "time": "15:00",
-       "temp": "4 °C",
-       "rain": "5 %",
-       "cond": "bedeckt"
+       "temp": "3 °C",
+       "rain": "100 %",
+       "cond": "leichter Regen"
       },
       {
        "time": "18:00",
-       "temp": "3 °C",
-       "rain": "0 %",
-       "cond": "wolkig"
+       "temp": "4 °C",
+       "rain": "100 %",
+       "cond": "leichter Regen"
       }
      ]
     }
@@ -154,54 +154,45 @@ window.BRIEFING = {
    "kind": "news",
    "items": [
     {
-     "tag": "Ergebnis · GP Abu Dhabi",
-     "title": "Abu Dhabi, So., 06.12.2026: Verstappen gewinnt vor Piastri und Antonelli",
-     "summary": "Rennen: 1. Max Verstappen (Red Bull, 1:27:36,635) · 2. Oscar Piastri (McLaren, +1,672 s) · 3. Andrea Kimi Antonelli (Mercedes, +2,315 s) · 4. George Russell (Mercedes, +9,533 s).",
+     "tag": "Hinweis",
+     "title": "Saisonpause",
+     "summary": "Keine Sessions und keine anstehenden Termine im Kalender.",
+     "sources": []
+    },
+    {
+     "tag": "Team",
+     "title": "Formel 1 | Ferrari \"ein Pulverfass\": Erster Boss droht mit Rücktritt - Wenn Horner kommt, knallt's",
+     "summary": "",
      "sources": [
       {
-       "name": "Jolpica-F1 (Ergast)",
-       "url": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix"
+       "name": "Sport.de",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdW5GOVdMN2hDWm9RZGxkUGZrcVlDVFEwcllmSXduMFRlcDktdzdNaXQtT2YtZmEwUG1TMEhNSWdMQzFrWlpmNXFUMFkxSVVwMWZLdHY4Wm43QmJVM200RU96TmJCZE9yZHR0UGplaHhycUF4ZzI0T0I1YjltQzg1VjBaUGwwb0haNDlOcXBUR1ZOYzBCRmpWa1dOVVp0TFowdGxNMUk4TXkycFE2dkJucGhtS2YtTGdGOHJPMk56UFNpbm0tNF80RHlDNA?oc=5"
+      },
+      {
+       "name": "DerWesten",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTVRkQlBwNHJ4Z1o4UE5SVFNiZU1JSmU4V0xFc19FbVVhTnVMTUtBMzNuQXRGQjdLcy1EQTg1Tm9HZmdnSlVfb01FZjdpUE5ManZaMWJIZVViNHZ4YjMtdmtxY2VRWUNqRDlNQzh1Wnh4NHpqVjFTTmVNNG50OVQtN0FkV2FoYVRvQWprVXV5SnNNVlJMU3FfVTI5Wjc5eE0?oc=5"
       }
      ]
     },
     {
-     "tag": "Tickets",
-     "title": "Formel 1: Großer Preis von Japan am 01. Januar 2027 um 01:15 Uhr auf Sky Sport F1 HD",
+     "tag": "Reglement",
+     "title": "Superlizenz als Druckmittel? Was Ben Sulayem den Formel-1-Fahrern sagte",
      "summary": "",
      "sources": [
       {
-       "name": "TV Movie",
-       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wS1NCd0dKMVRTaGFQWmFKX1hkYU5GV21wME1nTlAtaFVVRmtjZ2ZaVklhSEIyMW9vRnJYd1ZJRWpTVGtkUEFSeTlKd1BBNks4aUhCWGpYY3lRMlhVRGc1THVYT0NvLW5KcVUwVDlhVmhfZ2d3N05ELUZTNmg?oc=5"
+       "name": "Motorsport-Total.com",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOODBKaEVLakd5NzRPVGVyZjRhVkxBeF9SdDlmN21rXy14cjhjMERVRXNUVkJOa0pVSXpYeEU2NDV6b1JKbFBlUW0wdUFJR2NVaWwtN3pVajBKQWNtTHJEcmFRWllPY1BXSU1WZmx6V1doTE5yR3ZaZndVVFdMZnZpZGtGOVFSa2dwamdCUE41YUJzekdpN0RXLWo0YlBCYkY3ODdUYThmb0c2RlFTUl83NlI0MmJjV29zNGZ6eU9ZZDV3czdX?oc=5"
       }
      ]
     },
     {
      "tag": "Fahrer",
-     "title": "Laut den Teamchefs: Max Verstappen war der beste Fahrer 2026",
+     "title": "Geduldsprobe für Fernando Alonso: Wie lange will der F1-Star noch warten?",
      "summary": "",
      "sources": [
-      {
-       "name": "Formel1.de",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaVVwY29WcnRCa0QwY0paSkJUQ1IteGxDdnVqaWtKWGdhWlFxaW1HOVM4S193TVRCZzJseWlfc21pNS1XSFlwek5Zc2wzSXB6M2pFSVNWdEdrbHFZUUtYYWRSMzBEYkJwRy03U2h1azYwZlFmS3BvQzBzQkVmWk54OWpSWEcwalZjUU5PZDhlcEtuTW9HMnBNWmlmbDZ2U2REV0tnLTBR?oc=5"
-      },
       {
        "name": "SPEEDWEEK.com",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNkJZdEJuU3FncGttTUNFZmcxTW5SSW5YYms5eDZtWjlVeFBwQ2tScGphdXN3cXdFS3JMNHFReTBFUnQ1Y2lscTl6aFhaMGJhRVZaTUZfOFI2d3o2c1UzVHc4enFiNDBleE93dzRIdzZhWmU2X0tvVjlmczlCeTRPRUZ1R0tVeXl5?oc=5"
-      }
-     ]
-    },
-    {
-     "tag": "Meinung",
-     "title": "Formel 1 | Hülkenberg schlägt Alarm: F1-Saison 2026 war \"zu viel\"",
-     "summary": "",
-     "sources": [
-      {
-       "name": "Sport.de",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ3lTMDV6ek1mRTJOZ1JHM0ZvUDBTV2lGYkJxZktLSHlFaWlQZUlyMk1FSnRFZWFjOS00U1FjM3hURGo4MEFMRGV4ZzlkTDdzSXVWVEx1SkNlaGE1a05xTnRMRzdpajdOdks2MmVjM3prYTZJbnRNMWJkUDMzdzBaRlZzMjNWcllSSWVIZERKSXJGSXlJWUdsanlTSjBrTE1JNGtN?oc=5"
-      },
-      {
-       "name": "DerWesten",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQa3JfV0hVbTlTQ0dTTnpScFlCYmRWRDAtc2lQWUhCSHBnMVIyNFVyX01JVUtwcldhTF9fdTA4ZDFJemdwTms4X1N0THFrcW9KcEFBTEg0VjYwMDkxQnZadzRVTFVDc3c4OTZfUnlWUDljeDNlaG9KWjktaU9jaGgyWU1FV3AxYlBlM1NVMm10Rk1lcXpzcmc?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbXJ6VnVPNVZ6VXNRTUE5U3pZS3NYRFl6VXRJU0FPaWRobko2Q0NHeE94bzlzRXZUeEE5SjRzb3hqcjdZRXp1cjBCUzgxQTRpaWwzNTRKVUR5UUpFNTdXWFZEckozVGs4UWF3N0hqSTdMWXg1VUhoV09nTDBpWEo5cjVyUVY?oc=5"
       }
      ]
     }
@@ -227,38 +218,46 @@ window.BRIEFING = {
    "items": [
     {
      "tag": "Transfer",
-     "title": "„Attraktives Angebot“? FC Bayern hat Woltemade erneut im Visier",
+     "title": "FC Bayern verkündet Abgang an Silvester",
      "summary": "",
      "sources": [
       {
-       "name": "fussballdaten.de",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUWppZ2EyZ1M4N1JDRlFSRHhTNW1wRUFESzlwRWo1Q3haRUZmRklEam0tSm4xem1uSTFTQ0NLV3VBemF0S0w0Vzc0VlA4UDIwQmJrVXNPMnBvb0RIWlMyR0VfSFc4YXAzNDE1bXZIeUNSNTNxSWJiT0dER091VUREMHZoM0NfMzlvcXNhbDN1VXd0dw?oc=5"
+       "name": "SPORT1",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcDhwVktoc0NkUGpoUDk4YmtOSF9wWnRrSHVBV21Qc2JOR2doN0ExRFhEa0hYZVU5R3ppazg4V3p2RGViQTZRemNEUVhLUXUyTFNxUXFYRm1ScDBpemFXQnBKY0ZtcWVwRnNwRFhuMFpsWTdrUG1RUFRoOUNjQTVLUUdCRWZ0RURyNGZoMWNMemR2SXlQcXc?oc=5"
       },
       {
-       "name": "Sport.de",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVU9hYUJJd25xRlZZQjFxZ3ZKSUF4SjJnMTY5M1VDUUhRU3R4TE5Fc2duak9JdFNHVEVlbTBpWDA1V3dwZ2dleWNZTTY5ODRVLVFOaUI1MDBqbnFtNVhVdUx5VHl6NXpSdjZ1RE5aVEtGb0JmUUZSckFEbVJkTkcyQ0ZiV083eGZhMnF3WjNR?oc=5"
+       "name": "fussballdaten.de",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PVDNUc1JCTEdTQl9VNlA3Tl9Td1AwWm9KVms1Q25sMTNyYW05NWxpSVZDNmJyaHpGVURTNVRCOF9RYWYtZlN5X1QtUnpqTzFfYVRjR3Z3VHNlSTNKMVdNcEM5aGdxM2VWcnhBWUs0aWVrSWRlSlhpNENEWU8?oc=5"
+      },
+      {
+       "name": "FCBinside",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSVBwdHJfZGhiV05wM3BIT2ZFdlJTTmIyaEtjbUI2S3B5S3VEYXFwR3lxemtkVGxaWlBpMWNDVmhkMTM4dFNfSnRTVUMxY3BjbmtwTFZZOUFuSHRlTVp3RTlvdzdXMVRRdXA1YnBxbDNKQXFwVllOSm5VWFM3TlhVZWQtYW1oM2RfMGc?oc=5"
       }
      ]
     },
     {
      "tag": "Transfer",
-     "title": "FC Bayern: Mehrheit für Rashford-Transfer",
+     "title": "Transfer-Hammer bahnt sich an! Bayern führt Gespräche mit Liverpool",
      "summary": "",
      "sources": [
+      {
+       "name": "FCBinside",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPclVqcld1WXRQWXZibWFDRnhZajZmREVudFQ3cUtNNEFINjFidFBkcWQwWVFOU3FlTlRPTUoyUUNBanFUbUZvb2t0U09ZRWxYb1VMN1BfY0JUcUlraDdpVUpjV1NRbDlOM2F4Z3pDYzZlY1ZlMWw5VVJFLUZoY2pOTE9Ha1VvM3RJWEpZck44OHZPbWdLMWJDZWktNWZ4eFh2OTdR?oc=5"
+      },
       {
        "name": "Fussball Transfers",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRFFxRU5lQjYtd1N1OFRQd0VmaUZSOE1ZdlhXc0cxeHB1RUdKazBmVlpLalBYMndIOHJvNmJ2Vzh2OS0tejdnTmdOTlozQk1mamljZUFnNXM4OGwxT0xKMm9obnNxMGpqTVA4ZkstZE1BMVF4cy1PRHprSW93ZVZzY3dqRTkxS0IzT3RwcXp3dUlva3N2ZjhpQ1ZSR1E?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTVJZTHIzc1NCaFdTNGctRWcwZmRHd19QSHFsenA4bWN6TW11Wkc4V2oyNm1WRWdBaVplSXNZckdwN2pubzR0VUxtRjh6QXlfMXhHN0pKMjhpdVBTNlBLQk5USGNNNGRreDdDMmVSWFZEQjd4dW9aR3Qyck1QVnVlRkdSN0NQb09jU1k5T3NaamFDTEhpc1Z1SS0zYnY4dGYtNWl1Vm04Wjc0UUZ5?oc=5"
       }
      ]
     },
     {
      "tag": "Transfer",
-     "title": "Abstiegskandidaten hoffen: Transferfenster öffnet: FC Bayern mauert vor der Schnäppchenjagd",
+     "title": "Rückschlag für Bayern: Brügge schiebt Tresoldi-Wechsel Riegel vor",
      "summary": "",
      "sources": [
       {
-       "name": "n-tv.de",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT25Sb0R3TmVIcTNNcjY1Uk9tcXZ2U1NPQ0U4S1lISUpxRENIdVB5NG4zS0JEQUN0MXItX1NEbXBPdXZ0RXpNT1FQb2tiN3hiV0xYY2FkeG9Md0dsV1RkUEpwejFHbFNoY2V5N2xpcGFxQThwa05JTl9MeXlpa1BCTlVLUFptR2FoV0s2NmZjeXN2ZDJfQlNkdEpMSUotMGphaXhCSFl1OC0zR2NjZmtteXBmazFocG8?oc=5"
+       "name": "Eurosport",
+       "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNMnBWMW1VZW9aeU4xaUg4aTV2VktPNFhHWFJOUFhNT1Z2Y2hjQ0VEaGpsaGY5elN4c3VWblc0R2RLWGRWWjNpVXB2VHVMbnhsVDVkYUh0SlFtUDVCUkRNYThoUTRBUml0SFhELWVCX0R2M0NLLWZPd0tTbTNhLXNSclNHZ2FWQXFkUkRFRFprN01DSHNuejE3M2o1ZTE4bW5EbGhzbzJsRldtS29vVVIxVjU3Z3hVZUNrd0RXVnMwblhtVlhPRkczQS1PVWFPMlB1dHJLR0JCWVZJUkM0N0w2QkwyRXZHSTZEQ0NETUc4MWZ2YUluMDluWHVBTklSZU00dm9LdGlySXprdi1vRGEyVlYtTlJBRjZZQVJwVzgtNm0?oc=5"
       }
      ]
     }
