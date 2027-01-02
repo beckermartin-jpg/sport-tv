@@ -116,11 +116,11 @@ footer li{margin:3px 0}
 {
 // ===== DATEN START (täglich ersetzen) =====
 const H={
- tag:"Fr 01.01.2027",
- win:"Fr 01.01., 06:00 – Sa 02.01., 06:00 Uhr",
- rwin:"Do 31.12., 06:00 – Fr 01.01., 06:00 Uhr",
- stand:"01.01.2027, 05:40 Uhr · nur Sender, die das ganze Spiel sicher live zeigen",
- next:{t:"21:00",m:"Leeds – Everton",tag:"Fr 01.01.2027",c:"Premier League · Sky / WOW"}
+ tag:"Sa 02.01.2027",
+ win:"Sa 02.01., 06:00 – So 03.01., 06:00 Uhr",
+ rwin:"Fr 01.01., 06:00 – Sa 02.01., 06:00 Uhr",
+ stand:"02.01.2027, 05:44 Uhr · nur Sender, die das ganze Spiel sicher live zeigen",
+ next:{t:"13:30",m:"Brighton – Man United",tag:"Sa 02.01.2027",c:"Premier League · Sky / WOW"}
 };
 // Vorschau: je Wettbewerb ein Block; at = erster Sendetermin (ISO, deutsche Zeit) – Blöcke werden danach sortiert. g: Live-Übertragungen {t,m,d,s} nach Zeit; nx/ns: nächster Termin mit Sender
 const L=[
@@ -134,41 +134,48 @@ const L=[
   nx:"Fr 15.01.2027, 18:30 · Bielefeld – Hannover, Fürth – Karlsruhe (17. Spieltag)",ns:"Sky / WOW"},
  {n:"3. Liga",at:"2027-01-15T19:00",i:"fb",c:"#0f6e6e",g:[],
   nx:"Fr 15.01.2027, 19:00 · Aachen – Hoffenheim II (19. Spieltag)",ns:"MagentaSport"},
- {n:"Premier League",at:"2027-01-01T21:00",i:"fb",c:"#3d0b5c",g:[
-  {t:"21:00",m:"Leeds – Everton",d:"Fr 01.01., 19. Spieltag",s:"Sky / WOW"}],
-  nx:"Sa 02.01.2027, 13:30 · Brighton – Man United (19. Spieltag)",ns:"Sky / WOW"},
+ {n:"Premier League",at:"2027-01-02T13:30",i:"fb",c:"#3d0b5c",g:[
+  {t:"13:30",m:"Brighton – Man United",d:"Sa 02.01., 19. Spieltag",s:"Sky / WOW"},
+  {t:"16:00",m:"Arsenal – Ipswich",d:"Sa 02.01., 19. Spieltag",s:"Sky / WOW"},
+  {t:"16:00",m:"Brentford – Crystal Palace",d:"Sa 02.01., 19. Spieltag",s:"Sky / WOW"},
+  {t:"16:00",m:"Liverpool – Coventry",d:"Sa 02.01., 19. Spieltag",s:"Sky / WOW"},
+  {t:"16:00",m:"Forest – Fulham",d:"Sa 02.01., 19. Spieltag",s:"Sky / WOW"},
+  {t:"16:00",m:"Sunderland – Hull City",d:"Sa 02.01., 19. Spieltag",s:"Sky / WOW"},
+  {t:"18:30",m:"Bournemouth – Aston Villa",d:"Sa 02.01., 19. Spieltag",s:"Sky / WOW"}],
+  nx:"So 03.01.2027, 15:00 · Chelsea – Newcastle (19. Spieltag)",ns:"Sky / WOW"},
  {n:"Formel 1",at:"2027-03-12T12:30",i:"f1",c:"#15151e",g:[],nx:"Fr 12.03.2027, 12:30 · GP Bahrain, 1. Training (Rennen So 14.03., 16:00)",ns:"Sky / WOW"},
- {n:"NBA",at:"2027-01-02T18:55",i:"bb",c:"#c8102e",g:[],
-  nx:"Sa 02.01.2027, 18:55 · Cavaliers @ Hornets",ns:"Sky / WOW",
-  lp:"Fr 01.01., 23:00 Spurs @ Wizards · Sa 02.01., 01:30 Magic @ Pistons, Clippers @ Raptors · 02:00 76ers @ Bucks · 02:30 Mavericks @ Rockets · 03:30 Celtics @ Jazz"}
+ {n:"NBA",at:"2027-01-02T18:55",i:"bb",c:"#c8102e",g:[
+  {t:"18:55",m:"Cavaliers @ Hornets",d:"Sa 02.01.",s:"Sky / WOW"}],
+  nx:"So 03.01.2027, 22:55 · Pistons @ Nuggets",ns:"Sky / WOW",
+  lp:"Sa 02.01., 23:00 Knicks @ Nuggets · So 03.01., 01:00 Timberwolves @ Pacers, Heat @ Pelicans · 01:30 Mavericks @ Hawks · 02:00 Lakers @ Bulls, Jazz @ Thunder · 02:30 Nets @ Warriors · 03:00 Kings @ Suns · 04:00 Celtics @ Trail Blazers"}
 ];
 // Ergebnisse Vortag: at = Anstoß des ersten Spiels, Blöcke danach sortiert, nur Wettbewerbe mit Spielen. r = Ergebnis in Reihenfolge von m
 const R=[
- {n:"NBA",at:"2026-12-31T19:00",i:"bb",c:"#c8102e",note:"Do 31.12. bis Nacht auf Fr 01.01.",g:[
-  {m:"Spurs @ Hornets",r:"115:93",d:"Do 31.12., 19:00"},
-  {m:"Bucks @ Hawks",r:"111:128",d:"Do 31.12., 21:00"},
-  {m:"Clippers @ Cavaliers",r:"123:135",d:"Do 31.12., 21:00"},
-  {m:"Magic @ Pacers",r:"135:110",d:"Do 31.12., 21:00"},
-  {m:"Nuggets @ Timberwolves",r:"123:114",d:"Do 31.12., 22:00"},
-  {m:"Nets @ Kings",r:"129:105",d:"Fr 01.01., 00:00"},
-  {m:"Lakers @ Pelicans",r:"116:111",d:"Fr 01.01., 02:00"},
-  {m:"Heat @ Thunder",r:"109:114",d:"Fr 01.01., 02:00"},
-  {m:"Knicks @ Suns",r:"102:121",d:"Fr 01.01., 03:00"}]}
+ {n:"Premier League",at:"2027-01-01T21:00",i:"fb",c:"#3d0b5c",note:"Fr 01.01.",g:[
+  {m:"Leeds – Everton",r:"3:1",d:"Fr 01.01., 21:00 · Okafor, Longstaff, Calvert-Lewin; Alcaraz"}]},
+ {n:"NBA",at:"2027-01-01T23:00",i:"bb",c:"#c8102e",note:"Fr 01.01. bis Nacht auf Sa 02.01.",g:[
+  {m:"Spurs @ Wizards",r:"120:101",d:"Fr 01.01., 23:00"},
+  {m:"Magic @ Pistons",r:"104:119",d:"Sa 02.01., 01:30"},
+  {m:"Clippers @ Raptors",r:"95:130",d:"Sa 02.01., 01:30"},
+  {m:"76ers @ Bucks",r:"113:101",d:"Sa 02.01., 02:00"},
+  {m:"Mavericks @ Rockets",r:"114:104",d:"Sa 02.01., 02:30"}]}
 ];
 const Q=[
- ["ESPN API – Premier League 01.01.2027 (Leeds – Everton 20:00 UTC)","https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270101"],
- ["ESPN API – Premier League 02.01.2027 (Brighton – Man United 12:30 UTC)","https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102"],
+ ["ESPN API – Premier League 01.01.2027 (Leeds – Everton 3:1, Full Time, Torschützen)","https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270101"],
+ ["Flashscore – Leeds – Everton 3-1 (01.01.2027)","https://www.flashscore.com/match/EVuRHc6j/"],
+ ["ESPN API – Premier League 02.01.2027 (7 Spiele, UTC)","https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102"],
+ ["ESPN API – Premier League 03.01.2027 (Chelsea – Newcastle 14:00 UTC)","https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270103"],
  ["netzwelt – Sportrechte 2026/27 (PL komplett bei Sky)","https://www.netzwelt.de/livestream/sportrechte.html"],
- ["ESPN API – NBA-Scoreboard 31.12.2026 (US-Datum, Endstände)","https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231"],
- ["ESPN API – NBA-Spielplan 01.01.2027 (US-Datum)","https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101"],
- ["sport.sky.de – NBA live auf Sky Sport, Stand 31.12.2026 (kein Sky-Spiel 01.01.; Sa 02.01. 18:55 Cavaliers @ Hornets, Sky Sport 01)","https://sport.sky.de/artikel/nba-live-uebertragung-auf-sky-sport/13380329/35311"],
+ ["sport.sky.de – NBA live auf Sky Sport, Stand 01.01.2027 (Sa 02.01. 18:55 Cavaliers @ Hornets, Sky Sport 01; So 03.01. 22:55 Pistons @ Nuggets, Sky Sport 03; Nacht auf So kein Sky-Spiel)","https://sport.sky.de/artikel/nba-live-uebertragung-auf-sky-sport/13380329/35311"],
+ ["ESPN API – NBA-Scoreboard 01.01.2027 (US-Datum, Endstände)","https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101"],
+ ["ESPN API – NBA-Spielplan 02.01.2027 (US-Datum)","https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270102"],
  ["ESPN API – Bundesliga 08.01.2027 (Dortmund – Mainz 19:30 UTC)","https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270108"],
  ["ran.de – Dortmund–Mainz live auf Sat.1, Joyn, Sky/WOW","https://ran.joyn.de/sports/fussball/bundesliga/bvb-vs1-fsv-mainz05-live-das-bundesliga-duell-im-free-tv-auf-sat1-und-im-kostenlosen-joyn-livestream-235413"],
  ["ESPN API – 2. Bundesliga 15.01.2027 (Bielefeld – Hannover, Fürth – Karlsruhe 17:30 UTC)","https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20270115"],
- ["anstosszeiten – Aachen – Hoffenheim II (Fr 15.01. 19:00, MagentaSport)","https://anstosszeiten.de/3-liga/spiel/alemannia-aachen-hoffenheim-ii/"],
+ ["sportschau – Aachen – Hoffenheim II, 19. Spieltag, 15.01.2027 19:00","https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-3-liga/ma12243163/alemannia-aachen_1899-hoffenheim-ii/blitztabelle"],
+ ["bundesliga.com – 3. Liga 19. Spieltag (Aachen – Hoffenheim II erstes Spiel, Fr 15.01.)","https://www.bundesliga.com/de/3liga"],
  ["ESPN API – Champions League 19.01.2027 (7. Spieltag)","https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20270119"],
  ["ESPN API – Europa League 21.01.2027 (7. Spieltag)","https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20270121"],
- ["fcupdate – Olympiakos – Hoffenheim 21.01.2027 18:45","https://www.fcupdate.nl/voetbalcompetities/internationaal/uefa-europa-league/programma-uitslagen/2026-2027/olympiakos-1899-hoffenheim-21-01"],
  ["formula1.com – Kalender 2027 (Bahrain 12.–14.03.)","https://www.formula1.com/en/racing/2027"]
 ];
 // Teamfarben: Name -> [Kürzel, Hintergrund, Schrift]. Unbekannte Teams bekommen Grau mit Kürzel.
