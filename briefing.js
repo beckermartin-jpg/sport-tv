@@ -1,16 +1,16 @@
 window.BRIEFING = {
- "date": "2027-01-01",
- "dateLabel": "Freitag, 1. Januar 2027",
+ "date": "2027-01-02",
+ "dateLabel": "Samstag, 2. Januar 2027",
  "created": "05:00",
  "chips": [
   {
    "label": "Siersburg",
-   "text": "2 °C, Schauer, am Nachmittag leichter Regen",
-   "level": "warn"
+   "text": "1 °C, wolkig, ab Mittag bedeckt",
+   "level": "ok"
   },
   {
    "label": "Friedrichsthal",
-   "text": "3 °C, Schauer, am Nachmittag leichter Regen",
+   "text": "2 °C, Schauer, ab Mittag bedeckt",
    "level": "warn"
   },
   {
@@ -27,85 +27,85 @@ window.BRIEFING = {
    "locations": [
     {
      "name": "Siersburg",
-     "temp": "2 °C",
+     "temp": "1 °C",
      "cond_lines": [
-      "Schauer, am Nachmittag leichter Regen",
-      "Min 1 °C · Max 6 °C",
-      "Wind 23 km/h Südwest",
+      "Wolkig, ab Mittag bedeckt",
+      "Min 0 °C · Max 3 °C",
+      "Wind 26 km/h West",
       "Gegengeprüft mit DWD"
      ],
      "hours": [
       {
        "time": "06:00",
-       "temp": "2 °C",
-       "rain": "43 %",
-       "cond": "bedeckt"
+       "temp": "0 °C",
+       "rain": "8 %",
+       "cond": "wolkig"
       },
       {
        "time": "09:00",
-       "temp": "2 °C",
-       "rain": "33 %",
-       "cond": "Schauer"
+       "temp": "0 °C",
+       "rain": "0 %",
+       "cond": "wolkig"
       },
       {
        "time": "12:00",
-       "temp": "3 °C",
-       "rain": "93 %",
-       "cond": "leichter Regen"
+       "temp": "2 °C",
+       "rain": "3 %",
+       "cond": "bedeckt"
       },
       {
        "time": "15:00",
        "temp": "3 °C",
-       "rain": "100 %",
-       "cond": "leichter Regen"
+       "rain": "13 %",
+       "cond": "bedeckt"
       },
       {
        "time": "18:00",
-       "temp": "5 °C",
-       "rain": "100 %",
-       "cond": "leichter Regen"
+       "temp": "1 °C",
+       "rain": "3 %",
+       "cond": "wolkig"
       }
      ]
     },
     {
      "name": "Friedrichsthal",
-     "temp": "3 °C",
+     "temp": "2 °C",
      "cond_lines": [
-      "Schauer, am Nachmittag leichter Regen",
-      "Min 1 °C · Max 6 °C",
-      "Wind 19 km/h Südwest",
+      "Schauer, ab Mittag bedeckt",
+      "Min 0 °C · Max 3 °C",
+      "Wind 20 km/h West",
       "Gegengeprüft mit DWD"
      ],
      "hours": [
       {
        "time": "06:00",
-       "temp": "2 °C",
-       "rain": "85 %",
-       "cond": "Schauer"
+       "temp": "0 °C",
+       "rain": "30 %",
+       "cond": "wolkig"
       },
       {
        "time": "09:00",
-       "temp": "2 °C",
-       "rain": "23 %",
+       "temp": "0 °C",
+       "rain": "3 %",
        "cond": "bedeckt"
       },
       {
        "time": "12:00",
-       "temp": "3 °C",
-       "rain": "90 %",
-       "cond": "leichter Regen"
+       "temp": "2 °C",
+       "rain": "3 %",
+       "cond": "bedeckt"
       },
       {
        "time": "15:00",
        "temp": "3 °C",
-       "rain": "100 %",
-       "cond": "leichter Regen"
+       "rain": "20 %",
+       "cond": "bedeckt"
       },
       {
        "time": "18:00",
-       "temp": "4 °C",
-       "rain": "100 %",
-       "cond": "leichter Regen"
+       "temp": "2 °C",
+       "rain": "20 %",
+       "cond": "bedeckt"
       }
      ]
     }
@@ -160,39 +160,43 @@ window.BRIEFING = {
      "sources": []
     },
     {
-     "tag": "Team",
-     "title": "Formel 1 | Ferrari \"ein Pulverfass\": Erster Boss droht mit Rücktritt - Wenn Horner kommt, knallt's",
+     "tag": "Personalia",
+     "title": "Formel 1: Lando Norris von König Charles III. zum MBE ernannt - Große Ehre für McLaren-Star",
      "summary": "",
      "sources": [
       {
-       "name": "Sport.de",
-       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdW5GOVdMN2hDWm9RZGxkUGZrcVlDVFEwcllmSXduMFRlcDktdzdNaXQtT2YtZmEwUG1TMEhNSWdMQzFrWlpmNXFUMFkxSVVwMWZLdHY4Wm43QmJVM200RU96TmJCZE9yZHR0UGplaHhycUF4ZzI0T0I1YjltQzg1VjBaUGwwb0haNDlOcXBUR1ZOYzBCRmpWa1dOVVp0TFowdGxNMUk4TXkycFE2dkJucGhtS2YtTGdGOHJPMk56UFNpbm0tNF80RHlDNA?oc=5"
+       "name": "Sky.de",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQlpzVjl0S29CQUotbTBzSC0ySVN5Y09XTlJGSWJrRGpfakxsZ1hyOFVBZzg5a3dPZGFrS2FkOVhhelZjeWFObWtzMzNGUUh5aEc3aW1aV1ctUTdoUEhkSDkzNWk3UHU3UFNaaE83NUVqZXlHcXNMYU1oY0ZwQ29ycjFvRjE3aWRnZjRxRzluV3hkMW9NSWZ2SkNnMTNRQnppdEp4cVAyUWdSNEpDWVg4bG03eXlKYTZMQ1VLczFDYjlhQ0FnME81S0g3MUt5WGxpTXk2ZlFjdmt5X3c?oc=5"
       },
       {
-       "name": "DerWesten",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTVRkQlBwNHJ4Z1o4UE5SVFNiZU1JSmU4V0xFc19FbVVhTnVMTUtBMzNuQXRGQjdLcy1EQTg1Tm9HZmdnSlVfb01FZjdpUE5ManZaMWJIZVViNHZ4YjMtdmtxY2VRWUNqRDlNQzh1Wnh4NHpqVjFTTmVNNG50OVQtN0FkV2FoYVRvQWprVXV5SnNNVlJMU3FfVTI5Wjc5eE0?oc=5"
+       "name": "Formel1.de",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdnpwRVpIdEdGZ0FzcWZLSmhJZF9MQTBtdGtPWHV4TXJpdlVRSno0dlo5bkc2aUdacFZLQl9tV1VsaHBHM0pSVDJkQmVSOFdud1lCVWlrSmUtZ1Jxa19OT2Q2bGR0bXgxOWdaZURFU3E3dlo5TFFvR1JTZVlxR1ptdkNBTUM3MXZwY2ZvaFRDaEdvcEtyelFYUGxmdDdEWENlLTYyMnhURnRmU2NVVDFBYXdzUVo?oc=5"
       }
      ]
     },
     {
-     "tag": "Reglement",
-     "title": "Superlizenz als Druckmittel? Was Ben Sulayem den Formel-1-Fahrern sagte",
+     "tag": "Karriere",
+     "title": "Verstappen deutet endgültiges Formel-1-Karriereende an",
      "summary": "",
      "sources": [
       {
-       "name": "Motorsport-Total.com",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOODBKaEVLakd5NzRPVGVyZjRhVkxBeF9SdDlmN21rXy14cjhjMERVRXNUVkJOa0pVSXpYeEU2NDV6b1JKbFBlUW0wdUFJR2NVaWwtN3pVajBKQWNtTHJEcmFRWllPY1BXSU1WZmx6V1doTE5yR3ZaZndVVFdMZnZpZGtGOVFSa2dwamdCUE41YUJzekdpN0RXLWo0YlBCYkY3ODdUYThmb0c2RlFTUl83NlI0MmJjV29zNGZ6eU9ZZDV3czdX?oc=5"
+       "name": "F1-Insider.com",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MT2FydFNkUjFKTGVkYU5QSUEyS0dZZG13Si1HTFROSTl2VXlrZnVzNE5JRjlVSjJjYnhERG81X0RJZGpDN08zRHRManBBMkhGSmpwNmJGWGNGUGEyUC1mdjBIM2NsWTlaTjA1NDVQSUZSQ213OVRpbnQ4SXI?oc=5"
       }
      ]
     },
     {
-     "tag": "Fahrer",
-     "title": "Geduldsprobe für Fernando Alonso: Wie lange will der F1-Star noch warten?",
+     "tag": "Personalie",
+     "title": "Bei Ferrari könnte ein Deutscher Teamchef werden",
      "summary": "",
      "sources": [
       {
-       "name": "SPEEDWEEK.com",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbXJ6VnVPNVZ6VXNRTUE5U3pZS3NYRFl6VXRJU0FPaWRobko2Q0NHeE94bzlzRXZUeEE5SjRzb3hqcjdZRXp1cjBCUzgxQTRpaWwzNTRKVUR5UUpFNTdXWFZEckozVGs4UWF3N0hqSTdMWXg1VUhoV09nTDBpWEo5cjVyUVY?oc=5"
+       "name": "sportschau.de",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSEhNYjJPY2RzbTZfbzBuVFBvNE1JNU9FV0JBRWlTd2kxeW9yNndnYlU4VzZ4ZEliZW5tbXU4cmNEMWp0NUVHSm41bi1EZzNhSE1YVDdnVGZCMFNxZ3ZxT001US16VS1GZW12YnJpVm1uVEt3bjN0eG1NVV9WODBTRlBqNE5kUXNmZmk3UGpiMlJJdnliS2R2RVhtR3lnS3pBdXB0STdHQ0s5UW1IMF9vMHFudF9UUGFtYkV5d25uSnNEN3F4X3FkUGxyc1g3bWtnV0E?oc=5"
+      },
+      {
+       "name": "F1-Insider.com",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IS0g2RkRYVmtObUtLczJUXzZLOEczWjFrVlRnWUhCNkVrWFZ1RHNrU2lZY0hUZk9DbUk0dnpvamd6WXN0LUdYUDMyeV96bEdKeGNYM2pKdGRVQ3VCSlVEMzZ3S1c4bnRPRjZtRVV3dUNSOHE4M1ZneWltYVE?oc=5"
       }
      ]
     }
@@ -204,10 +208,15 @@ window.BRIEFING = {
    "kind": "news",
    "items": [
     {
-     "tag": "Hinweis",
-     "title": "Keine aktuellen Meldungen der letzten 24 Stunden",
+     "tag": "Tickets",
+     "title": "Dynamo Dresden im Test gegen 1. FC Saarbrücken im Livestream - Saechsische.de überträgt live",
      "summary": "",
-     "sources": []
+     "sources": [
+      {
+       "name": "Sächsische Zeitung",
+       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOM3FqUGdhalVSNkNJUWZsQmtoUWc5c2VlOTh0ZHVkWktsOEV1ZE83cVhxaDNRMzNUNW9PbEx0azcySTFwUUREWnVCeGpadzZTZmljVHotOGVLT1U1NktWQlRfYkFrLTNpNTN1Zkc0MFhRY2JQd1I3V2YxUjBLQXVXZTVaZmNfUEJLVGpUd1JJOXZUVFJmVXFzQ2JaNkV1X3Z5N3AwUjlsTXBXVlNheTEyOHRtSUdNZ056ZjY3WlBHQkpkQ2VEMTNpWDNxdWNTQXZ6eF9MbVhNdGZfR29YbC0wY0NlYzd0NXhhdWxWODl1ZENFX3h1emp6S1B30gGWAkFVX3lxTFBodTBrZnBkblp1eVZTZ1RBOXF4QjVQVDRLdnhXTXIyeF82eHN6emNCMHYyTklBTDV6akxyV2hPU2pGN0ZCTkZuRjE5UTdJTkpNQ2hoRTVlekRBTUM0OGZQUmN1ZlloVlk5dWFpcUFRdUxpVzVPTXVmemI5RlRsWWxCcHBEc2ZrQ0c3UW9QMVg5MUZtNkd5X3FEMjE5UXk0UFB6NjYwS0dpdkVWY1M4dFFUOHliMXpuUWRkX0xfcUhOcmpVWDhJeUZKMFFFc19XVjJYY3RERDdqWHRCZV8zTE9HRlVnLUJfdkdaQkN3ZFFOWVJHajdEYXluZ2RHczNvMjhTN2pDNHp1dHZsTTQ3VnpyY2hKN1ZR?oc=5"
+      }
+     ]
     }
    ]
   },
@@ -218,46 +227,42 @@ window.BRIEFING = {
    "items": [
     {
      "tag": "Transfer",
-     "title": "FC Bayern verkündet Abgang an Silvester",
+     "title": "Uli Hoeneß verteidigt Umgang des FC Bayern mit Musiala",
      "summary": "",
      "sources": [
       {
-       "name": "SPORT1",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcDhwVktoc0NkUGpoUDk4YmtOSF9wWnRrSHVBV21Qc2JOR2doN0ExRFhEa0hYZVU5R3ppazg4V3p2RGViQTZRemNEUVhLUXUyTFNxUXFYRm1ScDBpemFXQnBKY0ZtcWVwRnNwRFhuMFpsWTdrUG1RUFRoOUNjQTVLUUdCRWZ0RURyNGZoMWNMemR2SXlQcXc?oc=5"
+       "name": "ZDFheute",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQckJDVzh3akdPYWFUeFZvN0twQWx2bGJsMlhabng2bllMNVpLY29oTmI5eks0dmZpRTJmZENhVDJUcXYtdkNRMENZdnBSQWtoRDVJdzJCa3ppbjBsLUpXVkJwd2FfLVJ4SkhqR0xPdmtpNDZNY3lyVVAtdW5HYUJaaA?oc=5"
       },
+      {
+       "name": "FAZ",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdkFMT2NDT1d5Yk9OZVN5Zk56QjA5aFlVakNlamt5YUF6SGxlbzBhSVRvNEFYb1pZR2lZMVZhR2hIcWhzcmhyT0RVcFAxNVdOUzA5YkZfNjRZNVVoNEVRRnNnVmV1ejFwSnZ3YkdCLWpLa2Utclo5d21Gc29kY2w3ZUMxVTloRURCV25XNWppOXBUdHJ3S051ZThNbm8tWEVxSTZncDJXRmhUUVJGWTJidlZtdGVPVS05T1pxR3o5cjBPTERoX3ZQRmlkUTc1d1E?oc=5"
+      }
+     ]
+    },
+    {
+     "tag": "Transfer",
+     "title": "Kane-Ersatz? FC Bayern und FC Liverpool wohl im direkten Austausch",
+     "summary": "",
+     "sources": [
+      {
+       "name": "Abendzeitung München",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZEdIRWFwV2ZYeVZMUUdEU0RMc2RVUEdSNy1kNGhHWVQ5SDdid1R3ZFZISmxqSC1BUG1icGdhX2JvMVE3WFZMcWtCY1V1MnkwaFdyeEJrRFhyTEhJYmZ1bHVVdlhuQ0RSbVBqU0hzaEZvOUJxeUpqbXFFYUVjWnM1azZjWDFUWHZnblFMS3ppQW5JSjZwUXlFcDM1Njdpcllia0hBQXlMRk9KZlNkUmtKaElQM2w5dXVhclJSeWRIdDI1NXlDRW5taQ?oc=5"
+      },
+      {
+       "name": "FCBinside",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ29wY2hqcjFCak15bnZVay15R0Z5OVRQUDdtYlIzcUotZVRXZ01xLXB2SnpvZEZGLWl2UUgtZVJkdl96RFJmUGVTRGc3WE1IR0ZUdFRuQ09GYUNkSW00aldFU05CT1lCV2RvbTA2U0g0dzl5Qkl4dTM4WFdWZ2dIcjI2X18zak5GTnA1Wl9ib0VpLVN4cklPZWEtQ0pza0NHT1FoNHJ3?oc=5"
+      }
+     ]
+    },
+    {
+     "tag": "Verein",
+     "title": "Trotz Platz vier: Bayern-Bosse mit klarer Titel-Ansage für 2027",
+     "summary": "",
+     "sources": [
       {
        "name": "fussballdaten.de",
-       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PVDNUc1JCTEdTQl9VNlA3Tl9Td1AwWm9KVms1Q25sMTNyYW05NWxpSVZDNmJyaHpGVURTNVRCOF9RYWYtZlN5X1QtUnpqTzFfYVRjR3Z3VHNlSTNKMVdNcEM5aGdxM2VWcnhBWUs0aWVrSWRlSlhpNENEWU8?oc=5"
-      },
-      {
-       "name": "FCBinside",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSVBwdHJfZGhiV05wM3BIT2ZFdlJTTmIyaEtjbUI2S3B5S3VEYXFwR3lxemtkVGxaWlBpMWNDVmhkMTM4dFNfSnRTVUMxY3BjbmtwTFZZOUFuSHRlTVp3RTlvdzdXMVRRdXA1YnBxbDNKQXFwVllOSm5VWFM3TlhVZWQtYW1oM2RfMGc?oc=5"
-      }
-     ]
-    },
-    {
-     "tag": "Transfer",
-     "title": "Transfer-Hammer bahnt sich an! Bayern führt Gespräche mit Liverpool",
-     "summary": "",
-     "sources": [
-      {
-       "name": "FCBinside",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPclVqcld1WXRQWXZibWFDRnhZajZmREVudFQ3cUtNNEFINjFidFBkcWQwWVFOU3FlTlRPTUoyUUNBanFUbUZvb2t0U09ZRWxYb1VMN1BfY0JUcUlraDdpVUpjV1NRbDlOM2F4Z3pDYzZlY1ZlMWw5VVJFLUZoY2pOTE9Ha1VvM3RJWEpZck44OHZPbWdLMWJDZWktNWZ4eFh2OTdR?oc=5"
-      },
-      {
-       "name": "Fussball Transfers",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTVJZTHIzc1NCaFdTNGctRWcwZmRHd19QSHFsenA4bWN6TW11Wkc4V2oyNm1WRWdBaVplSXNZckdwN2pubzR0VUxtRjh6QXlfMXhHN0pKMjhpdVBTNlBLQk5USGNNNGRreDdDMmVSWFZEQjd4dW9aR3Qyck1QVnVlRkdSN0NQb09jU1k5T3NaamFDTEhpc1Z1SS0zYnY4dGYtNWl1Vm04Wjc0UUZ5?oc=5"
-      }
-     ]
-    },
-    {
-     "tag": "Transfer",
-     "title": "Rückschlag für Bayern: Brügge schiebt Tresoldi-Wechsel Riegel vor",
-     "summary": "",
-     "sources": [
-      {
-       "name": "Eurosport",
-       "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNMnBWMW1VZW9aeU4xaUg4aTV2VktPNFhHWFJOUFhNT1Z2Y2hjQ0VEaGpsaGY5elN4c3VWblc0R2RLWGRWWjNpVXB2VHVMbnhsVDVkYUh0SlFtUDVCUkRNYThoUTRBUml0SFhELWVCX0R2M0NLLWZPd0tTbTNhLXNSclNHZ2FWQXFkUkRFRFprN01DSHNuejE3M2o1ZTE4bW5EbGhzbzJsRldtS29vVVIxVjU3Z3hVZUNrd0RXVnMwblhtVlhPRkczQS1PVWFPMlB1dHJLR0JCWVZJUkM0N0w2QkwyRXZHSTZEQ0NETUc4MWZ2YUluMDluWHVBTklSZU00dm9LdGlySXprdi1vRGEyVlYtTlJBRjZZQVJwVzgtNm0?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcENQQXNSVGZ6YW5fN21hd29oc2tWSGJ4dldiLWZiSjQzTWN4WlQ1WF9EcjdNa0ZmTnp0RnpOcEc0VXJnUHBOazd6Z1FXQ0t5TkJfNER0Mkk4VE9VaW5MdFEzS20yUlJiS0tXRHoyM1JZZ01PWHlISHJYTDFSdWV5SzhVWkVJNU5ycEw5R1FhRnNpbU0?oc=5"
       }
      ]
     }
